@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>SaaS Onboarding Funnel — Power BI dashboard mockup (synthetic data)</title>
+<style>
+body{font-family:system-ui,Segoe UI,Arial,sans-serif;background:#f4f6fa;color:#1c2733;margin:0;padding:24px}
+h1{font-size:20px;margin:0 0 4px} .sub{color:#5a6a7d;font-size:13px;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.card{background:#fff;border:1px solid #dde4ee;border-radius:10px;padding:14px}
+.card .v{font-size:24px;font-weight:700;color:#1f3a5f} .card .l{font-size:12px;color:#5a6a7d}
+.panel{background:#fff;border:1px solid #dde4ee;border-radius:10px;padding:16px;margin-bottom:16px}
+.panel h2{font-size:15px;margin:0 0 12px;color:#1f3a5f}
+.frow{display:grid;grid-template-columns:140px 1fr 130px;align-items:center;gap:10px;margin:5px 0;font-size:13px}
+.bar{background:#1b9aaa;height:16px;border-radius:3px;min-width:2px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #e6ebf2}
+th{color:#5a6a7d;font-weight:600} .note{font-size:12px;color:#5a6a7d}
+</style></head><body>
+<h1>SaaS Implementation &amp; Onboarding Funnel</h1>
+<div class="sub">Power BI dashboard mockup built from computed KPIs
+(outputs/kpi_summary.json) · <b>ALL DATA SYNTHETIC</b> (seed 11, kickoffs
+2024-01-01 to 2025-09-30, as of 2025-12-31) ·
+Slicers in the .pbix rebuild: segment · product tier · region · kickoff quarter ·
+implementation specialist · status</div>
+<div class="cards">
+<div class="card"><div class="v">960</div><div class="l">Implementations</div></div>
+<div class="card"><div class="v">95.2%</div><div class="l">Go-live rate, mature cohort (n=687)</div></div>
+<div class="card"><div class="v">69 days</div><div class="l">Median time-to-value (plan 74d)</div></div>
+<div class="card"><div class="v">34.1%</div><div class="l">On-time go-lives (of 894 live)</div></div>
+<div class="card"><div class="v">75.7%</div><div class="l">Mean adoption at 90 days (n=797)</div></div>
+<div class="card"><div class="v">3.8% / 27.3%</div><div class="l">Churn / expansion, 12m (n=396)</div></div>
+</div>
+<div class="panel"><h2>Onboarding funnel — projects entering each stage</h2>
+<div class="frow"><span>Kickoff</span><div class="bar" style="width:100.0%"></div><b>960 · 100.0%</b></div>
+<div class="frow"><span>Discovery</span><div class="bar" style="width:100.0%"></div><b>960 · 100.0%</b></div>
+<div class="frow"><span>Configuration</span><div class="bar" style="width:98.8%"></div><b>949 · 98.8%</b></div>
+<div class="frow"><span>Data Migration</span><div class="bar" style="width:98.0%"></div><b>941 · 98.0%</b></div>
+<div class="frow"><span>UAT</span><div class="bar" style="width:96.5%"></div><b>926 · 96.5%</b></div>
+<div class="frow"><span>Training</span><div class="bar" style="width:95.0%"></div><b>912 · 95.0%</b></div>
+<div class="frow"><span>Go-Live</span><div class="bar" style="width:93.4%"></div><b>897 · 93.4%</b></div>
+<div class="frow"><span>Hypercare</span><div class="bar" style="width:93.1%"></div><b>894 · 93.1%</b></div>
+<p class="note">Recent cohorts are right-censored (still in flight at 2025-12-31);
+use the mature-cohort card for conversion, not the raw funnel tail.</p></div>
+<div class="panel"><h2>Segment scorecard</h2>
+<table><tr><th>Segment</th><th>Projects</th><th>Median TTV</th><th>On time</th>
+<th>Adoption 90d</th><th>Churn 12m</th><th>Expansion 12m</th></tr>
+<tr><td>SMB</td><td>432</td><td>45d (plan 42d)</td><td>42.5%</td><td>76.0%</td><td>3.3%</td><td>25.9%</td></tr>
+<tr><td>Mid-Market</td><td>340</td><td>86d (plan 74d)</td><td>31.1%</td><td>75.4%</td><td>4.3%</td><td>24.6%</td></tr>
+<tr><td>Enterprise</td><td>188</td><td>158d (plan 128d)</td><td>18.6%</td><td>75.6%</td><td>4.3%</td><td>41.3%</td></tr></table></div>
+<div class="panel"><h2>Delay Pareto — top 5 reasons (blocker-attributed days)</h2>
+<table><tr><th>Delay reason</th><th>Events</th><th>Attributed days</th>
+<th>Share</th><th>Cumulative</th></tr>
+<tr><td>Customer resource availability</td><td>270</td><td>3,043</td><td>19.5%</td><td>19.5%</td></tr>
+<tr><td>Scope change</td><td>214</td><td>2,991</td><td>19.2%</td><td>38.7%</td></tr>
+<tr><td>Integration / API dependency</td><td>204</td><td>2,917</td><td>18.7%</td><td>57.4%</td></tr>
+<tr><td>Customer data quality</td><td>153</td><td>2,108</td><td>13.5%</td><td>70.9%</td></tr>
+<tr><td>Vendor capacity</td><td>94</td><td>1,481</td><td>9.5%</td><td>80.4%</td></tr></table></div>
+<p class="note">Honesty note: a .pbix cannot be authored in this environment. This mockup
+plus DAX_measures.md and dashboard_spec.md define the report for rebuild in Power BI
+Desktop from data/*.csv. No real employer or customer data is used anywhere.</p>
+</body></html>

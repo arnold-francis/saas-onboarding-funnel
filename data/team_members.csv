@@ -1,0 +1,25 @@
+member_id,member_label,role,region,tenure_band
+IS-01,Specialist 01,Implementation Specialist,Europe,3-5 yrs
+IS-02,Specialist 02,Implementation Specialist,North America,5+ yrs
+IS-03,Specialist 03,Implementation Specialist,North America,5+ yrs
+IS-04,Specialist 04,Implementation Specialist,North America,1-3 yrs
+IS-05,Specialist 05,Implementation Specialist,North America,0-1 yr
+IS-06,Specialist 06,Implementation Specialist,APAC,1-3 yrs
+IS-07,Specialist 07,Implementation Specialist,Europe,5+ yrs
+IS-08,Specialist 08,Implementation Specialist,Europe,1-3 yrs
+IS-09,Specialist 09,Implementation Specialist,Europe,1-3 yrs
+IS-10,Specialist 10,Implementation Specialist,LATAM,0-1 yr
+IS-11,Specialist 11,Implementation Specialist,North America,0-1 yr
+IS-12,Specialist 12,Implementation Specialist,Europe,0-1 yr
+IS-13,Specialist 13,Implementation Specialist,North America,5+ yrs
+IS-14,Specialist 14,Implementation Specialist,North America,1-3 yrs
+CSM-01,CSM 01,Customer Success Manager,North America,1-3 yrs
+CSM-02,CSM 02,Customer Success Manager,LATAM,3-5 yrs
+CSM-03,CSM 03,Customer Success Manager,North America,0-1 yr
+CSM-04,CSM 04,Customer Success Manager,North America,5+ yrs
+CSM-05,CSM 05,Customer Success Manager,Europe,3-5 yrs
+CSM-06,CSM 06,Customer Success Manager,North America,0-1 yr
+CSM-07,CSM 07,Customer Success Manager,APAC,3-5 yrs
+CSM-08,CSM 08,Customer Success Manager,North America,1-3 yrs
+CSM-09,CSM 09,Customer Success Manager,North America,1-3 yrs
+CSM-10,CSM 10,Customer Success Manager,North America,3-5 yrs

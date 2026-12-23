@@ -1,0 +1,4 @@
+# Regenerable via python/generate_data.py (seed 11) and python/analysis.py
+outputs/charts/*.png
+__pycache__/
+*.db

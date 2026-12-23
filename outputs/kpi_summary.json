@@ -1,0 +1,406 @@
+{
+  "data_note": "ALL DATA SYNTHETIC (seed 11). No real employer/customer data.",
+  "as_of_date": "2025-12-31",
+  "implementations": 960,
+  "customers": 820,
+  "kickoff_window": [
+    "2024-01-01",
+    "2025-09-30"
+  ],
+  "status_mix": {
+    "Live": 870,
+    "Cancelled": 43,
+    "In Hypercare": 24,
+    "In Progress": 22,
+    "Stalled": 1
+  },
+  "reached_go_live": 894,
+  "go_live_rate_pct_all_cohorts": 93.12,
+  "mature_cohort": {
+    "definition": "kickoff <= 2025-03-31 (go-live/cancel observable by 2025-12-31)",
+    "implementations": 687,
+    "go_live_rate_pct": 95.2,
+    "cancelled_pct": 4.8
+  },
+  "cancelled": 43,
+  "median_ttv_days": 69.0,
+  "mean_ttv_days": 84.2,
+  "median_planned_ttv_days": 74.0,
+  "median_ttv_ratio": 1.135,
+  "mean_delay_days": 15.2,
+  "on_time_pct_of_live": 34.12,
+  "funnel": [
+    {
+      "stage_order": 1,
+      "stage": "Kickoff",
+      "projects_reached": 960,
+      "pct_of_kickoffs": 100.0,
+      "stage_to_stage_pct": null
+    },
+    {
+      "stage_order": 2,
+      "stage": "Discovery",
+      "projects_reached": 960,
+      "pct_of_kickoffs": 100.0,
+      "stage_to_stage_pct": 100.0
+    },
+    {
+      "stage_order": 3,
+      "stage": "Configuration",
+      "projects_reached": 949,
+      "pct_of_kickoffs": 98.85,
+      "stage_to_stage_pct": 98.85
+    },
+    {
+      "stage_order": 4,
+      "stage": "Data Migration",
+      "projects_reached": 941,
+      "pct_of_kickoffs": 98.02,
+      "stage_to_stage_pct": 99.16
+    },
+    {
+      "stage_order": 5,
+      "stage": "UAT",
+      "projects_reached": 926,
+      "pct_of_kickoffs": 96.46,
+      "stage_to_stage_pct": 98.41
+    },
+    {
+      "stage_order": 6,
+      "stage": "Training",
+      "projects_reached": 912,
+      "pct_of_kickoffs": 95.0,
+      "stage_to_stage_pct": 98.49
+    },
+    {
+      "stage_order": 7,
+      "stage": "Go-Live",
+      "projects_reached": 897,
+      "pct_of_kickoffs": 93.44,
+      "stage_to_stage_pct": 98.36
+    },
+    {
+      "stage_order": 8,
+      "stage": "Hypercare",
+      "projects_reached": 894,
+      "pct_of_kickoffs": 93.12,
+      "stage_to_stage_pct": 99.67
+    }
+  ],
+  "by_segment": {
+    "Enterprise": {
+      "implementations": 188,
+      "reached_go_live": 161,
+      "median_ttv_days": 158.0,
+      "mean_ttv_days": 167.4,
+      "median_planned_ttv_days": 128.0,
+      "mean_delay_days": 39.4,
+      "on_time_pct": 18.63,
+      "mean_adoption_90d_pct": 75.64,
+      "churn_12m_pct": 4.35,
+      "expansion_12m_pct": 41.3,
+      "mean_uat_defects": 24.8
+    },
+    "Mid-Market": {
+      "implementations": 340,
+      "reached_go_live": 321,
+      "median_ttv_days": 86.0,
+      "mean_ttv_days": 89.7,
+      "median_planned_ttv_days": 74.0,
+      "mean_delay_days": 15.7,
+      "on_time_pct": 31.15,
+      "mean_adoption_90d_pct": 75.39,
+      "churn_12m_pct": 4.35,
+      "expansion_12m_pct": 24.64,
+      "mean_uat_defects": 17.6
+    },
+    "SMB": {
+      "implementations": 432,
+      "reached_go_live": 412,
+      "median_ttv_days": 45.0,
+      "mean_ttv_days": 47.3,
+      "median_planned_ttv_days": 42.0,
+      "mean_delay_days": 5.3,
+      "on_time_pct": 42.48,
+      "mean_adoption_90d_pct": 76.04,
+      "churn_12m_pct": 3.3,
+      "expansion_12m_pct": 25.94,
+      "mean_uat_defects": 12.3
+    }
+  },
+  "by_product_tier": {
+    "Enterprise": {
+      "implementations": 247,
+      "reached_go_live": 219,
+      "median_ttv_days": 119.0,
+      "mean_ttv_days": 129.8,
+      "median_planned_ttv_days": 128.0,
+      "mean_delay_days": 30.9,
+      "on_time_pct": 18.72,
+      "mean_adoption_90d_pct": 77.55,
+      "churn_12m_pct": 7.04,
+      "expansion_12m_pct": 33.8,
+      "mean_uat_defects": 20.9
+    },
+    "Professional": {
+      "implementations": 405,
+      "reached_go_live": 381,
+      "median_ttv_days": 74.0,
+      "mean_ttv_days": 83.9,
+      "median_planned_ttv_days": 74.0,
+      "mean_delay_days": 14.1,
+      "on_time_pct": 34.65,
+      "mean_adoption_90d_pct": 75.1,
+      "churn_12m_pct": 1.63,
+      "expansion_12m_pct": 28.8,
+      "mean_uat_defects": 16.9
+    },
+    "Starter": {
+      "implementations": 308,
+      "reached_go_live": 294,
+      "median_ttv_days": 47.0,
+      "mean_ttv_days": 50.5,
+      "median_planned_ttv_days": 42.0,
+      "mean_delay_days": 5.0,
+      "on_time_pct": 44.9,
+      "mean_adoption_90d_pct": 75.36,
+      "churn_12m_pct": 4.96,
+      "expansion_12m_pct": 21.99,
+      "mean_uat_defects": 12.8
+    }
+  },
+  "stage_bottleneck": [
+    {
+      "stage_order": 1,
+      "stage": "Kickoff",
+      "completed": 960,
+      "median_days": 4.0,
+      "mean_days": 5.32,
+      "mean_planned_days": 4.49,
+      "mean_excess_days": 0.83,
+      "total_excess_days": 798.0,
+      "share_of_all_excess_pct": 4.8
+    },
+    {
+      "stage_order": 2,
+      "stage": "Discovery",
+      "completed": 949,
+      "median_days": 11.0,
+      "mean_days": 13.39,
+      "mean_planned_days": 11.31,
+      "mean_excess_days": 2.09,
+      "total_excess_days": 1980.0,
+      "share_of_all_excess_pct": 12.0
+    },
+    {
+      "stage_order": 3,
+      "stage": "Configuration",
+      "completed": 941,
+      "median_days": 16.0,
+      "mean_days": 21.11,
+      "mean_planned_days": 16.75,
+      "mean_excess_days": 4.36,
+      "total_excess_days": 4101.0,
+      "share_of_all_excess_pct": 24.8
+    },
+    {
+      "stage_order": 4,
+      "stage": "Data Migration",
+      "completed": 926,
+      "median_days": 13.0,
+      "mean_days": 17.74,
+      "mean_planned_days": 13.5,
+      "mean_excess_days": 4.24,
+      "total_excess_days": 3925.0,
+      "share_of_all_excess_pct": 23.7
+    },
+    {
+      "stage_order": 5,
+      "stage": "UAT",
+      "completed": 912,
+      "median_days": 12.0,
+      "mean_days": 14.18,
+      "mean_planned_days": 11.54,
+      "mean_excess_days": 2.63,
+      "total_excess_days": 2400.0,
+      "share_of_all_excess_pct": 14.5
+    },
+    {
+      "stage_order": 6,
+      "stage": "Training",
+      "completed": 897,
+      "median_days": 7.0,
+      "mean_days": 8.85,
+      "mean_planned_days": 7.71,
+      "mean_excess_days": 1.14,
+      "total_excess_days": 1020.0,
+      "share_of_all_excess_pct": 6.2
+    },
+    {
+      "stage_order": 7,
+      "stage": "Go-Live",
+      "completed": 894,
+      "median_days": 5.0,
+      "mean_days": 5.36,
+      "mean_planned_days": 4.44,
+      "mean_excess_days": 0.92,
+      "total_excess_days": 821.0,
+      "share_of_all_excess_pct": 5.0
+    },
+    {
+      "stage_order": 8,
+      "stage": "Hypercare",
+      "completed": 870,
+      "median_days": 18.0,
+      "mean_days": 20.95,
+      "mean_planned_days": 19.22,
+      "mean_excess_days": 1.73,
+      "total_excess_days": 1507.0,
+      "share_of_all_excess_pct": 9.1
+    }
+  ],
+  "delay_pareto": [
+    {
+      "delay_reason": "Customer resource availability",
+      "blocker_events": 270,
+      "projects_affected": 210,
+      "attributed_delay_days": 3043,
+      "share_pct": 19.5,
+      "cumulative_share_pct": 19.5
+    },
+    {
+      "delay_reason": "Scope change",
+      "blocker_events": 214,
+      "projects_affected": 189,
+      "attributed_delay_days": 2991,
+      "share_pct": 19.2,
+      "cumulative_share_pct": 38.7
+    },
+    {
+      "delay_reason": "Integration / API dependency",
+      "blocker_events": 204,
+      "projects_affected": 180,
+      "attributed_delay_days": 2917,
+      "share_pct": 18.7,
+      "cumulative_share_pct": 57.4
+    },
+    {
+      "delay_reason": "Customer data quality",
+      "blocker_events": 153,
+      "projects_affected": 153,
+      "attributed_delay_days": 2108,
+      "share_pct": 13.5,
+      "cumulative_share_pct": 70.9
+    },
+    {
+      "delay_reason": "Vendor capacity",
+      "blocker_events": 94,
+      "projects_affected": 91,
+      "attributed_delay_days": 1481,
+      "share_pct": 9.5,
+      "cumulative_share_pct": 80.4
+    },
+    {
+      "delay_reason": "UAT defects / rework",
+      "blocker_events": 144,
+      "projects_affected": 142,
+      "attributed_delay_days": 1396,
+      "share_pct": 9.0,
+      "cumulative_share_pct": 89.4
+    },
+    {
+      "delay_reason": "Security / compliance review",
+      "blocker_events": 94,
+      "projects_affected": 87,
+      "attributed_delay_days": 946,
+      "share_pct": 6.1,
+      "cumulative_share_pct": 95.5
+    },
+    {
+      "delay_reason": "Training attendance / scheduling",
+      "blocker_events": 79,
+      "projects_affected": 79,
+      "attributed_delay_days": 713,
+      "share_pct": 4.6,
+      "cumulative_share_pct": 100.1
+    }
+  ],
+  "delay_by_owner_days": {
+    "Customer": 5864,
+    "Shared": 5333,
+    "Third party": 2917,
+    "Vendor": 1481
+  },
+  "blocker_events": 1252,
+  "projects_with_blocker": 554,
+  "mean_uat_defects": 16.6,
+  "mean_uat_rework_cycles": 1.18,
+  "pct_2plus_rework_cycles": 30.4,
+  "adoption_90d": {
+    "n": 797,
+    "mean_pct": 75.74,
+    "mean_health_score": 72.0
+  },
+  "churn_expansion_12m": {
+    "observable_n": 396,
+    "churn_pct": 3.79,
+    "expansion_pct": 27.27,
+    "expansion_arr_usd": 2426376.0
+  },
+  "lateness_bands": {
+    "On time (<=1.00x)": {
+      "live_projects": 305,
+      "mean_adoption_90d_pct": 79.38,
+      "churn_observable_n": 155,
+      "churn_12m_pct": 1.29,
+      "expansion_12m_pct": 32.9
+    },
+    "Slightly late (1.00-1.25x)": {
+      "live_projects": 249,
+      "mean_adoption_90d_pct": 78.49,
+      "churn_observable_n": 104,
+      "churn_12m_pct": 0.96,
+      "expansion_12m_pct": 31.73
+    },
+    "Late (1.25-1.50x)": {
+      "live_projects": 174,
+      "mean_adoption_90d_pct": 73.24,
+      "churn_observable_n": 76,
+      "churn_12m_pct": 9.21,
+      "expansion_12m_pct": 14.47
+    },
+    "Very late (>1.50x)": {
+      "live_projects": 166,
+      "mean_adoption_90d_pct": 67.04,
+      "churn_observable_n": 61,
+      "churn_12m_pct": 8.2,
+      "expansion_12m_pct": 21.31
+    }
+  },
+  "training_bands": {
+    "Low (<60%)": {
+      "projects": 44,
+      "mean_adoption_90d_pct": 66.29,
+      "mean_health_90d": 61.89
+    },
+    "Medium (60-80%)": {
+      "projects": 316,
+      "mean_adoption_90d_pct": 72.79,
+      "mean_health_90d": 69.66
+    },
+    "High (>=80%)": {
+      "projects": 437,
+      "mean_adoption_90d_pct": 78.82,
+      "mean_health_90d": 74.71
+    }
+  },
+  "correlations_with_adoption_90d": {
+    "ttv_ratio": -0.433,
+    "training_attendance_pct": 0.365,
+    "uat_defects": -0.125
+  },
+  "specialist_median_ttv_ratio_range": [
+    0.905,
+    1.432
+  ]
+}

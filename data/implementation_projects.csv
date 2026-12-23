@@ -1,0 +1,961 @@
+project_id,customer_id,segment,product_tier,kickoff_date,planned_go_live_date,actual_go_live_date,status,current_stage,planned_ttv_days,time_to_value_days,delay_days,on_time_flag,primary_delay_reason,blocker_count,implementation_specialist_id,csm_id,complexity_score,integrations_count,data_migration_records,data_quality_score,uat_defects,uat_rework_cycles,training_sessions,training_attendance_pct,adoption_30d_pct,adoption_90d_pct,health_score_90d,churned_12m_flag,expanded_12m_flag,expansion_arr_usd
+PROJ-0001,CUST-0327,SMB,Starter,2025-04-27,2025-06-08,2025-07-05,Live,Hypercare,42,69.0,27.0,0.0,Customer data quality,2,IS-05,CSM-05,3.1,1,1863,63.5,10.0,2.0,3.0,82.8,70.8,80.8,70.9,,,
+PROJ-0002,CUST-0036,Mid-Market,Enterprise,2025-07-19,2025-10-01,2025-10-08,Live,Hypercare,74,81.0,7.0,0.0,Customer data quality,1,IS-08,CSM-10,3.9,1,66947,61.3,15.0,1.0,5.0,76.5,64.5,,,,,
+PROJ-0003,CUST-0410,Mid-Market,Starter,2025-09-23,2025-12-06,,In Progress,Training,74,,,,Integration / API dependency,2,IS-03,CSM-04,6.0,5,171691,79.4,15.0,1.0,4.0,100.0,,,,,,
+PROJ-0004,CUST-0372,Mid-Market,Professional,2024-06-04,2024-08-17,2024-08-23,Live,Hypercare,74,80.0,6.0,0.0,Integration / API dependency,1,IS-08,CSM-09,5.2,8,40411,47.9,24.0,0.0,4.0,65.6,61.4,71.2,51.4,0.0,0.0,0.0
+PROJ-0005,CUST-0730,SMB,Starter,2024-04-21,2024-06-02,2024-05-31,Live,Hypercare,42,40.0,-2.0,1.0,No material blocker,0,IS-01,CSM-09,4.2,1,10703,99.0,11.0,1.0,3.0,82.6,56.9,66.6,66.3,0.0,1.0,4349.2
+PROJ-0006,CUST-0571,SMB,Starter,2024-06-04,2024-07-16,2024-07-11,Live,Hypercare,42,37.0,-5.0,1.0,No material blocker,0,IS-09,CSM-02,1.8,0,12442,65.5,7.0,1.0,4.0,94.9,74.0,79.0,82.7,0.0,0.0,0.0
+PROJ-0007,CUST-0001,Mid-Market,Professional,2025-01-29,2025-04-13,2025-05-09,Live,Hypercare,74,100.0,26.0,0.0,Customer data quality,2,IS-12,CSM-07,8.9,3,154615,96.3,29.0,2.0,6.0,72.9,67.9,73.3,65.7,,,
+PROJ-0008,CUST-0153,SMB,Starter,2024-01-24,2024-03-06,2024-04-20,Live,Hypercare,42,87.0,45.0,0.0,Vendor capacity,5,IS-07,CSM-08,4.2,0,6545,80.1,10.0,1.0,4.0,83.7,49.6,59.5,52.3,0.0,0.0,0.0
+PROJ-0009,CUST-0383,Enterprise,Enterprise,2025-04-15,2025-08-21,,In Progress,Data Migration,128,,,,Vendor capacity,3,IS-11,CSM-09,4.3,6,86915,88.7,,,,,,,,,,
+PROJ-0010,CUST-0435,Enterprise,Professional,2024-10-03,2025-02-08,2025-04-23,Live,Hypercare,128,202.0,74.0,0.0,Security / compliance review,5,IS-09,CSM-09,5.7,3,368516,46.5,26.0,2.0,7.0,96.9,66.4,78.1,58.3,,,
+PROJ-0011,CUST-0227,Enterprise,Professional,2024-11-20,2025-03-28,2025-06-11,Live,Hypercare,128,203.0,75.0,0.0,Integration / API dependency,4,IS-05,CSM-04,4.4,6,466440,77.4,13.0,0.0,8.0,74.7,66.6,77.9,73.4,,,
+PROJ-0012,CUST-0469,SMB,Starter,2025-03-11,2025-04-22,2025-05-02,Live,Hypercare,42,52.0,10.0,0.0,No material blocker,0,IS-09,CSM-03,1.7,1,6213,70.4,6.0,3.0,3.0,83.8,59.4,66.3,87.4,,,
+PROJ-0013,CUST-0674,SMB,Starter,2024-08-03,2024-09-14,2024-08-30,Live,Hypercare,42,27.0,-15.0,1.0,No material blocker,0,IS-08,CSM-10,1.0,0,29277,70.2,5.0,0.0,2.0,94.6,73.9,83.6,76.7,0.0,1.0,8906.62
+PROJ-0014,CUST-0437,SMB,Starter,2024-07-02,2024-08-13,2024-09-06,Live,Hypercare,42,66.0,24.0,0.0,UAT defects / rework,2,IS-07,CSM-08,2.5,1,18074,79.5,6.0,0.0,2.0,71.6,71.6,81.2,92.3,0.0,1.0,3685.89
+PROJ-0015,CUST-0560,Mid-Market,Professional,2024-07-01,2024-09-13,2024-09-23,Live,Hypercare,74,84.0,10.0,0.0,No material blocker,0,IS-06,CSM-05,3.1,3,34861,86.1,12.0,0.0,4.0,87.9,73.7,80.8,84.3,0.0,0.0,0.0
+PROJ-0016,CUST-0249,SMB,Starter,2025-07-11,2025-08-22,2025-09-04,Live,Hypercare,42,55.0,13.0,0.0,Security / compliance review,2,IS-03,CSM-03,2.5,2,6952,80.9,4.0,0.0,3.0,58.5,65.4,72.2,70.0,,,
+PROJ-0017,CUST-0275,SMB,Starter,2025-04-04,2025-05-16,2025-05-17,Live,Hypercare,42,43.0,1.0,0.0,No material blocker,0,IS-02,CSM-03,4.7,1,16808,58.3,10.0,1.0,4.0,92.3,61.6,71.5,58.0,,,
+PROJ-0018,CUST-0782,Mid-Market,Enterprise,2024-05-14,2024-07-27,2024-09-05,Live,Hypercare,74,114.0,40.0,0.0,Customer data quality,2,IS-02,CSM-02,8.2,6,27859,94.2,26.0,2.0,6.0,91.7,65.6,75.1,69.0,0.0,1.0,29348.26
+PROJ-0019,CUST-0371,SMB,Professional,2025-03-12,2025-04-23,2025-04-24,Live,Hypercare,42,43.0,1.0,0.0,No material blocker,0,IS-14,CSM-03,4.2,0,9984,79.9,8.0,0.0,3.0,84.2,73.3,82.2,86.4,,,
+PROJ-0020,CUST-0373,Enterprise,Enterprise,2025-06-10,2025-10-16,2025-11-01,Live,Hypercare,128,144.0,16.0,0.0,UAT defects / rework,1,IS-06,CSM-02,8.6,5,158996,99.0,24.0,3.0,7.0,92.4,77.0,,,,,
+PROJ-0021,CUST-0507,Mid-Market,Professional,2024-09-18,2024-12-01,2024-12-01,Live,Hypercare,74,74.0,0.0,1.0,No material blocker,0,IS-06,CSM-08,3.7,2,9013,58.7,17.0,0.0,6.0,67.6,77.4,87.7,76.9,0.0,0.0,0.0
+PROJ-0022,CUST-0495,Mid-Market,Enterprise,2025-06-04,2025-08-17,2025-09-13,Live,Hypercare,74,101.0,27.0,0.0,Customer data quality,3,IS-04,CSM-07,4.2,1,9640,75.2,17.0,1.0,6.0,94.7,69.9,79.4,78.1,,,
+PROJ-0023,CUST-0800,Mid-Market,Professional,2025-07-21,2025-10-03,2025-09-18,Live,Hypercare,74,59.0,-15.0,1.0,No material blocker,0,IS-04,CSM-02,7.2,3,25855,72.4,25.0,5.0,4.0,72.8,49.6,57.1,60.2,,,
+PROJ-0024,CUST-0273,Enterprise,Enterprise,2024-11-21,2025-03-29,2025-05-09,Live,Hypercare,128,169.0,41.0,0.0,Integration / API dependency,2,IS-13,CSM-06,5.6,3,533320,85.0,12.0,1.0,9.0,85.2,77.8,88.7,80.4,,,
+PROJ-0025,CUST-0144,SMB,Starter,2024-10-19,2024-11-30,2024-12-17,Live,Hypercare,42,59.0,17.0,0.0,UAT defects / rework,1,IS-12,CSM-10,5.0,1,9464,57.3,13.0,3.0,3.0,80.0,53.6,65.1,70.1,1.0,0.0,0.0
+PROJ-0026,CUST-0135,Mid-Market,Professional,2024-09-04,2024-11-17,2024-11-05,Live,Hypercare,74,62.0,-12.0,1.0,No material blocker,0,IS-04,CSM-05,3.6,3,408551,69.8,14.0,1.0,5.0,65.4,62.2,71.3,66.8,0.0,0.0,0.0
+PROJ-0027,CUST-0035,SMB,Professional,2024-03-03,2024-04-14,2024-04-23,Live,Hypercare,42,51.0,9.0,0.0,No material blocker,0,IS-11,CSM-09,3.7,2,6250,86.0,11.0,1.0,3.0,100.0,74.5,79.0,72.1,0.0,0.0,0.0
+PROJ-0028,CUST-0536,Enterprise,Enterprise,2025-07-14,2025-11-19,2025-12-19,In Hypercare,Hypercare,128,158.0,30.0,0.0,Customer data quality,2,IS-06,CSM-01,7.7,9,442085,77.2,31.0,1.0,7.0,71.2,,,,,,
+PROJ-0029,CUST-0496,SMB,Professional,2025-03-13,2025-04-24,2025-04-26,Live,Hypercare,42,44.0,2.0,0.0,UAT defects / rework,2,IS-09,CSM-10,3.6,1,5228,94.7,14.0,0.0,4.0,79.3,47.0,53.5,60.2,,,
+PROJ-0030,CUST-0511,Mid-Market,Professional,2024-11-04,2025-01-17,2025-03-25,Live,Hypercare,74,141.0,67.0,0.0,Customer resource availability,5,IS-06,CSM-08,4.5,3,51888,97.3,14.0,4.0,6.0,59.7,42.7,49.1,43.1,,,
+PROJ-0031,CUST-0124,SMB,Professional,2024-01-29,2024-03-11,2024-03-04,Live,Hypercare,42,35.0,-7.0,1.0,No material blocker,0,IS-11,CSM-07,1.0,1,17772,81.0,15.0,2.0,3.0,90.9,80.9,90.9,84.0,0.0,0.0,0.0
+PROJ-0032,CUST-0403,SMB,Professional,2024-05-13,2024-06-24,2024-06-13,Live,Hypercare,42,31.0,-11.0,1.0,No material blocker,0,IS-14,CSM-05,5.1,0,9305,75.6,13.0,0.0,3.0,81.1,76.1,83.8,87.5,0.0,1.0,10675.82
+PROJ-0033,CUST-0756,Mid-Market,Professional,2025-04-23,2025-07-06,2025-08-03,Live,Hypercare,74,102.0,28.0,0.0,UAT defects / rework,3,IS-12,CSM-07,6.3,3,20799,46.0,16.0,1.0,5.0,78.6,64.1,73.6,66.7,,,
+PROJ-0034,CUST-0285,SMB,Starter,2024-11-20,2025-01-01,2024-12-31,Live,Hypercare,42,41.0,-1.0,1.0,No material blocker,0,IS-10,CSM-02,1.9,0,4892,67.1,7.0,1.0,4.0,98.4,74.2,80.8,95.1,0.0,0.0,0.0
+PROJ-0035,CUST-0667,Mid-Market,Professional,2025-05-01,2025-07-14,2025-06-24,Live,Hypercare,74,54.0,-20.0,1.0,No material blocker,0,IS-01,CSM-04,2.9,3,178748,97.2,8.0,0.0,4.0,93.2,78.9,84.1,86.4,,,
+PROJ-0036,CUST-0646,Mid-Market,Professional,2025-02-18,2025-05-03,2025-05-08,Live,Hypercare,74,79.0,5.0,0.0,UAT defects / rework,1,IS-02,CSM-04,2.9,5,63576,61.5,25.0,0.0,6.0,100.0,70.8,82.8,89.9,,,
+PROJ-0037,CUST-0009,SMB,Enterprise,2025-09-19,2025-10-31,2025-10-24,Live,Hypercare,42,35.0,-7.0,1.0,No material blocker,0,IS-01,CSM-03,7.4,2,3245,83.2,19.0,0.0,3.0,86.1,95.9,,,,,
+PROJ-0038,CUST-0722,Enterprise,Professional,2024-08-04,2024-12-10,2024-11-05,Live,Hypercare,128,93.0,-35.0,1.0,No material blocker,0,IS-09,CSM-05,8.5,7,668869,74.5,25.0,5.0,8.0,77.1,69.6,81.4,85.7,0.0,1.0,90494.39
+PROJ-0039,CUST-0084,Enterprise,Professional,2025-03-13,2025-07-19,2025-07-22,Live,Hypercare,128,131.0,3.0,0.0,No material blocker,0,IS-06,CSM-09,8.1,14,104652,82.6,41.0,4.0,7.0,99.2,54.2,66.1,78.8,,,
+PROJ-0040,CUST-0611,Enterprise,Professional,2025-01-29,2025-06-06,2025-08-23,Live,Hypercare,128,206.0,78.0,0.0,Integration / API dependency,6,IS-03,CSM-08,7.0,7,214890,71.8,32.0,3.0,8.0,88.8,71.2,81.3,65.0,,,
+PROJ-0041,CUST-0818,SMB,Professional,2025-08-01,2025-09-12,2025-08-30,Live,Hypercare,42,29.0,-13.0,1.0,No material blocker,0,IS-04,CSM-05,1.0,0,13727,90.8,4.0,0.0,4.0,79.4,71.9,81.5,80.0,,,
+PROJ-0042,CUST-0737,Enterprise,Professional,2024-08-04,2024-12-10,2025-05-08,Live,Hypercare,128,277.0,149.0,0.0,Scope change,5,IS-13,CSM-08,7.5,8,303615,73.7,21.0,0.0,7.0,88.9,42.5,46.6,35.4,,,
+PROJ-0043,CUST-0030,Mid-Market,Professional,2024-08-01,2024-10-14,2024-11-15,Live,Hypercare,74,106.0,32.0,0.0,Customer data quality,2,IS-03,CSM-10,8.9,5,52462,56.7,23.0,5.0,5.0,92.1,70.2,81.8,77.8,0.0,1.0,15742.25
+PROJ-0044,CUST-0253,Mid-Market,Enterprise,2024-08-30,2024-11-12,2025-02-22,Live,Hypercare,74,176.0,102.0,0.0,Integration / API dependency,5,IS-03,CSM-09,7.5,5,45539,55.1,26.0,2.0,6.0,82.9,45.1,52.2,44.0,,,
+PROJ-0045,CUST-0655,SMB,Starter,2025-03-06,2025-04-17,2025-05-08,Live,Hypercare,42,63.0,21.0,0.0,Scope change,2,IS-12,CSM-07,3.6,2,11588,68.4,12.0,1.0,4.0,59.6,61.8,70.5,70.7,,,
+PROJ-0046,CUST-0286,SMB,Professional,2024-10-23,2024-12-04,2024-11-23,Live,Hypercare,42,31.0,-11.0,1.0,No material blocker,0,IS-05,CSM-06,2.1,1,5793,96.2,5.0,0.0,4.0,82.4,54.5,65.2,62.7,0.0,0.0,0.0
+PROJ-0047,CUST-0139,SMB,Starter,2024-08-29,2024-10-10,2024-11-05,Live,Hypercare,42,68.0,26.0,0.0,Customer data quality,2,IS-11,CSM-06,4.3,1,5162,58.5,17.0,1.0,2.0,84.9,79.1,85.7,74.9,0.0,1.0,2477.31
+PROJ-0048,CUST-0491,Enterprise,Enterprise,2025-05-29,2025-10-04,2025-10-25,Live,Hypercare,128,149.0,21.0,0.0,UAT defects / rework,1,IS-08,CSM-04,7.0,4,266462,63.8,19.0,3.0,9.0,87.7,73.8,,,,,
+PROJ-0049,CUST-0329,Mid-Market,Enterprise,2024-02-03,2024-04-17,2024-04-23,Live,Hypercare,74,80.0,6.0,0.0,Customer resource availability,1,IS-08,CSM-03,5.1,3,40543,56.9,17.0,2.0,4.0,96.0,96.8,98.0,76.5,0.0,0.0,0.0
+PROJ-0050,CUST-0488,SMB,Starter,2025-07-05,2025-08-16,2025-08-13,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-14,CSM-03,2.7,0,5249,29.9,21.0,0.0,2.0,67.1,46.9,56.4,60.9,,,
+PROJ-0051,CUST-0311,SMB,Starter,2025-05-17,2025-06-28,2025-06-19,Live,Hypercare,42,33.0,-9.0,1.0,No material blocker,0,IS-10,CSM-09,3.0,0,7393,85.6,8.0,1.0,2.0,69.1,63.9,72.8,78.5,,,
+PROJ-0052,CUST-0393,Mid-Market,Enterprise,2024-12-23,2025-03-07,2025-04-09,Live,Hypercare,74,107.0,33.0,0.0,Integration / API dependency,3,IS-07,CSM-02,5.5,2,158921,47.0,18.0,0.0,6.0,72.5,55.1,60.9,68.4,,,
+PROJ-0053,CUST-0711,Enterprise,Enterprise,2025-01-14,2025-05-22,,Cancelled,Training,128,,,,Security / compliance review,1,IS-05,CSM-06,7.8,8,209785,73.6,26.0,3.0,7.0,86.6,,,,,,
+PROJ-0054,CUST-0134,SMB,Starter,2024-03-24,2024-05-05,2024-04-29,Live,Hypercare,42,36.0,-6.0,1.0,No material blocker,0,IS-13,CSM-10,3.4,2,5320,91.3,2.0,0.0,2.0,94.2,73.8,84.4,82.1,0.0,1.0,7201.81
+PROJ-0055,CUST-0682,Enterprise,Enterprise,2024-12-27,2025-05-04,2025-04-13,Live,Hypercare,128,107.0,-21.0,1.0,No material blocker,0,IS-01,CSM-04,6.7,3,577527,78.9,18.0,3.0,7.0,68.5,79.7,85.6,82.9,,,
+PROJ-0056,CUST-0396,Mid-Market,Enterprise,2024-10-14,2024-12-27,2025-01-04,Live,Hypercare,74,82.0,8.0,0.0,Integration / API dependency,1,IS-08,CSM-03,7.3,3,16021,67.4,19.0,0.0,4.0,70.4,82.3,87.7,98.0,,,
+PROJ-0057,CUST-0004,SMB,Enterprise,2025-05-04,2025-06-15,2025-07-09,Live,Hypercare,42,66.0,24.0,0.0,Customer data quality,2,IS-05,CSM-10,1.0,1,2002,43.6,6.0,0.0,4.0,78.1,81.2,90.9,82.4,,,
+PROJ-0058,CUST-0615,SMB,Professional,2024-08-30,2024-10-11,2024-10-25,Live,Hypercare,42,56.0,14.0,0.0,Scope change,1,IS-05,CSM-08,5.6,2,9263,59.0,13.0,0.0,2.0,72.7,51.6,59.8,64.9,0.0,0.0,0.0
+PROJ-0059,CUST-0786,Mid-Market,Professional,2024-03-14,2024-05-27,2024-05-27,Live,Hypercare,74,74.0,0.0,1.0,No material blocker,0,IS-14,CSM-02,4.3,1,57930,29.3,20.0,2.0,4.0,69.8,73.5,79.8,82.0,0.0,0.0,0.0
+PROJ-0060,CUST-0446,SMB,Professional,2024-03-08,2024-04-19,2024-05-18,Live,Hypercare,42,71.0,29.0,0.0,Customer resource availability,4,IS-06,CSM-07,1.0,0,7606,53.9,4.0,0.0,2.0,86.0,62.9,67.1,51.8,0.0,1.0,1605.68
+PROJ-0061,CUST-0183,SMB,Starter,2024-10-11,2024-11-22,2024-12-08,Live,Hypercare,42,58.0,16.0,0.0,Vendor capacity,1,IS-12,CSM-07,7.7,1,1238,62.1,14.0,1.0,4.0,77.1,66.5,74.2,71.2,0.0,0.0,0.0
+PROJ-0062,CUST-0240,SMB,Starter,2024-10-25,2024-12-06,2024-12-16,Live,Hypercare,42,52.0,10.0,0.0,Customer resource availability,1,IS-12,CSM-03,2.3,2,4239,93.0,12.0,1.0,4.0,91.8,64.3,69.0,61.0,0.0,0.0,0.0
+PROJ-0063,CUST-0744,SMB,Starter,2025-07-17,2025-08-28,2025-08-24,Live,Hypercare,42,38.0,-4.0,1.0,No material blocker,0,IS-08,CSM-09,6.1,1,7299,72.8,17.0,0.0,3.0,63.6,72.8,77.0,59.6,,,
+PROJ-0064,CUST-0181,Enterprise,Enterprise,2024-12-16,2025-04-23,2025-06-25,Live,Hypercare,128,191.0,63.0,0.0,Integration / API dependency,3,IS-02,CSM-05,8.4,10,193129,57.7,33.0,2.0,9.0,59.3,40.8,50.0,47.9,,,
+PROJ-0065,CUST-0248,SMB,Starter,2025-08-13,2025-09-24,2025-09-24,Live,Hypercare,42,42.0,0.0,1.0,No material blocker,0,IS-06,CSM-01,5.3,0,21334,56.3,16.0,1.0,2.0,82.2,74.5,84.7,85.8,,,
+PROJ-0066,CUST-0149,Enterprise,Enterprise,2024-07-19,2024-11-24,2024-11-06,Live,Hypercare,128,110.0,-18.0,1.0,No material blocker,0,IS-07,CSM-02,7.7,5,423459,66.4,18.0,1.0,9.0,79.1,61.1,70.6,76.9,0.0,0.0,0.0
+PROJ-0067,CUST-0802,Mid-Market,Starter,2024-09-23,2024-12-06,2025-01-01,Live,Hypercare,74,100.0,26.0,0.0,Customer data quality,3,IS-04,CSM-04,5.2,4,67266,61.6,22.0,4.0,4.0,82.4,67.4,75.2,50.2,,,
+PROJ-0068,CUST-0505,SMB,Starter,2025-09-14,2025-10-26,2025-10-19,Live,Hypercare,42,35.0,-7.0,1.0,No material blocker,0,IS-09,CSM-05,4.4,2,12414,82.4,15.0,2.0,2.0,86.9,77.5,,,,,
+PROJ-0069,CUST-0719,SMB,Professional,2024-02-14,2024-03-27,2024-03-23,Live,Hypercare,42,38.0,-4.0,1.0,No material blocker,0,IS-05,CSM-07,3.2,0,34379,82.5,8.0,0.0,4.0,73.8,65.6,71.4,71.4,0.0,0.0,0.0
+PROJ-0070,CUST-0723,SMB,Professional,2025-02-23,2025-04-06,2025-04-20,Live,Hypercare,42,56.0,14.0,0.0,Customer resource availability,1,IS-13,CSM-07,5.7,4,6395,62.0,16.0,0.0,3.0,96.6,54.8,66.1,66.3,,,
+PROJ-0071,CUST-0478,SMB,Starter,2024-06-04,2024-07-16,2024-08-25,Live,Hypercare,42,82.0,40.0,0.0,Scope change,5,IS-06,CSM-01,5.2,0,3159,67.3,11.0,0.0,3.0,70.2,50.3,58.9,48.6,0.0,0.0,0.0
+PROJ-0072,CUST-0353,SMB,Professional,2025-04-13,2025-05-25,2025-05-30,Live,Hypercare,42,47.0,5.0,0.0,Customer resource availability,1,IS-08,CSM-01,2.7,0,28856,99.0,3.0,0.0,4.0,68.8,71.6,82.5,69.0,,,
+PROJ-0073,CUST-0265,SMB,Professional,2024-04-12,2024-05-24,2024-05-31,Live,Hypercare,42,49.0,7.0,0.0,No material blocker,0,IS-14,CSM-01,4.1,1,8606,51.5,10.0,1.0,3.0,95.8,76.9,84.4,62.5,0.0,0.0,0.0
+PROJ-0074,CUST-0024,Mid-Market,Enterprise,2025-01-21,2025-04-05,2025-03-18,Live,Hypercare,74,56.0,-18.0,1.0,Customer resource availability,1,IS-02,CSM-09,5.2,3,38266,77.7,17.0,1.0,5.0,68.6,98.0,98.0,81.4,,,
+PROJ-0075,CUST-0070,Enterprise,Enterprise,2024-01-19,2024-05-26,2024-06-13,Live,Hypercare,128,146.0,18.0,0.0,Training attendance / scheduling,1,IS-06,CSM-08,5.8,7,1464828,54.9,29.0,5.0,8.0,87.3,59.7,68.9,63.9,0.0,0.0,0.0
+PROJ-0076,CUST-0577,Mid-Market,Enterprise,2025-05-10,2025-07-23,2025-09-10,Live,Hypercare,74,123.0,49.0,0.0,Scope change,4,IS-05,CSM-02,5.4,6,159648,71.1,21.0,3.0,5.0,72.6,64.0,70.8,71.9,,,
+PROJ-0077,CUST-0706,SMB,Starter,2024-04-21,2024-06-02,2024-06-10,Live,Hypercare,42,50.0,8.0,0.0,Scope change,1,IS-13,CSM-02,6.1,1,7167,90.6,18.0,0.0,4.0,81.6,65.0,69.3,68.5,0.0,0.0,0.0
+PROJ-0078,CUST-0233,SMB,Professional,2024-02-16,2024-03-29,2024-04-02,Live,Hypercare,42,46.0,4.0,0.0,No material blocker,0,IS-09,CSM-09,3.8,2,5398,79.6,13.0,0.0,4.0,65.2,74.9,81.3,84.6,0.0,0.0,0.0
+PROJ-0079,CUST-0610,Mid-Market,Enterprise,2024-07-25,2024-10-07,2024-09-23,Live,Hypercare,74,60.0,-14.0,1.0,No material blocker,0,IS-09,CSM-01,1.9,2,41369,72.0,9.0,0.0,5.0,82.4,78.0,89.3,80.4,0.0,1.0,6527.5
+PROJ-0080,CUST-0363,SMB,Starter,2025-09-01,2025-10-13,2025-10-14,Live,Hypercare,42,43.0,1.0,0.0,UAT defects / rework,1,IS-13,CSM-01,4.1,2,4166,67.3,9.0,0.0,4.0,80.6,85.5,,,,,
+PROJ-0081,CUST-0470,Enterprise,Professional,2024-12-06,2025-04-13,2025-05-10,Live,Hypercare,128,155.0,27.0,0.0,Customer resource availability,2,IS-06,CSM-08,4.8,4,245409,49.7,21.0,1.0,8.0,64.5,50.9,61.3,74.8,,,
+PROJ-0082,CUST-0187,SMB,Professional,2024-03-23,2024-05-04,2024-05-02,Live,Hypercare,42,40.0,-2.0,1.0,No material blocker,0,IS-05,CSM-05,5.6,4,9796,84.8,18.0,3.0,3.0,78.0,78.9,90.6,97.8,0.0,0.0,0.0
+PROJ-0083,CUST-0705,SMB,Starter,2024-06-11,2024-07-23,2024-08-03,Live,Hypercare,42,53.0,11.0,0.0,Integration / API dependency,1,IS-03,CSM-09,4.9,4,9873,85.8,18.0,2.0,3.0,70.8,48.3,54.2,51.9,0.0,0.0,0.0
+PROJ-0084,CUST-0784,SMB,Starter,2024-08-02,2024-09-13,,Cancelled,Discovery,42,,,,No material blocker,0,IS-05,CSM-01,3.6,0,5144,60.3,,,,,,,,,,
+PROJ-0085,CUST-0594,SMB,Starter,2024-02-23,2024-04-05,2024-04-17,Live,Hypercare,42,54.0,12.0,0.0,Security / compliance review,3,IS-13,CSM-01,6.8,2,22883,72.3,20.0,1.0,4.0,61.9,64.1,71.8,69.2,0.0,0.0,0.0
+PROJ-0086,CUST-0554,Enterprise,Enterprise,2025-08-20,2025-12-26,,In Progress,UAT,128,,,,Customer data quality,3,IS-12,CSM-09,6.8,5,910090,54.3,19.0,0.0,,,,,,,,
+PROJ-0087,CUST-0385,Enterprise,Enterprise,2025-01-29,2025-06-06,2025-06-23,Live,Hypercare,128,145.0,17.0,0.0,Scope change,1,IS-04,CSM-10,6.3,4,304120,51.4,24.0,3.0,8.0,79.2,76.0,86.6,77.0,,,
+PROJ-0088,CUST-0497,SMB,Starter,2024-02-08,2024-03-21,2024-03-13,Live,Hypercare,42,34.0,-8.0,1.0,No material blocker,0,IS-09,CSM-03,3.0,3,36173,77.8,12.0,0.0,4.0,100.0,87.1,94.4,97.8,0.0,0.0,0.0
+PROJ-0089,CUST-0175,SMB,Enterprise,2024-03-16,2024-04-27,2024-05-05,Live,Hypercare,42,50.0,8.0,0.0,No material blocker,0,IS-13,CSM-01,2.8,2,18136,50.0,18.0,0.0,3.0,84.3,85.2,96.9,78.4,0.0,0.0,0.0
+PROJ-0090,CUST-0056,SMB,Enterprise,2025-05-06,2025-06-17,2025-07-08,Live,Hypercare,42,63.0,21.0,0.0,UAT defects / rework,1,IS-06,CSM-02,3.1,1,8378,68.5,13.0,2.0,4.0,81.0,66.0,76.6,66.1,,,
+PROJ-0091,CUST-0334,SMB,Starter,2024-08-06,2024-09-17,2024-09-22,Live,Hypercare,42,47.0,5.0,0.0,No material blocker,0,IS-03,CSM-10,4.7,1,13107,79.2,11.0,0.0,2.0,92.0,67.7,73.4,70.2,0.0,0.0,0.0
+PROJ-0092,CUST-0326,SMB,Starter,2025-05-26,2025-07-07,2025-07-02,Live,Hypercare,42,37.0,-5.0,1.0,No material blocker,0,IS-12,CSM-02,4.8,0,8572,85.1,13.0,1.0,2.0,84.6,69.8,78.5,88.7,,,
+PROJ-0093,CUST-0566,SMB,Starter,2024-09-13,2024-10-25,2024-10-25,Live,Hypercare,42,42.0,0.0,1.0,No material blocker,0,IS-01,CSM-01,4.0,1,6810,58.1,13.0,1.0,4.0,62.4,50.7,56.8,64.1,0.0,0.0,0.0
+PROJ-0094,CUST-0007,Mid-Market,Enterprise,2025-06-02,2025-08-15,2025-09-05,Live,Hypercare,74,95.0,21.0,0.0,Vendor capacity,3,IS-13,CSM-04,6.7,7,27992,73.0,19.0,2.0,4.0,82.5,80.7,90.5,79.9,,,
+PROJ-0095,CUST-0299,Mid-Market,Professional,2024-08-21,2024-11-03,2024-12-29,Live,Hypercare,74,130.0,56.0,0.0,Scope change,4,IS-01,CSM-07,6.1,4,30846,59.3,18.0,2.0,5.0,94.6,72.4,76.8,72.9,0.0,0.0,0.0
+PROJ-0096,CUST-0376,Mid-Market,Enterprise,2024-12-18,2025-03-02,,Cancelled,Data Migration,74,,,,Scope change,1,IS-11,CSM-10,4.3,4,143591,71.0,,,,,,,,,,
+PROJ-0097,CUST-0520,SMB,Starter,2024-04-09,2024-05-21,2024-06-08,Live,Hypercare,42,60.0,18.0,0.0,Customer resource availability,2,IS-11,CSM-10,3.5,2,9092,80.7,8.0,1.0,2.0,98.7,73.9,81.1,75.8,0.0,0.0,0.0
+PROJ-0098,CUST-0614,SMB,Enterprise,2025-04-20,2025-06-01,2025-06-07,Live,Hypercare,42,48.0,6.0,0.0,No material blocker,0,IS-09,CSM-09,1.9,1,3797,82.7,7.0,1.0,3.0,63.2,72.2,79.4,78.7,,,
+PROJ-0099,CUST-0609,SMB,Professional,2025-01-02,2025-02-13,2025-03-16,Live,Hypercare,42,73.0,31.0,0.0,Scope change,3,IS-13,CSM-01,3.3,2,18614,99.0,13.0,0.0,4.0,79.9,54.3,63.3,55.8,,,
+PROJ-0100,CUST-0224,Enterprise,Professional,2025-08-28,2026-01-03,,In Progress,Data Migration,128,,,,Integration / API dependency,2,IS-13,CSM-06,8.8,7,540179,91.5,,,,,,,,,,
+PROJ-0101,CUST-0559,Enterprise,Enterprise,2024-03-17,2024-07-23,2024-07-22,Live,Hypercare,128,127.0,-1.0,1.0,No material blocker,0,IS-02,CSM-10,6.8,7,373784,68.3,28.0,5.0,7.0,92.8,65.6,74.8,55.7,0.0,1.0,96604.58
+PROJ-0102,CUST-0347,Mid-Market,Enterprise,2025-01-07,2025-03-22,2025-04-24,Live,Hypercare,74,107.0,33.0,0.0,Scope change,3,IS-06,CSM-03,6.5,3,70528,87.3,20.0,2.0,5.0,84.3,63.7,73.5,78.5,,,
+PROJ-0103,CUST-0177,SMB,Starter,2024-12-11,2025-01-22,2025-02-08,Live,Hypercare,42,59.0,17.0,0.0,Customer resource availability,1,IS-03,CSM-08,3.6,1,11176,96.0,14.0,1.0,3.0,100.0,76.8,87.6,88.0,,,
+PROJ-0104,CUST-0714,Mid-Market,Starter,2025-06-01,2025-08-14,2025-10-10,Live,Hypercare,74,131.0,57.0,0.0,Scope change,5,IS-14,CSM-07,6.5,3,44759,75.2,14.0,1.0,5.0,73.6,37.2,,,,,
+PROJ-0105,CUST-0483,Enterprise,Enterprise,2025-04-09,2025-08-15,2025-08-22,Live,Hypercare,128,135.0,7.0,0.0,UAT defects / rework,1,IS-01,CSM-03,8.1,3,456418,84.9,20.0,0.0,9.0,69.9,85.0,89.9,85.1,,,
+PROJ-0106,CUST-0320,Mid-Market,Enterprise,2025-07-26,2025-10-08,2025-10-14,Live,Hypercare,74,80.0,6.0,0.0,Customer resource availability,1,IS-13,CSM-05,3.2,3,107594,61.3,16.0,3.0,6.0,82.9,68.3,,,,,
+PROJ-0107,CUST-0203,Enterprise,Enterprise,2025-01-28,2025-06-05,2025-11-13,In Hypercare,Hypercare,128,289.0,161.0,0.0,Customer resource availability,6,IS-14,CSM-09,8.0,9,198330,67.0,31.0,3.0,9.0,75.6,33.1,,,,,
+PROJ-0108,CUST-0352,Mid-Market,Professional,2024-07-17,2024-09-29,2024-10-09,Live,Hypercare,74,84.0,10.0,0.0,Vendor capacity,1,IS-05,CSM-04,3.7,4,32824,86.7,19.0,2.0,6.0,70.5,73.5,79.9,69.3,0.0,0.0,0.0
+PROJ-0109,CUST-0434,SMB,Starter,2024-08-17,2024-09-28,2024-09-08,Live,Hypercare,42,22.0,-20.0,1.0,No material blocker,0,IS-10,CSM-08,2.2,0,9228,60.9,9.0,1.0,2.0,88.3,75.5,83.9,80.1,0.0,0.0,0.0
+PROJ-0110,CUST-0206,SMB,Starter,2024-09-17,2024-10-29,2024-11-26,Live,Hypercare,42,70.0,28.0,0.0,Customer data quality,4,IS-12,CSM-10,3.4,1,11156,80.5,7.0,1.0,2.0,72.8,52.0,58.7,47.5,0.0,0.0,0.0
+PROJ-0111,CUST-0634,SMB,Starter,2025-07-28,2025-09-08,2025-09-05,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-08,CSM-05,3.9,1,3007,62.5,12.0,1.0,3.0,85.7,75.3,86.0,82.0,,,
+PROJ-0112,CUST-0580,SMB,Professional,2024-01-28,2024-03-10,2024-03-14,Live,Hypercare,42,46.0,4.0,0.0,Scope change,1,IS-01,CSM-05,1.1,3,8785,90.5,17.0,0.0,2.0,85.6,67.6,78.6,89.7,0.0,0.0,0.0
+PROJ-0113,CUST-0115,Enterprise,Professional,2024-09-16,2025-01-22,2025-02-15,Live,Hypercare,128,152.0,24.0,0.0,Customer data quality,1,IS-14,CSM-08,6.7,4,547156,66.2,14.0,0.0,7.0,94.0,62.7,70.6,70.5,,,
+PROJ-0114,CUST-0555,Mid-Market,Professional,2024-06-01,2024-08-14,2024-08-17,Live,Hypercare,74,77.0,3.0,0.0,Scope change,1,IS-13,CSM-03,7.1,3,41353,77.0,17.0,2.0,5.0,95.1,78.5,88.9,83.1,0.0,1.0,16480.6
+PROJ-0115,CUST-0242,SMB,Starter,2025-06-02,2025-07-14,2025-08-15,Live,Hypercare,42,74.0,32.0,0.0,Customer resource availability,3,IS-03,CSM-06,9.6,1,16483,84.7,14.0,1.0,4.0,50.5,39.9,44.4,48.6,,,
+PROJ-0116,CUST-0254,Mid-Market,Professional,2025-07-31,2025-10-13,2025-10-04,Live,Hypercare,74,65.0,-9.0,1.0,No material blocker,0,IS-06,CSM-04,7.9,4,203358,71.7,21.0,1.0,6.0,72.0,70.8,,,,,
+PROJ-0117,CUST-0678,Mid-Market,Enterprise,2024-07-18,2024-09-30,2024-09-15,Live,Hypercare,74,59.0,-15.0,1.0,No material blocker,0,IS-02,CSM-07,3.1,4,111531,80.6,16.0,0.0,6.0,94.0,75.6,82.0,74.1,0.0,1.0,13716.32
+PROJ-0118,CUST-0018,Mid-Market,Professional,2024-11-02,2025-01-15,2025-03-13,Live,Hypercare,74,131.0,57.0,0.0,Scope change,4,IS-11,CSM-05,2.7,2,124289,51.6,16.0,2.0,5.0,67.5,52.2,60.6,62.3,,,
+PROJ-0119,CUST-0657,SMB,Starter,2025-04-01,2025-05-13,2025-05-23,Live,Hypercare,42,52.0,10.0,0.0,UAT defects / rework,1,IS-13,CSM-02,1.0,2,10224,46.6,14.0,0.0,4.0,97.7,76.1,87.9,88.4,,,
+PROJ-0120,CUST-0336,SMB,Professional,2025-05-24,2025-07-05,,Cancelled,Data Migration,42,,,,No material blocker,0,IS-05,CSM-09,6.4,2,17631,97.7,,,,,,,,,,
+PROJ-0121,CUST-0676,Enterprise,Professional,2024-04-17,2024-08-23,2024-10-15,Live,Hypercare,128,181.0,53.0,0.0,Integration / API dependency,3,IS-05,CSM-04,5.9,9,248467,92.7,22.0,1.0,7.0,89.6,70.4,80.1,73.3,0.0,0.0,0.0
+PROJ-0122,CUST-0360,Mid-Market,Professional,2025-01-03,2025-03-18,2025-04-11,Live,Hypercare,74,98.0,24.0,0.0,UAT defects / rework,3,IS-13,CSM-01,5.5,3,43888,79.1,14.0,0.0,4.0,84.0,67.6,79.0,78.7,,,
+PROJ-0123,CUST-0763,SMB,Professional,2024-05-10,2024-06-21,2024-06-17,Live,Hypercare,42,38.0,-4.0,1.0,No material blocker,0,IS-10,CSM-01,4.5,0,5811,54.7,15.0,2.0,2.0,70.7,75.2,85.3,87.0,0.0,1.0,6451.8
+PROJ-0124,CUST-0156,SMB,Professional,2024-07-16,2024-08-27,2024-08-13,Live,Hypercare,42,28.0,-14.0,1.0,No material blocker,0,IS-10,CSM-04,2.4,0,10463,67.8,8.0,0.0,2.0,87.8,70.3,78.9,77.0,0.0,0.0,0.0
+PROJ-0125,CUST-0442,SMB,Starter,2024-11-17,2024-12-29,2024-12-15,Live,Hypercare,42,28.0,-14.0,1.0,No material blocker,0,IS-12,CSM-03,2.7,2,4355,60.3,18.0,1.0,2.0,100.0,60.1,65.3,64.8,0.0,1.0,14762.62
+PROJ-0126,CUST-0515,Enterprise,Enterprise,2024-08-03,2024-12-09,2024-12-23,Live,Hypercare,128,142.0,14.0,0.0,Customer data quality,2,IS-13,CSM-03,8.2,8,179307,72.8,24.0,1.0,9.0,99.7,77.7,88.3,75.4,0.0,1.0,17681.41
+PROJ-0127,CUST-0432,Mid-Market,Enterprise,2025-02-05,2025-04-20,2025-05-27,Live,Hypercare,74,111.0,37.0,0.0,Vendor capacity,5,IS-07,CSM-06,6.3,4,153702,95.4,11.0,0.0,5.0,89.3,82.2,90.2,87.8,,,
+PROJ-0128,CUST-0612,SMB,Professional,2024-07-28,2024-09-08,2024-10-06,Live,Hypercare,42,70.0,28.0,0.0,Customer data quality,2,IS-05,CSM-01,6.4,2,17978,51.0,24.0,1.0,4.0,78.5,55.1,62.6,55.9,0.0,0.0,0.0
+PROJ-0129,CUST-0141,Enterprise,Enterprise,2025-08-04,2025-12-10,2025-12-03,In Hypercare,Hypercare,128,121.0,-7.0,1.0,No material blocker,0,IS-10,CSM-01,8.8,9,1489127,79.7,28.0,2.0,9.0,73.0,,,,,,
+PROJ-0130,CUST-0514,Mid-Market,Professional,2024-03-08,2024-05-21,2024-07-25,Live,Hypercare,74,139.0,65.0,0.0,Integration / API dependency,6,IS-05,CSM-01,4.8,4,52908,57.6,21.0,0.0,4.0,70.7,46.9,55.2,43.2,0.0,0.0,0.0
+PROJ-0131,CUST-0801,Enterprise,Enterprise,2024-07-28,2024-12-03,2025-04-12,Live,Hypercare,128,258.0,130.0,0.0,Customer resource availability,5,IS-07,CSM-03,10.0,8,1100169,67.7,30.0,3.0,9.0,82.6,65.0,74.3,72.9,,,
+PROJ-0132,CUST-0051,SMB,Professional,2025-05-14,2025-06-25,2025-06-20,Live,Hypercare,42,37.0,-5.0,1.0,No material blocker,0,IS-04,CSM-05,5.1,2,10486,73.5,19.0,1.0,4.0,83.1,70.8,78.9,86.4,,,
+PROJ-0133,CUST-0546,SMB,Professional,2024-03-05,2024-04-16,2024-04-06,Live,Hypercare,42,32.0,-10.0,1.0,No material blocker,0,IS-10,CSM-03,5.8,0,2610,55.5,14.0,1.0,2.0,90.2,70.6,79.4,65.7,0.0,0.0,0.0
+PROJ-0134,CUST-0569,Mid-Market,Enterprise,2025-06-20,2025-09-02,2025-09-02,Live,Hypercare,74,74.0,0.0,1.0,No material blocker,0,IS-06,CSM-06,5.0,1,48198,67.7,15.0,0.0,5.0,83.6,86.8,92.5,83.7,,,
+PROJ-0135,CUST-0656,SMB,Starter,2024-09-22,2024-11-03,2024-12-08,Live,Hypercare,42,77.0,35.0,0.0,Vendor capacity,2,IS-13,CSM-07,2.1,0,20247,80.3,5.0,1.0,3.0,89.1,54.7,63.4,56.1,0.0,0.0,0.0
+PROJ-0136,CUST-0545,Enterprise,Enterprise,2024-02-27,2024-07-04,,Cancelled,Training,128,,,,No material blocker,0,IS-04,CSM-09,8.1,4,88299,62.8,29.0,2.0,9.0,54.8,,,,,,
+PROJ-0137,CUST-0644,Enterprise,Enterprise,2024-02-25,2024-07-02,2024-11-06,Live,Hypercare,128,255.0,127.0,0.0,Scope change,7,IS-12,CSM-06,8.1,8,195539,77.9,25.0,5.0,8.0,72.3,60.3,69.4,53.3,0.0,0.0,0.0
+PROJ-0138,CUST-0191,Enterprise,Professional,2024-12-22,2025-04-29,2025-06-29,Live,Hypercare,128,189.0,61.0,0.0,Scope change,2,IS-06,CSM-04,7.3,10,748216,68.0,30.0,2.0,7.0,93.7,60.8,65.6,63.9,,,
+PROJ-0139,CUST-0180,Enterprise,Enterprise,2025-02-07,2025-06-15,2025-11-22,In Hypercare,Hypercare,128,288.0,160.0,0.0,Scope change,6,IS-05,CSM-02,9.8,7,646173,72.1,21.0,1.0,7.0,81.9,54.9,,,,,
+PROJ-0140,CUST-0803,Mid-Market,Starter,2025-09-06,2025-11-19,2025-10-31,Live,Hypercare,74,55.0,-19.0,1.0,No material blocker,0,IS-08,CSM-01,4.5,4,18610,77.2,23.0,0.0,4.0,67.8,73.8,,,,,
+PROJ-0141,CUST-0147,SMB,Professional,2024-01-04,2024-02-15,2024-02-18,Live,Hypercare,42,45.0,3.0,0.0,No material blocker,0,IS-07,CSM-01,2.6,2,39093,73.9,8.0,0.0,2.0,77.5,42.7,51.7,37.7,0.0,0.0,0.0
+PROJ-0142,CUST-0236,SMB,Professional,2024-05-24,2024-07-05,2024-07-07,Live,Hypercare,42,44.0,2.0,0.0,No material blocker,0,IS-01,CSM-03,2.2,2,10135,91.7,7.0,0.0,3.0,92.4,85.4,91.1,90.1,0.0,0.0,0.0
+PROJ-0143,CUST-0518,Enterprise,Enterprise,2025-05-08,2025-09-13,2025-09-25,Live,Hypercare,128,140.0,12.0,0.0,No material blocker,0,IS-14,CSM-05,7.9,4,775738,64.2,33.0,1.0,7.0,86.2,86.1,93.6,93.7,,,
+PROJ-0144,CUST-0370,Mid-Market,Professional,2024-03-29,2024-06-11,2024-06-15,Live,Hypercare,74,78.0,4.0,0.0,Vendor capacity,1,IS-10,CSM-09,8.6,5,262093,67.8,23.0,1.0,4.0,87.7,55.4,63.0,61.5,0.0,0.0,0.0
+PROJ-0145,CUST-0330,Enterprise,Professional,2024-04-17,2024-08-23,2024-09-27,Live,Hypercare,128,163.0,35.0,0.0,Customer data quality,2,IS-05,CSM-01,8.8,8,708470,46.6,29.0,5.0,9.0,87.2,68.4,73.8,77.0,0.0,1.0,38961.55
+PROJ-0146,CUST-0503,SMB,Professional,2024-07-13,2024-08-24,2024-08-18,Live,Hypercare,42,36.0,-6.0,1.0,No material blocker,0,IS-08,CSM-03,2.4,1,6473,32.2,25.0,1.0,4.0,81.2,52.3,62.5,62.7,0.0,0.0,0.0
+PROJ-0147,CUST-0679,SMB,Professional,2025-09-24,2025-11-05,2025-11-23,Live,Hypercare,42,60.0,18.0,0.0,Customer data quality,1,IS-11,CSM-07,1.9,1,7389,76.3,9.0,0.0,3.0,70.9,61.8,,,,,
+PROJ-0148,CUST-0168,Mid-Market,Professional,2024-04-19,2024-07-02,2024-07-18,Live,Hypercare,74,90.0,16.0,0.0,Customer data quality,1,IS-12,CSM-01,6.3,5,104731,79.5,22.0,1.0,5.0,93.1,75.7,84.2,81.4,0.0,0.0,0.0
+PROJ-0149,CUST-0094,Enterprise,Enterprise,2024-11-24,2025-04-01,2025-04-22,Live,Hypercare,128,149.0,21.0,0.0,Customer data quality,2,IS-01,CSM-08,7.5,8,373403,50.0,20.0,0.0,8.0,77.9,76.1,80.9,78.9,,,
+PROJ-0150,CUST-0132,Mid-Market,Professional,2025-03-21,2025-06-03,2025-06-04,Live,Hypercare,74,75.0,1.0,0.0,No material blocker,0,IS-09,CSM-01,6.4,4,49204,73.3,19.0,2.0,4.0,80.3,75.8,87.7,85.7,,,
+PROJ-0151,CUST-0420,Mid-Market,Professional,2024-02-03,2024-04-17,2024-04-03,Live,Hypercare,74,60.0,-14.0,1.0,No material blocker,0,IS-14,CSM-06,8.4,5,90276,79.7,17.0,3.0,6.0,69.6,65.5,76.1,81.6,0.0,1.0,46183.7
+PROJ-0152,CUST-0626,Mid-Market,Enterprise,2024-11-29,2025-02-11,2025-03-17,Live,Hypercare,74,108.0,34.0,0.0,Vendor capacity,3,IS-09,CSM-08,5.3,4,20814,99.0,15.0,0.0,4.0,100.0,69.8,75.7,72.3,,,
+PROJ-0153,CUST-0216,SMB,Professional,2025-02-16,2025-03-30,2025-04-20,Live,Hypercare,42,63.0,21.0,0.0,Security / compliance review,1,IS-12,CSM-07,4.6,1,13000,60.7,20.0,4.0,4.0,82.0,55.6,60.1,47.7,,,
+PROJ-0154,CUST-0382,Enterprise,Professional,2025-06-23,2025-10-29,2025-12-27,In Hypercare,Hypercare,128,187.0,59.0,0.0,Customer resource availability,5,IS-01,CSM-09,8.9,4,231783,88.6,28.0,3.0,8.0,95.7,,,,,,
+PROJ-0155,CUST-0751,Enterprise,Enterprise,2024-10-28,2025-03-05,2025-05-17,Live,Hypercare,128,201.0,73.0,0.0,Integration / API dependency,5,IS-07,CSM-09,6.6,3,795530,63.5,19.0,4.0,9.0,74.4,55.3,65.3,55.3,,,
+PROJ-0156,CUST-0539,Mid-Market,Professional,2024-08-12,2024-10-25,2024-09-28,Live,Hypercare,74,47.0,-27.0,1.0,No material blocker,0,IS-09,CSM-04,5.1,4,56211,99.0,13.0,0.0,5.0,76.5,57.7,67.5,77.1,0.0,0.0,0.0
+PROJ-0157,CUST-0295,SMB,Starter,2025-06-01,2025-07-13,2025-06-29,Live,Hypercare,42,28.0,-14.0,1.0,No material blocker,0,IS-12,CSM-07,7.3,2,6050,78.3,13.0,3.0,4.0,81.4,66.3,75.7,68.9,,,
+PROJ-0158,CUST-0687,Mid-Market,Professional,2024-10-10,2024-12-23,2024-12-18,Live,Hypercare,74,69.0,-5.0,1.0,No material blocker,0,IS-09,CSM-07,6.0,5,44774,72.3,30.0,2.0,6.0,84.1,55.4,59.9,57.4,0.0,0.0,0.0
+PROJ-0159,CUST-0794,SMB,Enterprise,2024-03-18,2024-04-29,2024-05-28,Live,Hypercare,42,71.0,29.0,0.0,UAT defects / rework,2,IS-03,CSM-03,4.4,1,13894,55.4,13.0,1.0,3.0,66.0,68.3,76.1,85.2,0.0,1.0,2303.2
+PROJ-0160,CUST-0398,Mid-Market,Enterprise,2025-01-02,2025-03-17,2025-05-14,Live,Hypercare,74,132.0,58.0,0.0,Integration / API dependency,5,IS-05,CSM-08,5.4,3,18359,67.1,20.0,0.0,5.0,55.7,63.2,71.5,56.4,,,
+PROJ-0161,CUST-0207,SMB,Starter,2025-08-16,2025-09-27,2025-10-23,Live,Hypercare,42,68.0,26.0,0.0,Scope change,2,IS-08,CSM-07,2.9,1,1480,50.3,7.0,0.0,4.0,70.9,58.0,,,,,
+PROJ-0162,CUST-0605,SMB,Professional,2025-05-14,2025-06-25,,Cancelled,Training,42,,,,No material blocker,0,IS-09,CSM-10,2.8,1,8733,57.1,12.0,1.0,2.0,76.5,,,,,,
+PROJ-0163,CUST-0213,Mid-Market,Enterprise,2025-03-23,2025-06-05,2025-08-16,Live,Hypercare,74,146.0,72.0,0.0,Training attendance / scheduling,4,IS-11,CSM-09,7.1,4,55805,98.9,14.0,0.0,4.0,66.8,32.1,42.7,41.5,,,
+PROJ-0164,CUST-0290,Mid-Market,Enterprise,2025-03-29,2025-06-11,2025-06-16,Live,Hypercare,74,79.0,5.0,0.0,Scope change,1,IS-10,CSM-02,5.8,4,180708,66.3,11.0,0.0,5.0,85.0,66.2,77.6,76.2,,,
+PROJ-0165,CUST-0735,Mid-Market,Professional,2024-06-18,2024-08-31,2024-12-06,Live,Hypercare,74,171.0,97.0,0.0,Customer resource availability,5,IS-02,CSM-03,6.1,4,33714,33.7,23.0,3.0,6.0,75.1,51.0,60.0,50.2,0.0,0.0,0.0
+PROJ-0166,CUST-0690,SMB,Enterprise,2025-08-28,2025-10-09,2025-10-25,Live,Hypercare,42,58.0,16.0,0.0,Scope change,1,IS-07,CSM-10,4.6,0,22633,48.4,13.0,0.0,4.0,87.7,70.9,,,,,
+PROJ-0167,CUST-0474,SMB,Starter,2024-10-17,2024-11-28,2024-12-03,Live,Hypercare,42,47.0,5.0,0.0,UAT defects / rework,1,IS-03,CSM-07,3.4,0,5088,43.7,18.0,1.0,2.0,63.2,54.5,63.7,60.8,0.0,0.0,0.0
+PROJ-0168,CUST-0740,SMB,Starter,2025-06-11,2025-07-23,2025-07-28,Live,Hypercare,42,47.0,5.0,0.0,No material blocker,0,IS-07,CSM-02,4.2,3,23698,64.7,15.0,0.0,2.0,88.3,78.7,87.5,84.6,,,
+PROJ-0169,CUST-0252,Mid-Market,Professional,2024-11-19,2025-02-01,2025-02-03,Live,Hypercare,74,76.0,2.0,0.0,Customer data quality,1,IS-12,CSM-10,4.6,6,25753,75.2,24.0,0.0,5.0,60.2,63.1,70.2,70.0,,,
+PROJ-0170,CUST-0640,SMB,Starter,2025-08-30,2025-10-11,2025-10-09,Live,Hypercare,42,40.0,-2.0,1.0,No material blocker,0,IS-08,CSM-05,3.0,2,5118,50.2,15.0,0.0,3.0,79.5,70.4,,,,,
+PROJ-0171,CUST-0585,Enterprise,Professional,2024-05-15,2024-09-20,2024-08-31,Live,Hypercare,128,108.0,-20.0,1.0,No material blocker,0,IS-09,CSM-06,8.7,5,459798,37.6,28.0,0.0,8.0,91.8,72.9,82.8,80.2,0.0,0.0,0.0
+PROJ-0172,CUST-0724,Mid-Market,Enterprise,2024-02-23,2024-05-07,2024-06-18,Live,Hypercare,74,116.0,42.0,0.0,Vendor capacity,3,IS-03,CSM-07,3.8,4,94926,77.3,15.0,2.0,4.0,71.3,57.1,68.9,54.9,1.0,0.0,0.0
+PROJ-0173,CUST-0754,Mid-Market,Professional,2024-04-08,2024-06-21,2024-06-05,Live,Hypercare,74,58.0,-16.0,1.0,No material blocker,0,IS-10,CSM-09,6.2,5,87157,64.8,20.0,1.0,4.0,76.6,77.7,86.3,87.2,0.0,1.0,16726.99
+PROJ-0174,CUST-0652,SMB,Starter,2025-02-22,2025-04-05,2025-04-26,Live,Hypercare,42,63.0,21.0,0.0,UAT defects / rework,2,IS-11,CSM-05,3.7,0,26759,56.7,17.0,0.0,3.0,73.8,71.7,76.6,64.3,,,
+PROJ-0175,CUST-0092,SMB,Professional,2025-05-05,2025-06-16,2025-06-08,Live,Hypercare,42,34.0,-8.0,1.0,No material blocker,0,IS-04,CSM-06,5.2,1,11491,99.0,9.0,1.0,2.0,60.6,69.4,79.3,83.6,,,
+PROJ-0176,CUST-0170,Enterprise,Enterprise,2025-03-16,2025-07-22,2025-09-03,Live,Hypercare,128,171.0,43.0,0.0,UAT defects / rework,2,IS-12,CSM-09,7.3,4,291518,65.6,26.0,0.0,7.0,69.5,69.2,79.5,80.7,,,
+PROJ-0177,CUST-0773,SMB,Starter,2024-01-18,2024-02-29,2024-03-01,Live,Hypercare,42,43.0,1.0,0.0,No material blocker,0,IS-01,CSM-10,5.7,1,7461,88.9,11.0,1.0,4.0,73.0,75.9,82.1,84.6,0.0,0.0,0.0
+PROJ-0178,CUST-0772,SMB,Starter,2025-03-25,2025-05-06,2025-04-29,Live,Hypercare,42,35.0,-7.0,1.0,No material blocker,0,IS-01,CSM-08,1.1,2,2868,46.6,12.0,3.0,4.0,73.7,58.6,67.4,57.8,,,
+PROJ-0179,CUST-0008,Mid-Market,Enterprise,2025-07-26,2025-10-08,2025-10-02,Live,Hypercare,74,68.0,-6.0,1.0,No material blocker,0,IS-04,CSM-10,5.1,1,26527,60.6,25.0,3.0,4.0,91.3,63.7,68.3,65.0,,,
+PROJ-0180,CUST-0011,Mid-Market,Professional,2024-06-21,2024-09-03,2024-09-14,Live,Hypercare,74,85.0,11.0,0.0,No material blocker,0,IS-02,CSM-05,4.3,1,18101,87.9,16.0,0.0,5.0,88.5,84.8,91.0,83.3,0.0,0.0,0.0
+PROJ-0181,CUST-0602,Mid-Market,Professional,2024-07-29,2024-10-11,2024-10-06,Live,Hypercare,74,69.0,-5.0,1.0,UAT defects / rework,1,IS-08,CSM-09,6.5,6,41784,69.5,31.0,0.0,6.0,54.5,41.4,51.1,50.9,0.0,0.0,0.0
+PROJ-0182,CUST-0651,Mid-Market,Professional,2025-02-06,2025-04-21,2025-04-29,Live,Hypercare,74,82.0,8.0,0.0,Security / compliance review,1,IS-06,CSM-08,4.6,2,40432,49.5,18.0,3.0,6.0,99.9,74.6,84.0,71.7,,,
+PROJ-0183,CUST-0271,Mid-Market,Starter,2025-03-06,2025-05-19,2025-05-06,Live,Hypercare,74,61.0,-13.0,1.0,No material blocker,0,IS-09,CSM-04,4.6,1,10075,67.6,15.0,1.0,4.0,79.5,56.9,61.9,56.6,,,
+PROJ-0184,CUST-0721,Mid-Market,Professional,2024-09-25,2024-12-08,2024-11-18,Live,Hypercare,74,54.0,-20.0,1.0,No material blocker,0,IS-09,CSM-03,3.9,3,22970,70.5,20.0,4.0,5.0,68.1,75.0,84.6,76.3,0.0,0.0,0.0
+PROJ-0185,CUST-0759,SMB,Starter,2025-08-30,2025-10-11,2025-11-01,Live,Hypercare,42,63.0,21.0,0.0,UAT defects / rework,2,IS-14,CSM-05,5.1,1,10246,46.2,13.0,0.0,3.0,93.9,53.4,,,,,
+PROJ-0186,CUST-0378,Enterprise,Enterprise,2025-03-24,2025-07-30,2025-08-09,Live,Hypercare,128,138.0,10.0,0.0,Scope change,1,IS-09,CSM-09,6.2,9,1767020,55.0,23.0,2.0,7.0,100.0,84.0,91.8,98.5,,,
+PROJ-0187,CUST-0071,SMB,Professional,2024-03-16,2024-04-27,2024-04-15,Live,Hypercare,42,30.0,-12.0,1.0,No material blocker,0,IS-10,CSM-01,4.8,3,5915,72.1,21.0,1.0,2.0,55.9,56.9,67.5,74.1,0.0,0.0,0.0
+PROJ-0188,CUST-0414,Mid-Market,Professional,2024-05-09,2024-07-22,2024-07-11,Live,Hypercare,74,63.0,-11.0,1.0,No material blocker,0,IS-09,CSM-04,5.7,3,130319,58.9,20.0,0.0,6.0,99.2,84.6,93.4,91.8,0.0,0.0,0.0
+PROJ-0189,CUST-0607,Mid-Market,Enterprise,2025-09-03,2025-11-16,2025-12-19,In Hypercare,Hypercare,74,107.0,33.0,0.0,Customer data quality,2,IS-11,CSM-06,6.0,4,149074,99.0,20.0,0.0,6.0,71.2,,,,,,
+PROJ-0190,CUST-0776,SMB,Starter,2025-08-12,2025-09-23,2025-09-22,Live,Hypercare,42,41.0,-1.0,1.0,No material blocker,0,IS-08,CSM-04,2.1,0,8374,84.1,4.0,0.0,2.0,75.8,71.7,78.3,75.5,,,
+PROJ-0191,CUST-0654,Enterprise,Professional,2025-03-27,2025-08-02,2025-08-15,Live,Hypercare,128,141.0,13.0,0.0,Integration / API dependency,1,IS-07,CSM-07,5.3,7,269072,76.4,15.0,1.0,9.0,62.3,62.4,72.5,74.4,,,
+PROJ-0192,CUST-0126,SMB,Starter,2024-07-16,2024-08-27,2024-08-22,Live,Hypercare,42,37.0,-5.0,1.0,No material blocker,0,IS-05,CSM-02,1.0,1,22341,71.3,9.0,1.0,3.0,76.8,69.3,73.7,60.3,1.0,0.0,0.0
+PROJ-0193,CUST-0475,SMB,Starter,2024-02-17,2024-03-30,2024-04-11,Live,Hypercare,42,54.0,12.0,0.0,UAT defects / rework,1,IS-03,CSM-09,1.0,1,5408,57.5,11.0,2.0,3.0,100.0,65.4,71.4,68.3,1.0,0.0,0.0
+PROJ-0194,CUST-0105,Mid-Market,Professional,2025-05-31,2025-08-13,2025-08-22,Live,Hypercare,74,83.0,9.0,0.0,Security / compliance review,2,IS-11,CSM-04,4.0,3,124138,89.8,13.0,1.0,5.0,85.1,60.3,67.7,68.2,,,
+PROJ-0195,CUST-0048,Enterprise,Enterprise,2025-02-07,2025-06-15,2025-09-12,Live,Hypercare,128,217.0,89.0,0.0,Integration / API dependency,3,IS-07,CSM-09,8.7,4,209452,65.7,28.0,2.0,7.0,64.8,64.2,75.4,62.8,,,
+PROJ-0196,CUST-0362,Mid-Market,Professional,2025-02-06,2025-04-21,2025-05-15,Live,Hypercare,74,98.0,24.0,0.0,Training attendance / scheduling,2,IS-03,CSM-08,6.8,1,38379,77.6,16.0,1.0,4.0,78.1,65.9,72.0,65.7,,,
+PROJ-0197,CUST-0552,SMB,Starter,2025-04-12,2025-05-24,2025-06-19,Live,Hypercare,42,68.0,26.0,0.0,Customer resource availability,1,IS-03,CSM-02,1.0,0,4953,65.5,9.0,0.0,4.0,68.2,60.4,67.8,73.2,,,
+PROJ-0198,CUST-0241,Enterprise,Professional,2025-08-27,2026-01-02,,In Progress,Data Migration,128,,,,Scope change,2,IS-12,CSM-01,7.2,6,108365,77.5,,,,,,,,,,
+PROJ-0199,CUST-0103,Mid-Market,Professional,2024-05-04,2024-07-17,2024-07-20,Live,Hypercare,74,77.0,3.0,0.0,Integration / API dependency,1,IS-13,CSM-02,5.7,6,81104,99.0,22.0,2.0,5.0,69.0,75.4,79.8,81.6,0.0,0.0,0.0
+PROJ-0200,CUST-0137,SMB,Starter,2024-12-02,2025-01-13,2025-01-18,Live,Hypercare,42,47.0,5.0,0.0,Customer resource availability,1,IS-03,CSM-09,3.5,0,6678,71.2,7.0,0.0,2.0,68.2,78.6,88.8,86.2,,,
+PROJ-0201,CUST-0621,SMB,Starter,2024-10-14,2024-11-25,2024-11-25,Live,Hypercare,42,42.0,0.0,1.0,No material blocker,0,IS-04,CSM-06,3.7,1,14186,42.0,11.0,0.0,3.0,81.8,63.4,69.4,62.2,0.0,0.0,0.0
+PROJ-0202,CUST-0575,SMB,Professional,2024-11-18,2024-12-30,2025-02-02,Live,Hypercare,42,76.0,34.0,0.0,Vendor capacity,3,IS-01,CSM-02,2.9,2,4192,99.0,8.0,0.0,4.0,76.1,75.5,80.0,69.5,,,
+PROJ-0203,CUST-0708,SMB,Starter,2025-08-25,2025-10-06,2025-10-08,Live,Hypercare,42,44.0,2.0,0.0,No material blocker,0,IS-04,CSM-09,5.6,4,12588,87.5,18.0,0.0,2.0,90.3,89.9,,,,,
+PROJ-0204,CUST-0820,Mid-Market,Professional,2025-06-19,2025-09-01,2025-09-21,Live,Hypercare,74,94.0,20.0,0.0,Vendor capacity,2,IS-07,CSM-03,3.7,2,29974,68.8,14.0,1.0,4.0,87.2,73.1,84.8,70.6,,,
+PROJ-0205,CUST-0427,SMB,Starter,2024-11-12,2024-12-24,2024-12-18,Live,Hypercare,42,36.0,-6.0,1.0,No material blocker,0,IS-04,CSM-07,2.8,2,3521,65.1,12.0,0.0,2.0,67.7,79.9,91.2,93.3,0.0,0.0,0.0
+PROJ-0206,CUST-0214,SMB,Professional,2025-07-27,2025-09-07,2025-09-19,Live,Hypercare,42,54.0,12.0,0.0,Customer data quality,1,IS-10,CSM-01,3.5,0,5495,99.0,9.0,0.0,2.0,63.4,53.2,63.5,64.6,,,
+PROJ-0207,CUST-0662,Mid-Market,Starter,2025-04-23,2025-07-06,2025-07-09,Live,Hypercare,74,77.0,3.0,0.0,Customer resource availability,1,IS-04,CSM-02,6.8,5,14303,85.8,16.0,1.0,5.0,88.3,79.3,84.3,85.6,,,
+PROJ-0208,CUST-0540,SMB,Starter,2025-05-18,2025-06-29,2025-07-01,Live,Hypercare,42,44.0,2.0,0.0,No material blocker,0,IS-06,CSM-05,3.4,1,10351,84.3,10.0,1.0,3.0,90.2,75.2,87.2,99.2,,,
+PROJ-0209,CUST-0377,Mid-Market,Enterprise,2024-09-14,2024-11-27,2025-01-14,Live,Hypercare,74,122.0,48.0,0.0,Customer resource availability,3,IS-06,CSM-10,8.5,7,132949,92.4,25.0,1.0,4.0,83.0,63.9,72.8,69.5,,,
+PROJ-0210,CUST-0379,Enterprise,Enterprise,2024-09-11,2025-01-17,2025-03-09,Live,Hypercare,128,179.0,51.0,0.0,Customer resource availability,3,IS-09,CSM-07,8.8,5,289739,55.8,25.0,2.0,9.0,87.7,57.1,63.2,60.1,,,
+PROJ-0211,CUST-0022,Mid-Market,Professional,2025-03-14,2025-05-27,2025-05-14,Live,Hypercare,74,61.0,-13.0,1.0,No material blocker,0,IS-04,CSM-04,6.3,4,15203,43.2,23.0,2.0,5.0,85.0,68.1,75.0,58.3,,,
+PROJ-0212,CUST-0572,Mid-Market,Enterprise,2025-09-29,2025-12-12,2025-12-04,In Hypercare,Hypercare,74,66.0,-8.0,1.0,No material blocker,0,IS-07,CSM-05,1.3,1,92231,74.9,7.0,0.0,4.0,72.6,,,,,,
+PROJ-0213,CUST-0176,SMB,Starter,2025-09-14,2025-10-26,2025-11-19,Live,Hypercare,42,66.0,24.0,0.0,UAT defects / rework,2,IS-09,CSM-08,3.1,1,15206,39.5,15.0,2.0,4.0,79.7,50.3,,,,,
+PROJ-0214,CUST-0698,SMB,Professional,2024-06-12,2024-07-24,2024-07-27,Live,Hypercare,42,45.0,3.0,0.0,Security / compliance review,1,IS-03,CSM-10,2.2,1,19162,93.6,9.0,4.0,3.0,80.6,61.5,72.6,66.4,0.0,1.0,2969.89
+PROJ-0215,CUST-0448,Mid-Market,Professional,2024-04-02,2024-06-15,2024-05-26,Live,Hypercare,74,54.0,-20.0,1.0,No material blocker,0,IS-12,CSM-03,4.0,2,67115,80.0,7.0,1.0,5.0,100.0,98.0,98.0,94.9,0.0,0.0,0.0
+PROJ-0216,CUST-0296,Mid-Market,Professional,2024-04-25,2024-07-08,2024-07-28,Live,Hypercare,74,94.0,20.0,0.0,Vendor capacity,1,IS-03,CSM-06,5.6,6,103220,60.8,18.0,2.0,4.0,76.2,56.9,65.0,53.7,0.0,0.0,0.0
+PROJ-0217,CUST-0288,SMB,Starter,2024-06-07,2024-07-19,2024-07-21,Live,Hypercare,42,44.0,2.0,0.0,No material blocker,0,IS-08,CSM-02,3.8,1,13022,74.7,7.0,1.0,4.0,88.8,79.9,88.3,67.7,0.0,0.0,0.0
+PROJ-0218,CUST-0386,SMB,Starter,2025-08-01,2025-09-12,2025-09-04,Live,Hypercare,42,34.0,-8.0,1.0,No material blocker,0,IS-13,CSM-07,5.1,1,12950,65.2,15.0,1.0,2.0,93.0,70.1,76.9,83.3,,,
+PROJ-0219,CUST-0199,Mid-Market,Enterprise,2024-05-21,2024-08-03,2024-08-24,Live,Hypercare,74,95.0,21.0,0.0,Vendor capacity,3,IS-03,CSM-03,4.6,3,209833,68.6,13.0,0.0,6.0,68.4,73.4,83.5,67.4,0.0,1.0,44497.89
+PROJ-0220,CUST-0683,Mid-Market,Professional,2025-02-08,2025-04-23,2025-04-14,Live,Hypercare,74,65.0,-9.0,1.0,No material blocker,0,IS-02,CSM-02,7.9,1,29378,70.4,20.0,1.0,6.0,66.3,63.0,70.4,61.6,,,
+PROJ-0221,CUST-0020,SMB,Starter,2025-05-31,2025-07-12,2025-07-18,Live,Hypercare,42,48.0,6.0,0.0,No material blocker,0,IS-12,CSM-02,3.6,3,9278,99.0,15.0,0.0,2.0,68.3,48.4,56.6,66.5,,,
+PROJ-0222,CUST-0739,SMB,Professional,2024-12-19,2025-01-30,2025-01-22,Live,Hypercare,42,34.0,-8.0,1.0,No material blocker,0,IS-04,CSM-01,3.0,0,3756,87.0,6.0,0.0,2.0,92.7,61.3,71.8,64.1,,,
+PROJ-0223,CUST-0574,SMB,Professional,2025-06-12,2025-07-24,2025-08-04,Live,Hypercare,42,53.0,11.0,0.0,Customer resource availability,2,IS-09,CSM-03,4.8,1,3071,59.6,12.0,1.0,4.0,89.3,62.0,73.5,63.4,,,
+PROJ-0224,CUST-0012,SMB,Professional,2025-08-03,2025-09-14,2025-09-15,Live,Hypercare,42,43.0,1.0,0.0,No material blocker,0,IS-09,CSM-02,4.5,0,27485,80.2,12.0,2.0,2.0,84.8,81.5,86.9,84.8,,,
+PROJ-0225,CUST-0108,Enterprise,Professional,2024-04-08,2024-08-14,2024-08-31,Live,Hypercare,128,145.0,17.0,0.0,Integration / API dependency,1,IS-06,CSM-01,7.7,8,777069,52.6,22.0,3.0,8.0,79.9,76.3,83.0,94.2,0.0,1.0,44878.48
+PROJ-0226,CUST-0212,Mid-Market,Professional,2024-10-01,2024-12-14,2025-01-21,Live,Hypercare,74,112.0,38.0,0.0,Scope change,4,IS-03,CSM-06,4.5,3,80482,69.3,18.0,0.0,6.0,90.9,59.0,66.1,65.4,,,
+PROJ-0227,CUST-0143,SMB,Professional,2025-02-09,2025-03-23,2025-03-28,Live,Hypercare,42,47.0,5.0,0.0,Customer data quality,1,IS-14,CSM-07,5.6,3,1425,62.9,11.0,1.0,3.0,87.0,74.9,83.2,79.5,,,
+PROJ-0228,CUST-0411,SMB,Professional,2025-03-13,2025-04-24,2025-04-22,Live,Hypercare,42,40.0,-2.0,1.0,No material blocker,0,IS-06,CSM-08,3.0,3,10845,97.4,7.0,0.0,4.0,81.7,82.5,94.0,93.8,,,
+PROJ-0229,CUST-0796,Enterprise,Enterprise,2024-12-18,2025-04-25,2025-07-15,Live,Hypercare,128,209.0,81.0,0.0,Security / compliance review,5,IS-01,CSM-05,8.8,7,1373427,47.9,28.0,0.0,9.0,100.0,68.4,76.3,73.8,,,
+PROJ-0230,CUST-0549,SMB,Professional,2025-05-13,2025-06-24,2025-06-26,Live,Hypercare,42,44.0,2.0,0.0,No material blocker,0,IS-14,CSM-06,4.4,1,8240,48.0,11.0,1.0,2.0,68.9,51.8,63.0,56.2,,,
+PROJ-0231,CUST-0804,SMB,Professional,2024-07-22,2024-09-02,2024-09-02,Live,Hypercare,42,42.0,0.0,1.0,No material blocker,0,IS-10,CSM-06,2.7,1,5137,40.7,23.0,3.0,2.0,68.1,74.4,81.1,78.6,0.0,1.0,3437.92
+PROJ-0232,CUST-0712,SMB,Starter,2025-09-21,2025-11-02,2025-10-28,Live,Hypercare,42,37.0,-5.0,1.0,No material blocker,0,IS-11,CSM-03,1.0,0,25935,71.2,2.0,0.0,3.0,94.4,72.0,,,,,
+PROJ-0233,CUST-0777,Mid-Market,Starter,2025-05-16,2025-07-29,2025-07-18,Live,Hypercare,74,63.0,-11.0,1.0,No material blocker,0,IS-05,CSM-07,5.6,1,9805,51.9,16.0,3.0,5.0,70.2,83.7,89.6,78.8,,,
+PROJ-0234,CUST-0819,Mid-Market,Starter,2024-02-16,2024-04-30,2024-05-20,Live,Hypercare,74,94.0,20.0,0.0,Customer data quality,1,IS-12,CSM-10,8.5,2,13039,77.3,13.0,0.0,4.0,74.2,66.5,76.5,77.0,0.0,0.0,0.0
+PROJ-0235,CUST-0339,Mid-Market,Professional,2024-02-17,2024-05-01,2024-05-30,Live,Hypercare,74,103.0,29.0,0.0,Security / compliance review,2,IS-10,CSM-07,8.0,5,158338,70.5,21.0,0.0,5.0,97.9,66.0,77.8,72.0,0.0,0.0,0.0
+PROJ-0236,CUST-0426,SMB,Starter,2024-07-19,2024-08-30,2024-08-26,Live,Hypercare,42,38.0,-4.0,1.0,No material blocker,0,IS-08,CSM-06,2.9,1,14018,92.8,12.0,1.0,3.0,95.9,84.0,90.6,78.2,0.0,1.0,7553.09
+PROJ-0237,CUST-0278,Enterprise,Professional,2024-02-27,2024-07-04,2024-07-18,Live,Hypercare,128,142.0,14.0,0.0,Integration / API dependency,1,IS-07,CSM-05,7.3,5,778910,89.0,25.0,5.0,8.0,89.9,64.4,68.8,69.0,0.0,0.0,0.0
+PROJ-0238,CUST-0557,Mid-Market,Professional,2024-12-08,2025-02-20,2025-03-07,Live,Hypercare,74,89.0,15.0,0.0,Customer resource availability,2,IS-14,CSM-08,6.4,4,102452,72.1,18.0,2.0,6.0,73.1,50.4,61.9,56.2,,,
+PROJ-0239,CUST-0632,Mid-Market,Professional,2025-01-17,2025-04-01,2025-03-29,Live,Hypercare,74,71.0,-3.0,1.0,No material blocker,0,IS-04,CSM-03,4.7,4,50564,96.7,27.0,2.0,5.0,74.6,53.3,63.3,66.6,,,
+PROJ-0240,CUST-0016,Mid-Market,Professional,2024-06-29,2024-09-11,2024-10-15,Live,Hypercare,74,108.0,34.0,0.0,Vendor capacity,2,IS-12,CSM-01,5.2,6,33483,61.1,14.0,1.0,5.0,99.3,61.9,67.7,71.4,1.0,0.0,0.0
+PROJ-0241,CUST-0489,Enterprise,Enterprise,2024-05-21,2024-09-26,2024-10-26,Live,Hypercare,128,158.0,30.0,0.0,Integration / API dependency,1,IS-07,CSM-03,8.2,8,89204,89.0,29.0,0.0,7.0,84.3,76.9,82.7,87.1,0.0,1.0,66701.41
+PROJ-0242,CUST-0269,SMB,Professional,2024-12-19,2025-01-30,2025-02-10,Live,Hypercare,42,53.0,11.0,0.0,UAT defects / rework,2,IS-10,CSM-09,3.8,1,4693,82.2,12.0,1.0,4.0,91.4,79.0,86.5,80.0,,,
+PROJ-0243,CUST-0158,Enterprise,Professional,2024-05-24,2024-09-29,2025-01-12,Live,Hypercare,128,233.0,105.0,0.0,Vendor capacity,4,IS-11,CSM-07,4.6,9,108258,71.1,20.0,1.0,9.0,89.5,61.5,65.9,58.2,,,
+PROJ-0244,CUST-0138,Mid-Market,Starter,2024-05-16,2024-07-29,2024-07-24,Live,Hypercare,74,69.0,-5.0,1.0,UAT defects / rework,1,IS-04,CSM-08,4.3,3,92450,99.0,10.0,2.0,4.0,65.6,67.5,74.3,85.4,0.0,0.0,0.0
+PROJ-0245,CUST-0119,SMB,Professional,2024-02-19,2024-04-01,2024-03-21,Live,Hypercare,42,31.0,-11.0,1.0,No material blocker,0,IS-09,CSM-05,4.5,1,7205,85.9,10.0,0.0,2.0,87.5,82.8,89.0,82.4,0.0,0.0,0.0
+PROJ-0246,CUST-0384,Enterprise,Enterprise,2024-11-05,2025-03-13,2025-03-04,Live,Hypercare,128,119.0,-9.0,1.0,No material blocker,0,IS-04,CSM-09,8.3,8,803873,77.2,24.0,3.0,7.0,91.4,81.7,86.6,100.0,,,
+PROJ-0247,CUST-0093,SMB,Starter,2024-07-10,2024-08-21,2024-09-05,Live,Hypercare,42,57.0,15.0,0.0,Customer resource availability,1,IS-12,CSM-04,3.2,3,16463,74.7,16.0,1.0,3.0,100.0,71.3,81.8,70.3,0.0,0.0,0.0
+PROJ-0248,CUST-0455,SMB,Starter,2025-07-26,2025-09-06,2025-08-29,Live,Hypercare,42,34.0,-8.0,1.0,No material blocker,0,IS-07,CSM-06,5.2,0,2227,36.1,26.0,0.0,4.0,75.5,65.6,75.4,68.9,,,
+PROJ-0249,CUST-0494,SMB,Starter,2025-04-25,2025-06-06,2025-06-28,Live,Hypercare,42,64.0,22.0,0.0,UAT defects / rework,2,IS-11,CSM-08,1.0,1,20885,74.9,3.0,1.0,4.0,64.5,78.7,83.3,77.9,,,
+PROJ-0250,CUST-0046,SMB,Professional,2024-10-26,2024-12-07,2024-12-07,Live,Hypercare,42,42.0,0.0,1.0,No material blocker,0,IS-07,CSM-03,1.0,3,5028,63.4,17.0,0.0,2.0,58.9,67.6,74.7,73.1,0.0,1.0,4004.37
+PROJ-0251,CUST-0669,Enterprise,Enterprise,2024-04-26,2024-09-01,2024-09-02,Live,Hypercare,128,129.0,1.0,0.0,No material blocker,0,IS-12,CSM-02,7.2,6,269562,76.0,21.0,1.0,7.0,96.3,87.1,94.3,92.5,0.0,1.0,50703.22
+PROJ-0252,CUST-0747,Enterprise,Enterprise,2024-10-20,2025-02-25,2025-07-01,Live,Hypercare,128,254.0,126.0,0.0,Vendor capacity,7,IS-04,CSM-02,7.2,11,242336,85.1,34.0,3.0,8.0,58.7,46.7,58.7,46.9,,,
+PROJ-0253,CUST-0215,Mid-Market,Professional,2025-02-14,2025-04-29,,Cancelled,Discovery,74,,,,Vendor capacity,1,IS-13,CSM-04,6.1,3,78819,61.1,,,,,,,,,,
+PROJ-0254,CUST-0274,Mid-Market,Professional,2024-08-22,2024-11-04,2024-12-02,Live,Hypercare,74,102.0,28.0,0.0,Customer data quality,2,IS-07,CSM-09,6.4,7,32517,75.2,25.0,4.0,6.0,91.6,74.3,79.2,67.8,0.0,0.0,0.0
+PROJ-0255,CUST-0492,SMB,Professional,2025-05-05,2025-06-16,2025-06-16,Live,Hypercare,42,42.0,0.0,1.0,No material blocker,0,IS-11,CSM-04,1.4,0,18663,68.6,9.0,2.0,2.0,90.9,54.3,61.3,61.9,,,
+PROJ-0256,CUST-0140,Mid-Market,Professional,2025-04-26,2025-07-09,2025-07-14,Live,Hypercare,74,79.0,5.0,0.0,UAT defects / rework,2,IS-06,CSM-06,5.6,6,49261,49.9,27.0,4.0,4.0,84.0,55.0,62.2,70.3,,,
+PROJ-0257,CUST-0301,Enterprise,Enterprise,2025-06-27,2025-11-02,2025-11-02,Live,Hypercare,128,128.0,0.0,1.0,Customer resource availability,1,IS-02,CSM-09,5.7,8,2920761,29.9,30.0,2.0,8.0,83.1,83.2,,,,,
+PROJ-0258,CUST-0449,Mid-Market,Professional,2025-07-26,2025-10-08,2025-11-26,In Hypercare,Hypercare,74,123.0,49.0,0.0,UAT defects / rework,6,IS-11,CSM-01,5.9,4,37352,69.3,16.0,2.0,5.0,77.6,53.3,,,,,
+PROJ-0259,CUST-0054,SMB,Professional,2024-08-15,2024-09-26,2024-10-04,Live,Hypercare,42,50.0,8.0,0.0,Customer data quality,1,IS-09,CSM-07,4.4,1,1438,70.3,14.0,0.0,3.0,56.4,52.4,57.3,64.8,0.0,0.0,0.0
+PROJ-0260,CUST-0333,SMB,Enterprise,2024-04-03,2024-05-15,2024-05-21,Live,Hypercare,42,48.0,6.0,0.0,No material blocker,0,IS-07,CSM-10,4.5,1,14572,64.8,16.0,1.0,2.0,79.8,79.8,84.1,81.1,0.0,1.0,4544.17
+PROJ-0261,CUST-0366,Mid-Market,Professional,2024-09-23,2024-12-06,2024-11-16,Live,Hypercare,74,54.0,-20.0,1.0,No material blocker,0,IS-10,CSM-04,5.0,4,40025,62.9,16.0,1.0,6.0,100.0,85.9,93.7,78.3,0.0,0.0,0.0
+PROJ-0262,CUST-0069,Enterprise,Enterprise,2025-02-20,2025-06-28,2025-09-10,Live,Hypercare,128,202.0,74.0,0.0,Integration / API dependency,5,IS-12,CSM-04,5.7,0,126326,65.9,15.0,1.0,7.0,53.4,67.5,76.8,71.4,,,
+PROJ-0263,CUST-0013,SMB,Professional,2024-06-11,2024-07-23,2024-08-06,Live,Hypercare,42,56.0,14.0,0.0,Scope change,1,IS-14,CSM-03,1.8,2,5972,72.7,12.0,0.0,4.0,83.1,53.6,63.0,68.9,0.0,0.0,0.0
+PROJ-0264,CUST-0402,Enterprise,Enterprise,2025-08-01,2025-12-07,,In Progress,UAT,128,,,,Scope change,2,IS-03,CSM-05,8.4,4,98719,47.9,28.0,3.0,,,,,,,,
+PROJ-0265,CUST-0348,Mid-Market,Professional,2024-02-12,2024-04-26,2024-06-01,Live,Hypercare,74,110.0,36.0,0.0,Integration / API dependency,1,IS-03,CSM-09,3.2,0,44737,54.2,8.0,1.0,5.0,96.4,65.8,77.1,69.8,0.0,0.0,0.0
+PROJ-0266,CUST-0380,Enterprise,Enterprise,2025-07-07,2025-11-12,2025-09-28,Live,Hypercare,128,83.0,-45.0,1.0,No material blocker,0,IS-09,CSM-07,5.1,6,1367819,60.3,24.0,2.0,8.0,90.9,73.9,81.6,86.0,,,
+PROJ-0267,CUST-0155,Enterprise,Enterprise,2025-06-04,2025-10-10,2025-12-22,In Hypercare,Hypercare,128,201.0,73.0,0.0,Security / compliance review,4,IS-05,CSM-08,7.1,4,348819,67.6,19.0,1.0,7.0,88.6,,,,,,
+PROJ-0268,CUST-0535,SMB,Starter,2025-04-24,2025-06-05,2025-06-24,Live,Hypercare,42,61.0,19.0,0.0,Customer data quality,2,IS-11,CSM-08,4.2,2,33820,46.5,24.0,0.0,2.0,98.4,66.6,74.1,76.3,,,
+PROJ-0269,CUST-0289,Enterprise,Enterprise,2025-04-24,2025-08-30,2025-10-04,Live,Hypercare,128,163.0,35.0,0.0,Scope change,2,IS-14,CSM-02,8.3,8,248773,63.8,28.0,2.0,8.0,66.8,70.6,,,,,
+PROJ-0270,CUST-0677,SMB,Starter,2024-08-28,2024-10-09,2024-09-21,Live,Hypercare,42,24.0,-18.0,1.0,No material blocker,0,IS-07,CSM-05,2.8,1,1834,50.3,18.0,2.0,2.0,61.4,64.7,72.3,71.5,0.0,0.0,0.0
+PROJ-0271,CUST-0381,SMB,Professional,2024-01-11,2024-02-22,2024-03-02,Live,Hypercare,42,51.0,9.0,0.0,No material blocker,0,IS-06,CSM-06,6.1,2,5079,59.8,20.0,1.0,3.0,61.5,64.3,71.8,69.9,0.0,1.0,3043.97
+PROJ-0272,CUST-0231,Mid-Market,Starter,2024-12-11,2025-02-23,2025-02-10,Live,Hypercare,74,61.0,-13.0,1.0,No material blocker,0,IS-07,CSM-04,6.8,1,25982,80.5,20.0,2.0,5.0,97.6,63.6,75.5,78.0,,,
+PROJ-0273,CUST-0482,Mid-Market,Professional,2025-04-16,2025-06-29,2025-07-14,Live,Hypercare,74,89.0,15.0,0.0,Customer resource availability,1,IS-10,CSM-04,7.3,4,18667,75.1,19.0,1.0,4.0,71.6,57.3,65.2,73.4,,,
+PROJ-0274,CUST-0219,Mid-Market,Professional,2024-09-24,2024-12-07,2024-12-18,Live,Hypercare,74,85.0,11.0,0.0,Customer resource availability,2,IS-11,CSM-04,6.1,1,278381,74.3,19.0,6.0,5.0,81.2,72.7,83.2,79.7,0.0,1.0,27187.58
+PROJ-0275,CUST-0029,Enterprise,Enterprise,2025-07-16,2025-11-21,2025-12-25,In Hypercare,Hypercare,128,162.0,34.0,0.0,Customer resource availability,2,IS-06,CSM-08,7.3,8,1085493,74.3,30.0,2.0,7.0,100.0,,,,,,
+PROJ-0276,CUST-0078,Enterprise,Enterprise,2025-07-26,2025-12-01,2025-12-26,In Hypercare,Hypercare,128,153.0,25.0,0.0,Integration / API dependency,1,IS-02,CSM-05,8.0,8,395202,45.8,30.0,1.0,9.0,99.2,,,,,,
+PROJ-0277,CUST-0222,SMB,Professional,2025-01-05,2025-02-16,2025-02-13,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-01,CSM-02,4.0,0,7389,37.9,16.0,0.0,2.0,76.3,81.4,90.8,81.5,,,
+PROJ-0278,CUST-0407,SMB,Starter,2024-02-25,2024-04-07,2024-04-14,Live,Hypercare,42,49.0,7.0,0.0,Vendor capacity,1,IS-05,CSM-02,5.2,1,2908,56.9,19.0,1.0,4.0,75.5,52.2,62.1,60.8,0.0,0.0,0.0
+PROJ-0279,CUST-0331,SMB,Starter,2024-06-21,2024-08-02,2024-08-20,Live,Hypercare,42,60.0,18.0,0.0,UAT defects / rework,1,IS-12,CSM-10,5.3,1,14080,38.9,20.0,1.0,4.0,65.9,62.5,67.6,74.5,0.0,0.0,0.0
+PROJ-0280,CUST-0484,SMB,Professional,2024-11-15,2024-12-27,2025-01-10,Live,Hypercare,42,56.0,14.0,0.0,No material blocker,0,IS-06,CSM-09,7.2,4,3043,87.2,15.0,2.0,4.0,84.3,60.5,70.5,53.3,,,
+PROJ-0281,CUST-0389,SMB,Professional,2024-08-23,2024-10-04,2024-10-03,Live,Hypercare,42,41.0,-1.0,1.0,No material blocker,0,IS-11,CSM-03,5.2,3,15650,74.7,13.0,1.0,3.0,100.0,76.5,86.7,71.5,0.0,1.0,7519.98
+PROJ-0282,CUST-0608,Mid-Market,Professional,2025-04-01,2025-06-14,2025-06-30,Live,Hypercare,74,90.0,16.0,0.0,Integration / API dependency,1,IS-06,CSM-03,4.8,3,59770,61.6,15.0,1.0,4.0,72.5,68.2,77.9,82.8,,,
+PROJ-0283,CUST-0104,Mid-Market,Professional,2024-08-27,2024-11-09,2024-11-30,Live,Hypercare,74,95.0,21.0,0.0,Security / compliance review,2,IS-14,CSM-10,5.3,4,14403,42.8,25.0,0.0,6.0,90.6,72.5,77.2,72.1,0.0,0.0,0.0
+PROJ-0284,CUST-0086,SMB,Starter,2024-03-19,2024-04-30,2024-04-27,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-03,CSM-10,5.0,0,8523,84.3,7.0,1.0,4.0,86.8,53.1,64.6,67.5,0.0,0.0,0.0
+PROJ-0285,CUST-0313,SMB,Professional,2024-09-19,2024-10-31,2024-11-16,Live,Hypercare,42,58.0,16.0,0.0,No material blocker,0,IS-12,CSM-03,1.9,2,11979,47.5,20.0,2.0,3.0,72.9,60.5,70.0,57.7,0.0,0.0,0.0
+PROJ-0286,CUST-0638,SMB,Enterprise,2024-05-21,2024-07-02,2024-07-03,Live,Hypercare,42,43.0,1.0,0.0,No material blocker,0,IS-13,CSM-02,4.1,0,21167,78.9,10.0,1.0,2.0,86.7,85.6,92.4,96.0,0.0,1.0,9343.61
+PROJ-0287,CUST-0083,SMB,Professional,2025-01-06,2025-02-17,2025-03-17,Live,Hypercare,42,70.0,28.0,0.0,Customer resource availability,3,IS-02,CSM-01,5.5,2,6471,57.7,15.0,2.0,2.0,83.9,50.2,60.4,55.0,,,
+PROJ-0288,CUST-0762,Mid-Market,Professional,2025-03-02,2025-05-15,2025-05-22,Live,Hypercare,74,81.0,7.0,0.0,No material blocker,0,IS-05,CSM-07,6.0,5,92214,70.3,17.0,3.0,6.0,100.0,86.2,90.7,86.5,,,
+PROJ-0289,CUST-0068,Enterprise,Enterprise,2024-05-21,2024-09-26,2024-10-06,Live,Hypercare,128,138.0,10.0,0.0,Scope change,1,IS-04,CSM-08,6.0,9,465839,70.6,20.0,0.0,7.0,58.2,73.9,83.8,84.8,0.0,0.0,0.0
+PROJ-0290,CUST-0764,Mid-Market,Professional,2024-03-02,2024-05-15,2024-06-14,Live,Hypercare,74,104.0,30.0,0.0,Customer resource availability,3,IS-12,CSM-05,5.2,4,41783,65.2,12.0,1.0,6.0,90.1,65.5,72.1,56.4,0.0,1.0,6058.6
+PROJ-0291,CUST-0668,Mid-Market,Professional,2025-04-21,2025-07-04,2025-08-12,Live,Hypercare,74,113.0,39.0,0.0,Integration / API dependency,2,IS-04,CSM-02,4.3,4,481535,75.5,14.0,1.0,4.0,81.2,58.6,65.5,76.1,,,
+PROJ-0292,CUST-0080,Mid-Market,Starter,2024-08-07,2024-10-20,2024-11-07,Live,Hypercare,74,92.0,18.0,0.0,Scope change,2,IS-10,CSM-05,3.1,5,114692,82.6,17.0,2.0,6.0,84.3,64.3,74.0,70.3,0.0,0.0,0.0
+PROJ-0293,CUST-0164,Mid-Market,Professional,2024-07-04,2024-09-16,2024-09-12,Live,Hypercare,74,70.0,-4.0,1.0,No material blocker,0,IS-13,CSM-07,5.7,3,52948,48.8,20.0,1.0,4.0,96.3,85.1,94.8,84.1,0.0,1.0,41584.31
+PROJ-0294,CUST-0039,Mid-Market,Professional,2024-06-26,2024-09-08,2024-08-25,Live,Hypercare,74,60.0,-14.0,1.0,No material blocker,0,IS-02,CSM-09,6.1,1,125164,81.5,13.0,1.0,6.0,61.8,70.6,76.3,83.9,0.0,0.0,0.0
+PROJ-0295,CUST-0789,SMB,Professional,2024-07-12,2024-08-23,2024-08-21,Live,Hypercare,42,40.0,-2.0,1.0,No material blocker,0,IS-05,CSM-02,1.3,0,10280,69.1,7.0,2.0,4.0,76.1,69.1,79.9,61.1,0.0,1.0,1245.78
+PROJ-0296,CUST-0392,Mid-Market,Professional,2024-11-05,2025-01-18,2025-03-04,Live,Hypercare,74,119.0,45.0,0.0,Scope change,4,IS-02,CSM-09,5.2,7,54275,39.9,23.0,0.0,4.0,53.3,44.0,54.7,55.9,,,
+PROJ-0297,CUST-0619,Mid-Market,Professional,2025-09-15,2025-11-28,2025-12-19,In Hypercare,Hypercare,74,95.0,21.0,0.0,Scope change,2,IS-10,CSM-01,3.2,3,69537,56.8,17.0,1.0,4.0,90.3,,,,,,
+PROJ-0298,CUST-0059,SMB,Starter,2024-10-18,2024-11-29,,Cancelled,Data Migration,42,,,,No material blocker,0,IS-03,CSM-06,2.8,0,8493,95.1,,,,,,,,,,
+PROJ-0299,CUST-0750,Enterprise,Enterprise,2024-08-01,2024-12-07,2025-02-28,Live,Hypercare,128,211.0,83.0,0.0,Scope change,5,IS-02,CSM-08,10.0,11,232950,62.8,23.0,3.0,8.0,99.0,71.6,76.9,57.5,,,
+PROJ-0300,CUST-0688,SMB,Professional,2024-01-06,2024-02-17,2024-03-04,Live,Hypercare,42,58.0,16.0,0.0,Scope change,1,IS-11,CSM-01,4.1,1,25093,90.7,9.0,1.0,4.0,94.5,69.0,77.9,73.2,0.0,0.0,0.0
+PROJ-0301,CUST-0232,Mid-Market,Professional,2024-01-18,2024-04-01,2024-04-19,Live,Hypercare,74,92.0,18.0,0.0,Vendor capacity,1,IS-05,CSM-09,3.8,5,72077,62.4,12.0,0.0,6.0,89.3,60.7,70.2,72.0,0.0,1.0,38705.78
+PROJ-0302,CUST-0157,SMB,Starter,2024-04-28,2024-06-09,2024-06-09,Live,Hypercare,42,42.0,0.0,1.0,No material blocker,0,IS-03,CSM-05,3.4,0,6155,77.2,13.0,1.0,2.0,74.3,52.4,57.0,61.5,0.0,0.0,0.0
+PROJ-0303,CUST-0728,SMB,Professional,2024-01-17,2024-02-28,2024-03-22,Live,Hypercare,42,65.0,23.0,0.0,Integration / API dependency,2,IS-05,CSM-04,3.8,0,31445,81.5,7.0,1.0,4.0,80.6,66.9,74.5,77.0,0.0,0.0,0.0
+PROJ-0304,CUST-0337,Enterprise,Enterprise,2024-10-14,2025-02-19,2025-03-07,Live,Hypercare,128,144.0,16.0,0.0,Customer data quality,1,IS-02,CSM-10,6.9,10,61345,99.0,21.0,2.0,7.0,72.0,68.6,80.3,67.5,,,
+PROJ-0305,CUST-0100,SMB,Starter,2025-03-04,2025-04-15,2025-04-15,Live,Hypercare,42,42.0,0.0,1.0,No material blocker,0,IS-03,CSM-02,3.0,0,12988,80.0,5.0,0.0,3.0,100.0,81.5,89.8,77.3,,,
+PROJ-0306,CUST-0091,Enterprise,Enterprise,2024-11-21,2025-03-29,,Cancelled,Configuration,128,,,,No material blocker,0,IS-11,CSM-04,5.0,6,1061739,81.3,,,,,,,,,,
+PROJ-0307,CUST-0704,SMB,Starter,2024-02-05,2024-03-18,2024-03-15,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-09,CSM-06,1.8,0,8097,99.0,9.0,1.0,2.0,77.0,72.8,81.3,82.5,0.0,0.0,0.0
+PROJ-0308,CUST-0504,Enterprise,Enterprise,2024-07-19,2024-11-24,2025-02-21,Live,Hypercare,128,217.0,89.0,0.0,Integration / API dependency,5,IS-11,CSM-01,8.9,6,745963,96.0,31.0,3.0,8.0,69.5,41.0,45.7,30.9,,,
+PROJ-0309,CUST-0541,SMB,Starter,2025-04-18,2025-05-30,,Cancelled,Discovery,42,,,,No material blocker,0,IS-02,CSM-07,2.9,1,12814,63.5,,,,,,,,,,
+PROJ-0310,CUST-0701,Enterprise,Professional,2025-02-18,2025-06-26,2025-06-04,Live,Hypercare,128,106.0,-22.0,1.0,No material blocker,0,IS-04,CSM-01,7.8,7,774176,96.6,23.0,1.0,9.0,100.0,74.1,82.3,75.6,,,
+PROJ-0311,CUST-0391,Mid-Market,Professional,2024-08-19,2024-11-01,2024-10-31,Live,Hypercare,74,73.0,-1.0,1.0,No material blocker,0,IS-12,CSM-02,4.2,0,213800,79.1,7.0,0.0,5.0,69.7,68.3,79.5,82.5,0.0,0.0,0.0
+PROJ-0312,CUST-0481,Enterprise,Enterprise,2025-03-26,2025-08-01,2025-08-04,Live,Hypercare,128,131.0,3.0,0.0,Integration / API dependency,2,IS-02,CSM-10,7.8,7,515874,49.9,21.0,1.0,9.0,71.7,75.8,82.0,78.1,,,
+PROJ-0313,CUST-0568,Mid-Market,Professional,2024-11-24,2025-02-06,,Cancelled,UAT,74,,,,No material blocker,0,IS-03,CSM-03,5.6,3,50789,63.1,13.0,0.0,,,,,,,,
+PROJ-0314,CUST-0454,Mid-Market,Enterprise,2025-01-24,2025-04-08,2025-07-03,Live,Hypercare,74,160.0,86.0,0.0,Customer data quality,5,IS-03,CSM-01,3.2,4,34859,39.6,18.0,0.0,6.0,88.1,72.1,81.2,57.6,,,
+PROJ-0315,CUST-0344,SMB,Starter,2024-11-03,2024-12-15,2024-12-14,Live,Hypercare,42,41.0,-1.0,1.0,No material blocker,0,IS-12,CSM-01,4.3,1,4622,58.4,17.0,0.0,4.0,99.1,86.8,91.2,84.5,0.0,0.0,0.0
+PROJ-0316,CUST-0021,Mid-Market,Enterprise,2024-02-13,2024-04-27,2024-05-18,Live,Hypercare,74,95.0,21.0,0.0,Scope change,2,IS-04,CSM-04,6.2,3,57902,75.3,13.0,1.0,6.0,98.9,82.9,89.3,67.8,0.0,0.0,0.0
+PROJ-0317,CUST-0513,Mid-Market,Enterprise,2024-07-08,2024-09-20,2024-09-15,Live,Hypercare,74,69.0,-5.0,1.0,No material blocker,0,IS-14,CSM-02,6.1,4,25850,78.7,17.0,0.0,4.0,82.0,90.7,96.8,100.0,0.0,0.0,0.0
+PROJ-0318,CUST-0717,SMB,Enterprise,2024-10-04,2024-11-15,2024-11-21,Live,Hypercare,42,48.0,6.0,0.0,No material blocker,0,IS-06,CSM-09,2.9,2,6305,99.0,7.0,0.0,3.0,99.3,75.5,83.9,75.9,0.0,0.0,0.0
+PROJ-0319,CUST-0643,Enterprise,Enterprise,2024-02-13,2024-06-20,2024-08-23,Live,Hypercare,128,192.0,64.0,0.0,Training attendance / scheduling,5,IS-03,CSM-03,6.6,4,518735,77.9,16.0,0.0,8.0,67.7,55.2,64.6,55.8,0.0,0.0,0.0
+PROJ-0320,CUST-0795,Mid-Market,Professional,2024-10-11,2024-12-24,2024-12-28,Live,Hypercare,74,78.0,4.0,0.0,Integration / API dependency,1,IS-13,CSM-04,5.0,2,130214,79.6,12.0,0.0,4.0,83.0,63.8,72.5,73.3,0.0,0.0,0.0
+PROJ-0321,CUST-0375,Mid-Market,Enterprise,2024-08-04,2024-10-17,2024-11-20,Live,Hypercare,74,108.0,34.0,0.0,Customer data quality,4,IS-07,CSM-10,3.0,1,15145,74.8,5.0,1.0,4.0,71.7,61.1,68.1,73.3,1.0,0.0,0.0
+PROJ-0322,CUST-0361,Mid-Market,Enterprise,2025-07-28,2025-10-10,2025-10-12,Live,Hypercare,74,76.0,2.0,0.0,No material blocker,0,IS-08,CSM-05,4.9,1,17472,45.8,18.0,1.0,5.0,100.0,82.6,,,,,
+PROJ-0323,CUST-0323,Mid-Market,Professional,2024-04-02,2024-06-15,,Cancelled,Data Migration,74,,,,No material blocker,0,IS-06,CSM-02,5.5,5,9140,71.7,,,,,,,,,,
+PROJ-0324,CUST-0556,SMB,Starter,2024-03-07,2024-04-18,2024-04-23,Live,Hypercare,42,47.0,5.0,0.0,No material blocker,0,IS-13,CSM-10,4.8,1,1922,66.8,14.0,1.0,4.0,100.0,73.4,81.1,73.0,0.0,1.0,5075.56
+PROJ-0325,CUST-0250,Mid-Market,Enterprise,2024-04-27,2024-07-10,2024-07-08,Live,Hypercare,74,72.0,-2.0,1.0,Integration / API dependency,1,IS-10,CSM-09,3.6,3,56492,65.8,11.0,1.0,5.0,84.7,73.8,84.6,98.9,0.0,0.0,0.0
+PROJ-0326,CUST-0095,SMB,Starter,2025-02-03,2025-03-17,2025-03-22,Live,Hypercare,42,47.0,5.0,0.0,No material blocker,0,IS-10,CSM-04,4.0,0,15341,99.0,9.0,2.0,4.0,75.1,85.9,91.3,84.9,,,
+PROJ-0327,CUST-0422,Enterprise,Enterprise,2024-01-15,2024-05-22,2024-07-06,Live,Hypercare,128,173.0,45.0,0.0,Customer resource availability,2,IS-01,CSM-08,7.6,6,301097,54.6,22.0,1.0,8.0,93.8,67.4,76.5,68.3,0.0,1.0,55509.97
+PROJ-0328,CUST-0461,Mid-Market,Enterprise,2024-05-13,2024-07-26,2024-08-14,Live,Hypercare,74,93.0,19.0,0.0,Integration / API dependency,1,IS-01,CSM-09,4.0,0,66534,77.9,18.0,1.0,6.0,100.0,85.9,95.8,72.1,0.0,0.0,0.0
+PROJ-0329,CUST-0627,Enterprise,Professional,2024-11-03,2025-03-11,2025-03-30,Live,Hypercare,128,147.0,19.0,0.0,UAT defects / rework,2,IS-13,CSM-09,8.3,9,201130,80.6,25.0,3.0,9.0,80.7,69.7,81.6,81.7,,,
+PROJ-0330,CUST-0369,Mid-Market,Professional,2024-07-03,2024-09-15,2024-09-07,Live,Hypercare,74,66.0,-8.0,1.0,No material blocker,0,IS-08,CSM-10,7.3,3,25394,91.3,15.0,3.0,5.0,93.1,84.1,94.4,77.6,0.0,1.0,13947.4
+PROJ-0331,CUST-0642,SMB,Starter,2025-03-31,2025-05-12,2025-05-22,Live,Hypercare,42,52.0,10.0,0.0,UAT defects / rework,1,IS-01,CSM-05,4.6,1,5526,76.6,11.0,1.0,4.0,70.3,66.8,74.7,73.0,,,
+PROJ-0332,CUST-0453,Mid-Market,Enterprise,2024-01-03,2024-03-17,2024-04-05,Live,Hypercare,74,93.0,19.0,0.0,Integration / API dependency,1,IS-07,CSM-02,6.7,4,62506,75.9,29.0,5.0,6.0,42.2,57.1,65.5,68.9,0.0,1.0,20820.53
+PROJ-0333,CUST-0025,Enterprise,Professional,2024-09-07,2025-01-13,2025-02-21,Live,Hypercare,128,167.0,39.0,0.0,Customer resource availability,1,IS-08,CSM-06,7.8,10,660538,53.3,33.0,2.0,7.0,93.9,69.8,75.0,69.7,,,
+PROJ-0334,CUST-0715,Mid-Market,Enterprise,2024-03-23,2024-06-05,2024-06-12,Live,Hypercare,74,81.0,7.0,0.0,Training attendance / scheduling,1,IS-05,CSM-08,5.1,3,46148,69.2,17.0,1.0,5.0,77.8,68.8,80.0,79.2,0.0,1.0,24055.46
+PROJ-0335,CUST-0205,SMB,Starter,2025-02-13,2025-03-27,2025-04-05,Live,Hypercare,42,51.0,9.0,0.0,No material blocker,0,IS-10,CSM-08,4.0,1,6566,91.4,10.0,0.0,3.0,85.7,76.6,84.2,86.5,,,
+PROJ-0336,CUST-0198,SMB,Professional,2025-05-27,2025-07-08,2025-08-02,Live,Hypercare,42,67.0,25.0,0.0,Vendor capacity,1,IS-06,CSM-09,3.8,1,23698,48.3,15.0,1.0,2.0,83.4,65.4,76.5,63.7,,,
+PROJ-0337,CUST-0167,SMB,Professional,2025-02-15,2025-03-29,2025-04-01,Live,Hypercare,42,45.0,3.0,0.0,No material blocker,0,IS-02,CSM-01,2.8,1,5311,88.1,11.0,1.0,4.0,88.8,82.5,87.8,94.7,,,
+PROJ-0338,CUST-0447,Mid-Market,Enterprise,2025-08-26,2025-11-08,2025-12-16,In Hypercare,Hypercare,74,112.0,38.0,0.0,Security / compliance review,3,IS-07,CSM-05,6.3,6,112718,42.9,26.0,2.0,4.0,94.0,,,,,,
+PROJ-0339,CUST-0190,Enterprise,Professional,2025-05-06,2025-09-11,,In Progress,Go-Live,128,,,,Scope change,5,IS-01,CSM-02,7.1,12,137524,62.7,32.0,3.0,9.0,81.5,,,,,,
+PROJ-0340,CUST-0357,SMB,Professional,2024-05-07,2024-06-18,2024-06-22,Live,Hypercare,42,46.0,4.0,0.0,Customer data quality,1,IS-02,CSM-09,5.5,3,14970,62.1,18.0,1.0,4.0,79.2,76.2,81.7,86.9,0.0,0.0,0.0
+PROJ-0341,CUST-0019,SMB,Starter,2024-06-15,2024-07-27,2024-07-17,Live,Hypercare,42,32.0,-10.0,1.0,No material blocker,0,IS-10,CSM-07,1.9,1,41015,76.1,6.0,1.0,3.0,100.0,87.4,95.7,84.5,0.0,1.0,4507.55
+PROJ-0342,CUST-0060,SMB,Professional,2024-11-26,2025-01-07,2024-12-31,Live,Hypercare,42,35.0,-7.0,1.0,No material blocker,0,IS-14,CSM-04,1.3,0,14951,83.3,8.0,0.0,2.0,78.3,81.4,91.9,82.5,0.0,0.0,0.0
+PROJ-0343,CUST-0322,Mid-Market,Enterprise,2024-11-29,2025-02-11,2025-04-20,Live,Hypercare,74,142.0,68.0,0.0,Integration / API dependency,6,IS-03,CSM-02,7.1,4,128378,99.0,21.0,1.0,4.0,93.3,65.5,72.0,58.3,,,
+PROJ-0344,CUST-0749,SMB,Professional,2024-06-26,2024-08-07,2024-08-02,Live,Hypercare,42,37.0,-5.0,1.0,No material blocker,0,IS-12,CSM-04,2.4,0,6242,71.3,4.0,0.0,4.0,90.0,66.1,77.8,73.5,0.0,1.0,5072.36
+PROJ-0345,CUST-0015,SMB,Starter,2024-08-27,2024-10-08,2024-10-21,Live,Hypercare,42,55.0,13.0,0.0,No material blocker,0,IS-05,CSM-04,3.3,2,3016,72.8,13.0,1.0,4.0,68.2,52.3,61.0,52.6,0.0,0.0,0.0
+PROJ-0346,CUST-0246,SMB,Starter,2024-05-20,2024-07-01,2024-06-24,Live,Hypercare,42,35.0,-7.0,1.0,No material blocker,0,IS-04,CSM-10,1.9,2,9135,76.4,7.0,2.0,4.0,77.9,63.5,69.8,84.6,0.0,0.0,0.0
+PROJ-0347,CUST-0118,SMB,Professional,2025-02-10,2025-03-24,2025-03-20,Live,Hypercare,42,38.0,-4.0,1.0,No material blocker,0,IS-01,CSM-06,2.4,2,14529,63.9,13.0,0.0,3.0,100.0,68.0,78.0,80.6,,,
+PROJ-0348,CUST-0576,Mid-Market,Professional,2025-09-15,2025-11-28,2025-12-01,Live,Hypercare,74,77.0,3.0,0.0,Customer resource availability,1,IS-13,CSM-04,3.5,3,40869,71.0,13.0,0.0,4.0,74.1,76.4,,,,,
+PROJ-0349,CUST-0365,Mid-Market,Enterprise,2024-08-20,2024-11-02,2024-11-07,Live,Hypercare,74,79.0,5.0,0.0,Vendor capacity,1,IS-05,CSM-03,5.9,4,45078,90.0,18.0,3.0,4.0,84.0,80.1,86.1,85.6,0.0,0.0,0.0
+PROJ-0350,CUST-0479,Mid-Market,Starter,2025-08-06,2025-10-19,2025-10-02,Live,Hypercare,74,57.0,-17.0,1.0,No material blocker,0,IS-08,CSM-07,5.2,4,15178,93.4,17.0,2.0,5.0,71.4,64.1,74.7,65.5,,,
+PROJ-0351,CUST-0593,SMB,Starter,2024-09-03,2024-10-15,2024-10-21,Live,Hypercare,42,48.0,6.0,0.0,No material blocker,0,IS-06,CSM-09,5.5,1,9345,46.9,21.0,1.0,2.0,80.1,68.9,73.4,74.4,0.0,1.0,5926.16
+PROJ-0352,CUST-0616,Mid-Market,Enterprise,2025-05-15,2025-07-28,2025-09-06,Live,Hypercare,74,114.0,40.0,0.0,Scope change,4,IS-03,CSM-03,2.4,1,64451,69.8,13.0,1.0,6.0,71.2,63.9,69.3,73.0,,,
+PROJ-0353,CUST-0306,SMB,Starter,2025-04-06,2025-05-18,2025-07-10,Live,Hypercare,42,95.0,53.0,0.0,Integration / API dependency,3,IS-05,CSM-03,5.4,2,46892,82.4,12.0,0.0,4.0,79.6,46.3,57.0,57.4,,,
+PROJ-0354,CUST-0082,SMB,Starter,2024-02-06,2024-03-19,2024-03-17,Live,Hypercare,42,40.0,-2.0,1.0,No material blocker,0,IS-07,CSM-03,4.4,2,8365,57.7,15.0,1.0,4.0,63.9,62.5,70.0,72.8,0.0,0.0,0.0
+PROJ-0355,CUST-0547,SMB,Starter,2025-07-26,2025-09-06,2025-08-30,Live,Hypercare,42,35.0,-7.0,1.0,No material blocker,0,IS-02,CSM-10,1.0,1,6781,99.0,6.0,0.0,3.0,65.8,54.5,64.7,71.4,,,
+PROJ-0356,CUST-0810,Mid-Market,Professional,2024-07-07,2024-09-19,2024-09-16,Live,Hypercare,74,71.0,-3.0,1.0,Customer resource availability,1,IS-12,CSM-09,3.5,4,59965,79.8,7.0,0.0,6.0,79.3,65.7,75.9,76.7,0.0,0.0,0.0
+PROJ-0357,CUST-0814,SMB,Starter,2025-01-20,2025-03-03,2025-03-16,Live,Hypercare,42,55.0,13.0,0.0,No material blocker,0,IS-13,CSM-08,3.4,1,3560,49.6,15.0,3.0,3.0,70.4,55.4,62.3,59.2,,,
+PROJ-0358,CUST-0172,SMB,Starter,2024-09-12,2024-10-24,2024-10-28,Live,Hypercare,42,46.0,4.0,0.0,No material blocker,0,IS-06,CSM-05,2.5,0,8309,87.1,6.0,2.0,4.0,67.1,73.2,77.8,87.0,0.0,0.0,0.0
+PROJ-0359,CUST-0294,SMB,Starter,2024-10-20,2024-12-01,2025-01-06,Live,Hypercare,42,78.0,36.0,0.0,Scope change,5,IS-05,CSM-09,8.2,2,13158,74.8,18.0,1.0,3.0,59.7,52.7,59.0,42.9,,,
+PROJ-0360,CUST-0595,Mid-Market,Enterprise,2024-06-01,2024-08-14,2024-09-25,Live,Hypercare,74,116.0,42.0,0.0,Scope change,4,IS-06,CSM-02,5.6,4,67438,55.3,21.0,2.0,4.0,77.0,69.6,76.0,79.1,0.0,0.0,0.0
+PROJ-0361,CUST-0387,SMB,Starter,2024-09-15,2024-10-27,2024-10-28,Live,Hypercare,42,43.0,1.0,0.0,No material blocker,0,IS-05,CSM-08,3.5,0,9909,58.4,16.0,1.0,3.0,87.4,87.7,97.1,96.1,0.0,1.0,14892.1
+PROJ-0362,CUST-0028,SMB,Starter,2024-12-23,2025-02-03,2025-03-07,Live,Hypercare,42,74.0,32.0,0.0,Training attendance / scheduling,3,IS-12,CSM-07,6.6,0,14139,82.9,16.0,1.0,2.0,97.9,44.9,54.9,48.4,,,
+PROJ-0363,CUST-0457,Mid-Market,Starter,2025-04-01,2025-06-14,2025-06-23,Live,Hypercare,74,83.0,9.0,0.0,Scope change,1,IS-08,CSM-02,6.4,6,23901,99.0,27.0,2.0,4.0,91.2,62.1,69.4,64.2,,,
+PROJ-0364,CUST-0671,SMB,Professional,2024-07-10,2024-08-21,2024-08-21,Live,Hypercare,42,42.0,0.0,1.0,UAT defects / rework,1,IS-07,CSM-10,1.0,0,1463,73.5,7.0,3.0,3.0,62.2,93.6,98.0,84.5,0.0,0.0,0.0
+PROJ-0365,CUST-0197,Enterprise,Enterprise,2024-09-12,2025-01-18,2025-03-24,Live,Hypercare,128,193.0,65.0,0.0,Customer data quality,2,IS-11,CSM-04,5.9,7,165812,54.5,22.0,0.0,9.0,100.0,74.1,86.0,71.7,,,
+PROJ-0366,CUST-0303,Enterprise,Enterprise,2025-03-08,2025-07-14,2025-10-08,Live,Hypercare,128,214.0,86.0,0.0,Integration / API dependency,3,IS-03,CSM-03,5.4,4,776747,62.4,16.0,1.0,8.0,90.2,76.3,,,,,
+PROJ-0367,CUST-0530,Mid-Market,Professional,2025-04-15,2025-06-28,2025-06-23,Live,Hypercare,74,69.0,-5.0,1.0,No material blocker,0,IS-12,CSM-03,4.3,1,37853,68.5,6.0,0.0,5.0,88.5,71.0,79.8,70.1,,,
+PROJ-0368,CUST-0210,Mid-Market,Professional,2024-07-21,2024-10-03,,Cancelled,UAT,74,,,,Integration / API dependency,1,IS-12,CSM-10,4.7,2,32394,44.0,16.0,1.0,,,,,,,,
+PROJ-0369,CUST-0725,Mid-Market,Enterprise,2024-01-01,2024-03-15,2024-03-20,Live,Hypercare,74,79.0,5.0,0.0,Scope change,1,IS-02,CSM-02,9.2,2,44952,73.3,26.0,5.0,5.0,76.4,76.7,88.3,71.5,0.0,1.0,55543.57
+PROJ-0370,CUST-0633,SMB,Enterprise,2024-04-20,2024-06-01,2024-06-09,Live,Hypercare,42,50.0,8.0,0.0,Customer resource availability,1,IS-02,CSM-04,2.9,0,18315,63.6,18.0,0.0,3.0,80.1,86.1,94.8,83.0,0.0,0.0,0.0
+PROJ-0371,CUST-0208,SMB,Starter,2025-07-21,2025-09-01,2025-09-05,Live,Hypercare,42,46.0,4.0,0.0,Customer resource availability,1,IS-12,CSM-08,4.2,2,5391,84.4,6.0,0.0,2.0,89.8,64.5,73.6,66.2,,,
+PROJ-0372,CUST-0601,Enterprise,Enterprise,2025-06-22,2025-10-28,2025-10-06,Live,Hypercare,128,106.0,-22.0,1.0,No material blocker,0,IS-10,CSM-02,6.1,8,375705,79.5,20.0,1.0,7.0,78.9,76.4,,,,,
+PROJ-0373,CUST-0516,Mid-Market,Starter,2025-09-12,2025-11-25,2025-11-22,Live,Hypercare,74,71.0,-3.0,1.0,UAT defects / rework,1,IS-07,CSM-02,4.9,5,205524,92.1,15.0,0.0,5.0,73.1,53.1,,,,,
+PROJ-0374,CUST-0649,SMB,Starter,2024-03-10,2024-04-21,2024-04-04,Live,Hypercare,42,25.0,-17.0,1.0,No material blocker,0,IS-04,CSM-08,3.4,0,6071,67.8,17.0,4.0,2.0,67.7,52.8,58.8,63.7,0.0,0.0,0.0
+PROJ-0375,CUST-0014,Enterprise,Enterprise,2024-05-01,2024-09-06,2024-08-25,Live,Hypercare,128,116.0,-12.0,1.0,No material blocker,0,IS-02,CSM-03,8.0,6,65837,90.6,20.0,0.0,8.0,77.7,62.2,70.5,75.4,0.0,0.0,0.0
+PROJ-0376,CUST-0736,SMB,Starter,2025-05-07,2025-06-18,2025-07-01,Live,Hypercare,42,55.0,13.0,0.0,Security / compliance review,1,IS-04,CSM-09,1.0,1,14749,95.2,5.0,2.0,2.0,59.9,55.3,66.9,73.0,,,
+PROJ-0377,CUST-0812,SMB,Starter,2025-01-17,2025-02-28,2025-03-10,Live,Hypercare,42,52.0,10.0,0.0,Integration / API dependency,1,IS-14,CSM-02,4.7,0,15221,75.7,9.0,0.0,4.0,100.0,59.2,67.4,60.5,,,
+PROJ-0378,CUST-0245,Mid-Market,Professional,2024-09-26,2024-12-09,2024-12-09,Live,Hypercare,74,74.0,0.0,1.0,No material blocker,0,IS-08,CSM-07,4.3,3,74581,71.4,13.0,0.0,4.0,74.0,82.6,90.5,88.0,0.0,1.0,17561.16
+PROJ-0379,CUST-0582,SMB,Professional,2025-08-06,2025-09-17,,Cancelled,Data Migration,42,,,,No material blocker,0,IS-06,CSM-07,2.4,3,504,78.1,,,,,,,,,,
+PROJ-0380,CUST-0169,Mid-Market,Enterprise,2025-03-17,2025-05-30,2025-06-21,Live,Hypercare,74,96.0,22.0,0.0,Integration / API dependency,2,IS-01,CSM-04,5.2,5,135237,75.2,17.0,0.0,4.0,81.7,58.1,63.8,63.9,,,
+PROJ-0381,CUST-0218,Mid-Market,Professional,2024-03-28,2024-06-10,2024-07-08,Live,Hypercare,74,102.0,28.0,0.0,Integration / API dependency,1,IS-09,CSM-02,7.2,3,53461,80.3,22.0,0.0,6.0,58.1,65.4,76.4,67.4,0.0,0.0,0.0
+PROJ-0382,CUST-0023,Mid-Market,Professional,2024-04-29,2024-07-12,2024-07-07,Live,Hypercare,74,69.0,-5.0,1.0,No material blocker,0,IS-13,CSM-10,3.1,3,42648,76.2,7.0,0.0,6.0,100.0,74.9,85.6,76.4,0.0,0.0,0.0
+PROJ-0383,CUST-0064,Enterprise,Professional,2025-04-20,2025-08-26,2025-11-13,Live,Hypercare,128,207.0,79.0,0.0,Integration / API dependency,4,IS-03,CSM-08,5.3,8,347906,84.7,23.0,1.0,9.0,65.6,45.2,,,,,
+PROJ-0384,CUST-0243,SMB,Starter,2024-02-14,2024-03-27,2024-03-12,Live,Hypercare,42,27.0,-15.0,1.0,No material blocker,0,IS-09,CSM-02,2.7,3,1842,61.2,22.0,3.0,2.0,80.6,59.3,70.2,67.3,0.0,0.0,0.0
+PROJ-0385,CUST-0053,SMB,Starter,2024-09-06,2024-10-18,2024-11-10,Live,Hypercare,42,65.0,23.0,0.0,Scope change,1,IS-11,CSM-07,2.3,1,18824,75.4,5.0,1.0,3.0,44.6,68.1,75.8,64.2,0.0,0.0,0.0
+PROJ-0386,CUST-0423,SMB,Starter,2025-08-17,2025-09-28,2025-09-25,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-01,CSM-01,2.9,1,15348,79.3,8.0,0.0,3.0,64.2,55.7,66.2,56.8,,,
+PROJ-0387,CUST-0229,Mid-Market,Enterprise,2024-04-08,2024-06-21,2024-05-31,Live,Hypercare,74,53.0,-21.0,1.0,No material blocker,0,IS-07,CSM-06,2.0,2,128235,65.8,10.0,0.0,5.0,82.0,79.6,83.6,76.6,0.0,0.0,0.0
+PROJ-0388,CUST-0332,SMB,Starter,2024-04-29,2024-06-10,2024-06-06,Live,Hypercare,42,38.0,-4.0,1.0,No material blocker,0,IS-10,CSM-01,7.9,4,4996,72.5,19.0,0.0,2.0,83.3,73.7,78.9,71.5,0.0,0.0,0.0
+PROJ-0389,CUST-0394,Mid-Market,Professional,2025-06-10,2025-08-23,2025-08-08,Live,Hypercare,74,59.0,-15.0,1.0,No material blocker,0,IS-07,CSM-09,6.4,2,28103,60.3,11.0,0.0,4.0,85.6,72.9,82.9,87.0,,,
+PROJ-0390,CUST-0226,Mid-Market,Professional,2024-08-22,2024-11-04,2024-10-29,Live,Hypercare,74,68.0,-6.0,1.0,No material blocker,0,IS-08,CSM-05,4.2,2,317018,47.6,23.0,0.0,4.0,84.7,49.6,61.1,66.7,0.0,0.0,0.0
+PROJ-0391,CUST-0583,SMB,Starter,2024-06-15,2024-07-27,2024-08-08,Live,Hypercare,42,54.0,12.0,0.0,UAT defects / rework,1,IS-12,CSM-01,4.8,0,11037,73.7,14.0,1.0,3.0,65.0,66.4,72.2,61.9,0.0,0.0,0.0
+PROJ-0392,CUST-0743,Mid-Market,Professional,2024-08-03,2024-10-16,2024-11-14,Live,Hypercare,74,103.0,29.0,0.0,Customer resource availability,2,IS-02,CSM-01,5.4,1,82226,54.1,18.0,2.0,5.0,72.4,37.7,48.1,50.9,1.0,0.0,0.0
+PROJ-0393,CUST-0129,SMB,Professional,2025-03-01,2025-04-12,2025-04-11,Live,Hypercare,42,41.0,-1.0,1.0,No material blocker,0,IS-06,CSM-10,4.2,1,9395,67.6,7.0,0.0,2.0,99.6,75.8,85.1,75.7,,,
+PROJ-0394,CUST-0146,Mid-Market,Enterprise,2024-09-22,2024-12-05,2024-11-17,Live,Hypercare,74,56.0,-18.0,1.0,No material blocker,0,IS-04,CSM-10,3.2,5,175368,83.8,8.0,1.0,4.0,80.0,69.7,75.8,78.4,0.0,0.0,0.0
+PROJ-0395,CUST-0528,Mid-Market,Professional,2024-11-27,2025-02-09,2025-02-05,Live,Hypercare,74,70.0,-4.0,1.0,No material blocker,0,IS-11,CSM-02,4.6,5,46710,67.9,18.0,0.0,6.0,83.3,71.6,82.4,76.5,,,
+PROJ-0396,CUST-0462,SMB,Starter,2025-09-14,2025-10-26,2025-10-22,Live,Hypercare,42,38.0,-4.0,1.0,No material blocker,0,IS-08,CSM-02,7.4,1,5599,99.0,15.0,1.0,4.0,73.6,67.3,,,,,
+PROJ-0397,CUST-0451,Mid-Market,Professional,2025-03-27,2025-06-09,2025-06-06,Live,Hypercare,74,71.0,-3.0,1.0,No material blocker,0,IS-04,CSM-10,4.3,6,57421,59.1,22.0,0.0,4.0,89.4,70.9,82.1,84.7,,,
+PROJ-0398,CUST-0368,Mid-Market,Enterprise,2024-03-12,2024-05-25,2024-07-12,Live,Hypercare,74,122.0,48.0,0.0,Integration / API dependency,5,IS-14,CSM-05,6.9,6,84026,58.0,25.0,2.0,4.0,93.0,63.0,71.9,75.7,0.0,0.0,0.0
+PROJ-0399,CUST-0065,Enterprise,Professional,2025-08-19,2025-12-25,2025-12-20,In Hypercare,Hypercare,128,123.0,-5.0,1.0,No material blocker,0,IS-07,CSM-01,7.2,10,83462,77.6,34.0,4.0,7.0,87.9,,,,,,
+PROJ-0400,CUST-0584,Mid-Market,Enterprise,2025-06-29,2025-09-11,2025-09-26,Live,Hypercare,74,89.0,15.0,0.0,Integration / API dependency,1,IS-01,CSM-05,7.0,5,476717,91.4,16.0,1.0,5.0,95.7,74.8,85.0,94.3,,,
+PROJ-0401,CUST-0044,SMB,Starter,2024-11-18,2024-12-30,2025-01-03,Live,Hypercare,42,46.0,4.0,0.0,Training attendance / scheduling,1,IS-14,CSM-03,2.0,2,9257,69.1,10.0,1.0,4.0,79.8,62.6,74.3,65.5,,,
+PROJ-0402,CUST-0165,Mid-Market,Starter,2024-05-07,2024-07-20,2024-06-28,Live,Hypercare,74,52.0,-22.0,1.0,No material blocker,0,IS-14,CSM-03,5.2,3,23100,75.6,19.0,1.0,4.0,64.4,77.4,87.5,81.7,0.0,1.0,20033.17
+PROJ-0403,CUST-0510,Enterprise,Professional,2025-04-14,2025-08-20,2025-10-02,Live,Hypercare,128,171.0,43.0,0.0,Vendor capacity,3,IS-11,CSM-04,7.8,11,137292,88.4,32.0,3.0,9.0,77.2,66.9,74.2,55.4,,,
+PROJ-0404,CUST-0256,Mid-Market,Professional,2024-05-31,2024-08-13,2024-09-20,Live,Hypercare,74,112.0,38.0,0.0,Integration / API dependency,2,IS-06,CSM-03,6.4,3,50890,94.9,13.0,1.0,5.0,84.0,47.7,57.6,50.0,0.0,0.0,0.0
+PROJ-0405,CUST-0131,Mid-Market,Professional,2025-08-17,2025-10-30,2025-10-27,Live,Hypercare,74,71.0,-3.0,1.0,No material blocker,0,IS-10,CSM-09,4.0,0,66562,71.7,9.0,3.0,5.0,88.3,79.4,,,,,
+PROJ-0406,CUST-0645,Mid-Market,Professional,2024-08-09,2024-10-22,2024-11-21,Live,Hypercare,74,104.0,30.0,0.0,Integration / API dependency,1,IS-05,CSM-10,5.5,3,23125,72.2,19.0,0.0,6.0,74.0,65.4,69.9,62.9,0.0,0.0,0.0
+PROJ-0407,CUST-0390,SMB,Starter,2024-02-20,2024-04-02,2024-04-08,Live,Hypercare,42,48.0,6.0,0.0,No material blocker,0,IS-13,CSM-07,1.2,0,8567,65.1,5.0,1.0,2.0,82.7,90.6,98.0,95.7,0.0,1.0,4032.8
+PROJ-0408,CUST-0532,SMB,Professional,2024-10-28,2024-12-09,2024-11-18,Live,Hypercare,42,21.0,-21.0,1.0,No material blocker,0,IS-04,CSM-08,4.6,1,16220,73.2,10.0,3.0,4.0,96.4,75.4,86.5,90.6,0.0,1.0,2778.13
+PROJ-0409,CUST-0768,SMB,Professional,2024-08-28,2024-10-09,2024-10-31,Live,Hypercare,42,64.0,22.0,0.0,Vendor capacity,1,IS-03,CSM-07,1.5,0,6007,91.1,8.0,1.0,3.0,85.4,69.4,75.6,75.1,0.0,0.0,0.0
+PROJ-0410,CUST-0597,SMB,Starter,2025-06-04,2025-07-16,2025-07-22,Live,Hypercare,42,48.0,6.0,0.0,No material blocker,0,IS-12,CSM-03,4.3,1,10049,61.1,17.0,2.0,4.0,97.9,72.7,78.7,73.5,,,
+PROJ-0411,CUST-0328,SMB,Starter,2025-07-22,2025-09-02,2025-08-24,Live,Hypercare,42,33.0,-9.0,1.0,No material blocker,0,IS-08,CSM-01,4.1,0,4048,96.8,11.0,1.0,4.0,54.1,67.3,72.8,57.6,,,
+PROJ-0412,CUST-0072,Enterprise,Professional,2025-01-19,2025-05-27,2025-07-04,Live,Hypercare,128,166.0,38.0,0.0,Customer resource availability,2,IS-12,CSM-09,7.4,7,325024,57.4,28.0,1.0,9.0,96.7,69.1,76.0,70.2,,,
+PROJ-0413,CUST-0343,Mid-Market,Enterprise,2025-06-16,2025-08-29,2025-08-17,Live,Hypercare,74,62.0,-12.0,1.0,No material blocker,0,IS-01,CSM-08,8.5,2,93377,82.7,18.0,0.0,6.0,78.5,64.8,75.9,64.3,,,
+PROJ-0414,CUST-0297,Mid-Market,Enterprise,2025-06-11,2025-08-24,2025-09-21,Live,Hypercare,74,102.0,28.0,0.0,UAT defects / rework,1,IS-11,CSM-02,5.1,2,29888,60.3,16.0,0.0,4.0,100.0,84.3,92.3,88.5,,,
+PROJ-0415,CUST-0113,Mid-Market,Professional,2025-01-02,2025-03-17,2025-03-26,Live,Hypercare,74,83.0,9.0,0.0,Customer data quality,1,IS-13,CSM-09,4.5,3,79692,72.4,18.0,0.0,4.0,100.0,68.8,73.3,71.8,,,
+PROJ-0416,CUST-0318,Mid-Market,Enterprise,2025-08-20,2025-11-02,2025-12-15,In Hypercare,Hypercare,74,117.0,43.0,0.0,Integration / API dependency,5,IS-06,CSM-04,5.8,5,415385,65.9,20.0,0.0,5.0,64.1,,,,,,
+PROJ-0417,CUST-0635,SMB,Starter,2024-07-13,2024-08-24,2024-10-02,Live,Hypercare,42,81.0,39.0,0.0,Customer resource availability,4,IS-06,CSM-07,4.8,2,19877,75.6,13.0,0.0,4.0,90.4,58.6,66.0,53.5,0.0,0.0,0.0
+PROJ-0418,CUST-0752,Mid-Market,Professional,2024-12-22,2025-03-06,2025-04-29,Live,Hypercare,74,128.0,54.0,0.0,Customer resource availability,4,IS-01,CSM-01,7.8,5,121302,67.4,24.0,1.0,6.0,90.3,59.2,69.9,67.1,,,
+PROJ-0419,CUST-0767,Mid-Market,Professional,2025-03-02,2025-05-15,2025-07-15,Live,Hypercare,74,135.0,61.0,0.0,Scope change,5,IS-07,CSM-07,2.4,2,25042,71.8,7.0,0.0,5.0,81.6,52.0,64.0,64.1,,,
+PROJ-0420,CUST-0002,SMB,Professional,2024-09-26,2024-11-07,2024-10-25,Live,Hypercare,42,29.0,-13.0,1.0,No material blocker,0,IS-08,CSM-03,3.8,0,2717,77.1,8.0,0.0,4.0,71.2,55.4,63.9,74.2,0.0,0.0,0.0
+PROJ-0421,CUST-0788,Mid-Market,Professional,2024-11-03,2025-01-16,2025-02-10,Live,Hypercare,74,99.0,25.0,0.0,Customer resource availability,1,IS-07,CSM-02,6.9,4,77501,61.2,11.0,1.0,5.0,65.3,63.7,72.1,76.7,,,
+PROJ-0422,CUST-0526,Mid-Market,Starter,2025-02-12,2025-04-27,2025-04-20,Live,Hypercare,74,67.0,-7.0,1.0,No material blocker,0,IS-12,CSM-07,4.2,2,139434,76.0,14.0,1.0,6.0,92.7,85.7,94.7,94.4,,,
+PROJ-0423,CUST-0350,Enterprise,Enterprise,2024-11-05,2025-03-13,,Cancelled,Data Migration,128,,,,Integration / API dependency,2,IS-07,CSM-04,9.0,7,344223,75.2,,,,,,,,,,
+PROJ-0424,CUST-0460,SMB,Starter,2024-09-04,2024-10-16,2024-10-06,Live,Hypercare,42,32.0,-10.0,1.0,No material blocker,0,IS-11,CSM-02,1.9,2,7461,80.6,6.0,1.0,2.0,89.2,75.8,81.3,81.4,0.0,0.0,0.0
+PROJ-0425,CUST-0154,Mid-Market,Professional,2025-04-20,2025-07-03,2025-06-06,Live,Hypercare,74,47.0,-27.0,1.0,No material blocker,0,IS-10,CSM-04,4.8,2,50360,68.9,12.0,2.0,4.0,64.5,64.4,69.2,75.8,,,
+PROJ-0426,CUST-0659,SMB,Starter,2025-07-28,2025-09-08,2025-10-18,Live,Hypercare,42,82.0,40.0,0.0,Integration / API dependency,2,IS-03,CSM-09,3.6,2,4063,76.1,13.0,1.0,2.0,89.5,70.5,,,,,
+PROJ-0427,CUST-0316,Mid-Market,Enterprise,2024-12-12,2025-02-24,2025-03-16,Live,Hypercare,74,94.0,20.0,0.0,Integration / API dependency,1,IS-10,CSM-06,4.6,4,214364,74.0,16.0,1.0,4.0,88.3,74.4,80.3,69.4,,,
+PROJ-0428,CUST-0466,SMB,Starter,2024-09-20,2024-11-01,2024-11-01,Live,Hypercare,42,42.0,0.0,1.0,No material blocker,0,IS-05,CSM-01,4.5,1,751,88.1,8.0,1.0,3.0,91.8,65.4,77.4,77.8,0.0,0.0,0.0
+PROJ-0429,CUST-0551,Mid-Market,Professional,2024-05-05,2024-07-18,2024-07-06,Live,Hypercare,74,62.0,-12.0,1.0,No material blocker,0,IS-13,CSM-03,4.1,3,64941,80.3,16.0,1.0,5.0,90.7,83.8,89.9,93.9,0.0,1.0,44575.34
+PROJ-0430,CUST-0202,Mid-Market,Enterprise,2024-08-27,2024-11-09,2024-11-14,Live,Hypercare,74,79.0,5.0,0.0,Customer data quality,1,IS-14,CSM-09,5.7,8,62005,75.5,15.0,0.0,5.0,90.4,76.8,87.1,79.9,0.0,1.0,7523.58
+PROJ-0431,CUST-0192,Mid-Market,Enterprise,2024-01-03,2024-03-17,2024-04-07,Live,Hypercare,74,95.0,21.0,0.0,Vendor capacity,2,IS-07,CSM-08,4.9,0,48556,72.9,7.0,0.0,6.0,64.4,66.7,71.3,71.8,0.0,0.0,0.0
+PROJ-0432,CUST-0542,SMB,Starter,2024-04-16,2024-05-28,2024-06-13,Live,Hypercare,42,58.0,16.0,0.0,UAT defects / rework,1,IS-11,CSM-09,3.5,1,18783,99.0,11.0,0.0,2.0,67.1,67.8,74.0,68.7,0.0,1.0,11755.07
+PROJ-0433,CUST-0162,Mid-Market,Enterprise,2025-07-15,2025-09-27,2025-09-02,Live,Hypercare,74,49.0,-25.0,1.0,No material blocker,0,IS-14,CSM-01,4.3,1,60793,99.0,15.0,0.0,4.0,79.1,57.7,68.3,70.9,,,
+PROJ-0434,CUST-0284,SMB,Starter,2024-12-24,2025-02-04,2025-04-01,Live,Hypercare,42,98.0,56.0,0.0,Integration / API dependency,5,IS-12,CSM-08,4.1,2,6589,65.3,12.0,1.0,2.0,44.9,53.3,63.9,49.9,,,
+PROJ-0435,CUST-0741,SMB,Starter,2025-08-15,2025-09-26,2025-10-06,Live,Hypercare,42,52.0,10.0,0.0,Customer resource availability,2,IS-04,CSM-09,6.2,2,6408,54.5,28.0,2.0,2.0,86.6,56.0,,,,,
+PROJ-0436,CUST-0027,SMB,Starter,2024-04-21,2024-06-02,2024-06-24,Live,Hypercare,42,64.0,22.0,0.0,Integration / API dependency,3,IS-12,CSM-09,4.1,1,2777,88.6,14.0,0.0,3.0,87.0,61.7,69.4,66.1,0.0,0.0,0.0
+PROJ-0437,CUST-0573,Mid-Market,Professional,2025-04-05,2025-06-18,2025-08-08,Live,Hypercare,74,125.0,51.0,0.0,Vendor capacity,4,IS-13,CSM-04,4.8,3,82049,99.0,14.0,0.0,4.0,60.7,54.2,64.4,72.3,,,
+PROJ-0438,CUST-0499,Mid-Market,Enterprise,2025-07-31,2025-10-13,,Cancelled,Discovery,74,,,,Customer resource availability,1,IS-05,CSM-06,5.9,3,122414,61.0,,,,,,,,,,
+PROJ-0439,CUST-0418,SMB,Professional,2024-12-12,2025-01-23,2025-02-11,Live,Hypercare,42,61.0,19.0,0.0,Integration / API dependency,2,IS-12,CSM-03,4.7,0,2649,73.8,13.0,2.0,3.0,67.0,43.6,53.3,42.1,,,
+PROJ-0440,CUST-0358,SMB,Starter,2024-05-03,2024-06-14,,Cancelled,Configuration,42,,,,No material blocker,0,IS-09,CSM-08,3.6,1,19369,62.0,,,,,,,,,,
+PROJ-0441,CUST-0133,SMB,Starter,2025-01-08,2025-02-19,2025-02-15,Live,Hypercare,42,38.0,-4.0,1.0,No material blocker,0,IS-08,CSM-01,3.7,1,2989,99.0,12.0,0.0,4.0,74.0,76.1,86.3,83.4,,,
+PROJ-0442,CUST-0468,Enterprise,Professional,2024-06-19,2024-10-25,2024-11-15,Live,Hypercare,128,149.0,21.0,0.0,Scope change,2,IS-11,CSM-10,9.1,9,124138,80.4,15.0,1.0,9.0,66.4,77.2,87.9,90.3,0.0,1.0,84560.5
+PROJ-0443,CUST-0757,Enterprise,Enterprise,2024-11-05,2025-03-13,2025-04-04,Live,Hypercare,128,150.0,22.0,0.0,Vendor capacity,1,IS-12,CSM-03,6.8,6,434240,77.4,10.0,1.0,7.0,71.2,68.5,74.6,64.9,,,
+PROJ-0444,CUST-0463,SMB,Starter,2024-09-20,2024-11-01,2024-10-27,Live,Hypercare,42,37.0,-5.0,1.0,No material blocker,0,IS-02,CSM-01,2.8,1,5379,81.9,10.0,2.0,3.0,76.0,59.0,70.9,70.2,0.0,1.0,5870.25
+PROJ-0445,CUST-0592,SMB,Starter,2024-09-16,2024-10-28,2024-10-27,Live,Hypercare,42,41.0,-1.0,1.0,No material blocker,0,IS-06,CSM-06,4.1,1,11634,95.2,12.0,0.0,2.0,92.5,74.4,78.7,77.0,1.0,0.0,0.0
+PROJ-0446,CUST-0319,Enterprise,Enterprise,2024-01-21,2024-05-28,2024-08-26,Live,Hypercare,128,218.0,90.0,0.0,Scope change,4,IS-14,CSM-03,7.4,2,1421212,98.9,18.0,1.0,8.0,87.5,73.0,84.3,80.8,0.0,1.0,102098.08
+PROJ-0447,CUST-0433,Mid-Market,Professional,2024-11-19,2025-02-01,2025-03-14,Live,Hypercare,74,115.0,41.0,0.0,Training attendance / scheduling,4,IS-09,CSM-05,4.9,5,64769,98.4,14.0,2.0,4.0,97.6,45.5,55.1,55.4,,,
+PROJ-0448,CUST-0681,Mid-Market,Professional,2025-04-01,2025-06-14,2025-06-18,Live,Hypercare,74,78.0,4.0,0.0,UAT defects / rework,1,IS-05,CSM-06,3.5,1,53688,78.0,11.0,0.0,6.0,53.9,75.2,82.1,83.1,,,
+PROJ-0449,CUST-0395,Enterprise,Professional,2024-03-01,2024-07-07,2024-07-20,Live,Hypercare,128,141.0,13.0,0.0,Scope change,1,IS-10,CSM-08,7.4,5,338130,79.3,18.0,4.0,9.0,84.4,65.1,76.8,61.6,0.0,0.0,0.0
+PROJ-0450,CUST-0755,SMB,Professional,2024-12-13,2025-01-24,2025-01-09,Live,Hypercare,42,27.0,-15.0,1.0,No material blocker,0,IS-08,CSM-06,2.6,1,11903,75.7,15.0,1.0,4.0,85.7,65.4,69.5,70.8,,,
+PROJ-0451,CUST-0085,SMB,Professional,2024-06-28,2024-08-09,2024-08-13,Live,Hypercare,42,46.0,4.0,0.0,Integration / API dependency,1,IS-05,CSM-02,3.8,0,17688,84.6,15.0,0.0,4.0,88.4,63.6,74.6,82.8,0.0,0.0,0.0
+PROJ-0452,CUST-0684,Enterprise,Professional,2025-01-12,2025-05-20,2025-07-03,Live,Hypercare,128,172.0,44.0,0.0,Scope change,4,IS-10,CSM-08,10.0,13,206167,85.1,34.0,0.0,7.0,80.5,57.7,66.1,66.5,,,
+PROJ-0453,CUST-0235,SMB,Starter,2024-12-25,2025-02-05,2025-02-15,Live,Hypercare,42,52.0,10.0,0.0,UAT defects / rework,1,IS-02,CSM-05,4.1,2,8071,65.4,14.0,0.0,4.0,100.0,74.3,83.5,89.9,,,
+PROJ-0454,CUST-0277,Mid-Market,Starter,2024-07-23,2024-10-05,2024-11-21,Live,Hypercare,74,121.0,47.0,0.0,Scope change,4,IS-03,CSM-06,4.9,8,73855,74.0,17.0,1.0,4.0,70.2,43.1,51.9,55.7,0.0,0.0,0.0
+PROJ-0455,CUST-0109,SMB,Starter,2024-05-26,2024-07-07,2024-06-27,Live,Hypercare,42,32.0,-10.0,1.0,No material blocker,0,IS-04,CSM-06,4.5,1,1995,67.1,17.0,1.0,2.0,100.0,89.0,97.6,80.2,0.0,0.0,0.0
+PROJ-0456,CUST-0267,Mid-Market,Professional,2024-05-25,2024-08-07,2024-10-14,Live,Hypercare,74,142.0,68.0,0.0,Integration / API dependency,6,IS-03,CSM-07,4.6,1,12286,83.5,11.0,2.0,4.0,77.2,45.6,52.2,43.8,0.0,1.0,40976.31
+PROJ-0457,CUST-0596,Enterprise,Enterprise,2025-08-26,2026-01-01,2025-12-01,Live,Hypercare,128,97.0,-31.0,1.0,No material blocker,0,IS-13,CSM-04,6.2,7,347410,99.0,17.0,0.0,7.0,88.0,65.0,,,,,
+PROJ-0458,CUST-0292,SMB,Starter,2024-06-08,2024-07-20,2024-07-08,Live,Hypercare,42,30.0,-12.0,1.0,No material blocker,0,IS-14,CSM-09,2.1,3,3355,82.6,9.0,0.0,4.0,92.1,80.3,86.1,61.2,0.0,0.0,0.0
+PROJ-0459,CUST-0441,SMB,Professional,2025-06-22,2025-08-03,2025-07-31,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-12,CSM-08,2.3,2,9360,74.9,9.0,0.0,3.0,71.8,61.9,67.0,47.4,,,
+PROJ-0460,CUST-0413,SMB,Starter,2025-04-01,2025-05-13,2025-05-10,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-03,CSM-07,3.8,1,5568,80.0,9.0,0.0,2.0,84.6,70.8,78.4,78.2,,,
+PROJ-0461,CUST-0486,Mid-Market,Enterprise,2024-11-21,2025-02-03,2025-03-07,Live,Hypercare,74,106.0,32.0,0.0,Scope change,2,IS-03,CSM-01,5.7,8,230989,73.4,23.0,2.0,4.0,61.2,59.0,67.8,53.2,,,
+PROJ-0462,CUST-0490,Mid-Market,Professional,2025-05-24,2025-08-06,,Cancelled,UAT,74,,,,Integration / API dependency,4,IS-12,CSM-02,5.0,4,93279,80.8,18.0,1.0,,,,,,,,
+PROJ-0463,CUST-0431,SMB,Professional,2024-09-23,2024-11-04,2024-12-09,Live,Hypercare,42,77.0,35.0,0.0,Integration / API dependency,3,IS-01,CSM-06,2.5,2,3043,63.5,11.0,0.0,4.0,90.1,49.9,60.4,55.8,0.0,0.0,0.0
+PROJ-0464,CUST-0189,Enterprise,Enterprise,2024-01-04,2024-05-11,2024-05-10,Live,Hypercare,128,127.0,-1.0,1.0,Customer resource availability,1,IS-03,CSM-05,7.5,5,54270,78.7,22.0,1.0,7.0,78.2,67.1,77.9,72.4,0.0,1.0,65466.04
+PROJ-0465,CUST-0195,Enterprise,Enterprise,2024-10-12,2025-02-17,2025-07-07,Live,Hypercare,128,268.0,140.0,0.0,Integration / API dependency,5,IS-07,CSM-07,7.6,12,74642,71.8,28.0,1.0,9.0,88.8,51.2,58.0,43.5,,,
+PROJ-0466,CUST-0178,Mid-Market,Enterprise,2025-02-09,2025-04-24,2025-05-12,Live,Hypercare,74,92.0,18.0,0.0,Integration / API dependency,1,IS-08,CSM-05,5.2,3,66853,74.5,15.0,2.0,6.0,73.0,77.7,83.8,88.0,,,
+PROJ-0467,CUST-0281,SMB,Starter,2025-09-29,2025-11-10,2025-11-04,Live,Hypercare,42,36.0,-6.0,1.0,No material blocker,0,IS-08,CSM-10,3.3,1,4629,85.1,12.0,1.0,2.0,51.6,77.4,,,,,
+PROJ-0468,CUST-0234,Enterprise,Enterprise,2024-11-15,2025-03-23,2025-04-16,Live,Hypercare,128,152.0,24.0,0.0,UAT defects / rework,1,IS-13,CSM-02,8.2,4,230899,74.8,24.0,2.0,8.0,61.4,68.4,76.9,70.2,,,
+PROJ-0469,CUST-0685,SMB,Starter,2024-08-02,2024-09-13,2024-09-19,Live,Hypercare,42,48.0,6.0,0.0,No material blocker,0,IS-04,CSM-09,3.6,1,3224,56.9,14.0,0.0,4.0,79.1,68.5,77.0,79.6,0.0,0.0,0.0
+PROJ-0470,CUST-0349,SMB,Starter,2024-10-08,2024-11-19,2024-11-15,Live,Hypercare,42,38.0,-4.0,1.0,No material blocker,0,IS-11,CSM-04,3.7,1,14415,66.4,15.0,2.0,4.0,79.1,67.0,76.9,78.1,0.0,0.0,0.0
+PROJ-0471,CUST-0247,Enterprise,Enterprise,2024-07-17,2024-11-22,2025-01-16,Live,Hypercare,128,183.0,55.0,0.0,Integration / API dependency,4,IS-12,CSM-01,6.8,14,449689,87.9,21.0,3.0,8.0,87.3,71.9,76.5,62.4,,,
+PROJ-0472,CUST-0342,SMB,Enterprise,2025-04-05,2025-05-17,2025-05-27,Live,Hypercare,42,52.0,10.0,0.0,UAT defects / rework,1,IS-11,CSM-02,2.0,1,2741,65.6,8.0,0.0,4.0,67.3,66.7,77.2,75.0,,,
+PROJ-0473,CUST-0032,SMB,Starter,2025-09-19,2025-10-31,2025-11-01,Live,Hypercare,42,43.0,1.0,0.0,No material blocker,0,IS-13,CSM-01,3.0,0,5455,73.7,10.0,0.0,4.0,88.9,65.9,,,,,
+PROJ-0474,CUST-0262,SMB,Professional,2024-12-16,2025-01-27,2025-01-24,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-10,CSM-07,2.1,2,5262,64.8,8.0,3.0,4.0,81.0,78.3,88.0,87.1,,,
+PROJ-0475,CUST-0335,Mid-Market,Professional,2025-08-02,2025-10-15,2025-12-02,Live,Hypercare,74,122.0,48.0,0.0,Vendor capacity,2,IS-09,CSM-09,6.4,5,157320,60.9,23.0,6.0,5.0,69.0,,,,,,
+PROJ-0476,CUST-0661,Mid-Market,Professional,2025-07-11,2025-09-23,2025-09-06,Live,Hypercare,74,57.0,-17.0,1.0,No material blocker,0,IS-07,CSM-10,5.1,3,119024,76.0,15.0,1.0,5.0,98.3,84.1,91.5,77.4,,,
+PROJ-0477,CUST-0770,SMB,Starter,2024-11-17,2024-12-29,2025-01-02,Live,Hypercare,42,46.0,4.0,0.0,No material blocker,0,IS-03,CSM-04,3.0,1,10970,51.9,12.0,0.0,4.0,68.8,67.9,72.4,60.8,,,
+PROJ-0478,CUST-0808,SMB,Professional,2024-10-07,2024-11-18,2024-11-21,Live,Hypercare,42,45.0,3.0,0.0,No material blocker,0,IS-08,CSM-06,1.7,0,27199,84.1,10.0,0.0,4.0,72.2,66.9,74.9,60.6,0.0,0.0,0.0
+PROJ-0479,CUST-0061,SMB,Starter,2024-09-02,2024-10-14,2024-10-07,Live,Hypercare,42,35.0,-7.0,1.0,No material blocker,0,IS-11,CSM-02,3.3,1,8823,70.8,9.0,0.0,3.0,99.9,78.9,88.7,87.9,0.0,1.0,3120.31
+PROJ-0480,CUST-0279,SMB,Professional,2024-02-24,2024-04-06,2024-05-02,Live,Hypercare,42,68.0,26.0,0.0,Customer data quality,1,IS-14,CSM-02,5.8,2,10413,58.4,25.0,0.0,4.0,74.7,44.8,54.0,56.0,0.0,0.0,0.0
+PROJ-0481,CUST-0090,SMB,Professional,2024-12-20,2025-01-31,2025-02-17,Live,Hypercare,42,59.0,17.0,0.0,Customer data quality,2,IS-05,CSM-07,3.3,0,20088,57.7,10.0,1.0,4.0,85.7,55.1,63.2,67.4,,,
+PROJ-0482,CUST-0653,Mid-Market,Enterprise,2025-01-29,2025-04-13,2025-04-19,Live,Hypercare,74,80.0,6.0,0.0,No material blocker,0,IS-11,CSM-08,5.0,1,328683,75.9,12.0,1.0,4.0,58.3,62.1,70.6,73.3,,,
+PROJ-0483,CUST-0599,Enterprise,Enterprise,2024-09-05,2025-01-11,2024-12-24,Live,Hypercare,128,110.0,-18.0,1.0,No material blocker,0,IS-14,CSM-05,4.2,8,257908,59.0,18.0,1.0,8.0,91.4,83.5,94.6,91.7,0.0,1.0,48948.98
+PROJ-0484,CUST-0010,Enterprise,Enterprise,2025-01-04,2025-05-12,2025-10-19,Live,Hypercare,128,288.0,160.0,0.0,Customer data quality,5,IS-07,CSM-01,9.6,9,516940,95.0,21.0,1.0,8.0,98.6,50.3,,,,,
+PROJ-0485,CUST-0116,SMB,Professional,2025-06-21,2025-08-02,2025-08-13,Live,Hypercare,42,53.0,11.0,0.0,Customer data quality,1,IS-04,CSM-09,2.9,1,4225,48.8,14.0,1.0,4.0,72.2,76.3,84.3,84.9,,,
+PROJ-0486,CUST-0325,Mid-Market,Professional,2024-12-10,2025-02-22,2025-03-23,Live,Hypercare,74,103.0,29.0,0.0,Security / compliance review,2,IS-11,CSM-04,4.0,3,24700,77.3,13.0,2.0,4.0,100.0,65.0,73.8,65.6,,,
+PROJ-0487,CUST-0114,Mid-Market,Professional,2024-10-16,2024-12-29,2025-01-24,Live,Hypercare,74,100.0,26.0,0.0,Customer resource availability,3,IS-05,CSM-05,5.5,5,54520,54.6,19.0,1.0,4.0,73.5,61.2,70.3,68.4,,,
+PROJ-0488,CUST-0636,Mid-Market,Professional,2025-02-08,2025-04-23,2025-06-25,Live,Hypercare,74,137.0,63.0,0.0,Vendor capacity,5,IS-12,CSM-01,4.7,3,26006,74.1,14.0,0.0,4.0,81.2,68.5,77.1,65.8,,,
+PROJ-0489,CUST-0033,SMB,Professional,2025-02-28,2025-04-11,2025-04-16,Live,Hypercare,42,47.0,5.0,0.0,Integration / API dependency,1,IS-02,CSM-09,5.6,3,10630,70.0,21.0,2.0,2.0,75.5,74.3,81.5,63.9,,,
+PROJ-0490,CUST-0570,SMB,Professional,2024-04-22,2024-06-03,2024-06-10,Live,Hypercare,42,49.0,7.0,0.0,No material blocker,0,IS-11,CSM-01,2.9,4,8189,69.4,8.0,0.0,2.0,77.3,52.9,60.0,52.3,0.0,0.0,0.0
+PROJ-0491,CUST-0073,Enterprise,Professional,2024-05-08,2024-09-13,2024-12-15,Live,Hypercare,128,221.0,93.0,0.0,Customer resource availability,5,IS-03,CSM-01,9.4,11,134641,81.8,35.0,1.0,9.0,69.4,42.9,54.8,58.9,0.0,0.0,0.0
+PROJ-0492,CUST-0244,Mid-Market,Starter,2024-06-14,2024-08-27,2024-08-13,Live,Hypercare,74,60.0,-14.0,1.0,No material blocker,0,IS-12,CSM-06,5.6,4,36432,61.5,16.0,2.0,4.0,70.6,62.5,70.6,65.1,0.0,0.0,0.0
+PROJ-0493,CUST-0415,SMB,Starter,2024-07-02,2024-08-13,2024-08-02,Live,Hypercare,42,31.0,-11.0,1.0,No material blocker,0,IS-14,CSM-02,1.4,2,17650,92.0,10.0,0.0,3.0,95.6,84.9,91.3,78.0,0.0,1.0,3849.79
+PROJ-0494,CUST-0567,Mid-Market,Professional,2024-08-22,2024-11-04,2024-12-21,Live,Hypercare,74,121.0,47.0,0.0,Customer resource availability,3,IS-12,CSM-01,7.8,6,46062,95.0,25.0,2.0,6.0,78.8,63.2,74.1,72.0,0.0,0.0,0.0
+PROJ-0495,CUST-0440,Mid-Market,Starter,2024-12-23,2025-03-07,2025-02-16,Live,Hypercare,74,55.0,-19.0,1.0,No material blocker,0,IS-13,CSM-07,4.8,4,157525,70.2,16.0,0.0,6.0,72.8,70.3,77.8,71.1,,,
+PROJ-0496,CUST-0089,Enterprise,Professional,2025-01-09,2025-05-17,2025-08-13,Live,Hypercare,128,216.0,88.0,0.0,Customer resource availability,5,IS-05,CSM-02,7.7,9,871423,69.0,19.0,2.0,8.0,67.8,67.0,72.8,66.5,,,
+PROJ-0497,CUST-0780,SMB,Starter,2024-07-26,2024-09-06,2024-08-30,Live,Hypercare,42,35.0,-7.0,1.0,No material blocker,0,IS-08,CSM-09,3.3,0,37142,47.6,17.0,1.0,2.0,92.4,74.0,78.5,76.0,0.0,0.0,0.0
+PROJ-0498,CUST-0647,SMB,Starter,2025-07-08,2025-08-19,2025-08-06,Live,Hypercare,42,29.0,-13.0,1.0,No material blocker,0,IS-04,CSM-10,4.2,0,35693,49.1,9.0,2.0,4.0,94.8,90.6,95.5,100.0,,,
+PROJ-0499,CUST-0047,SMB,Starter,2024-08-03,2024-09-14,2024-09-06,Live,Hypercare,42,34.0,-8.0,1.0,No material blocker,0,IS-04,CSM-01,4.8,3,2994,83.4,14.0,2.0,3.0,75.1,70.4,80.0,76.6,0.0,1.0,5430.45
+PROJ-0500,CUST-0793,Mid-Market,Professional,2024-07-17,2024-09-29,2024-10-21,Live,Hypercare,74,96.0,22.0,0.0,Integration / API dependency,1,IS-14,CSM-07,6.1,5,22492,55.8,22.0,2.0,6.0,67.7,79.2,85.5,67.1,0.0,0.0,0.0
+PROJ-0501,CUST-0041,SMB,Starter,2025-08-11,2025-09-22,2025-09-22,Live,Hypercare,42,42.0,0.0,1.0,No material blocker,0,IS-08,CSM-04,5.4,2,4208,58.6,14.0,1.0,2.0,72.9,65.2,76.4,64.5,,,
+PROJ-0502,CUST-0026,Mid-Market,Professional,2024-06-17,2024-08-30,2024-10-20,Live,Hypercare,74,125.0,51.0,0.0,Customer data quality,4,IS-11,CSM-04,4.0,3,125883,49.0,33.0,3.0,5.0,74.1,64.5,68.8,67.2,0.0,0.0,0.0
+PROJ-0503,CUST-0450,SMB,Starter,2025-07-06,2025-08-17,2025-07-30,Live,Hypercare,42,24.0,-18.0,1.0,No material blocker,0,IS-08,CSM-06,1.4,1,9016,52.8,13.0,1.0,4.0,68.4,70.1,80.0,64.8,,,
+PROJ-0504,CUST-0194,SMB,Professional,2024-11-08,2024-12-20,2024-12-19,Live,Hypercare,42,41.0,-1.0,1.0,No material blocker,0,IS-10,CSM-08,5.0,2,16560,78.4,18.0,2.0,3.0,95.1,63.7,68.5,66.6,0.0,0.0,0.0
+PROJ-0505,CUST-0037,Enterprise,Enterprise,2024-04-07,2024-08-13,2024-09-19,Live,Hypercare,128,165.0,37.0,0.0,Customer data quality,3,IS-14,CSM-05,9.0,9,2851710,83.2,24.0,1.0,8.0,76.3,61.5,70.6,70.3,0.0,0.0,0.0
+PROJ-0506,CUST-0498,SMB,Professional,2025-08-30,2025-10-11,2025-11-05,Live,Hypercare,42,67.0,25.0,0.0,UAT defects / rework,1,IS-13,CSM-08,6.3,2,13281,45.0,23.0,0.0,3.0,77.6,63.4,,,,,
+PROJ-0507,CUST-0345,Mid-Market,Professional,2024-05-13,2024-07-26,2024-08-31,Live,Hypercare,74,110.0,36.0,0.0,Scope change,3,IS-03,CSM-01,6.1,3,176845,47.8,19.0,2.0,5.0,100.0,73.6,81.1,69.6,0.0,1.0,105647.54
+PROJ-0508,CUST-0110,Mid-Market,Professional,2024-05-03,2024-07-16,2024-07-10,Live,Hypercare,74,68.0,-6.0,1.0,Scope change,1,IS-09,CSM-09,3.8,1,86565,75.0,17.0,1.0,5.0,74.4,74.8,80.7,73.6,0.0,0.0,0.0
+PROJ-0509,CUST-0637,SMB,Starter,2024-02-05,2024-03-18,2024-04-08,Live,Hypercare,42,63.0,21.0,0.0,Scope change,2,IS-01,CSM-08,4.1,2,7000,67.9,13.0,1.0,2.0,98.1,75.8,80.3,75.2,0.0,1.0,10708.88
+PROJ-0510,CUST-0625,SMB,Starter,2024-02-25,2024-04-07,2024-04-09,Live,Hypercare,42,44.0,2.0,0.0,No material blocker,0,IS-02,CSM-02,1.0,1,6271,87.7,7.0,1.0,4.0,69.7,63.5,71.0,65.5,0.0,0.0,0.0
+PROJ-0511,CUST-0550,SMB,Starter,2025-09-03,2025-10-15,2025-11-06,Live,Hypercare,42,64.0,22.0,0.0,Vendor capacity,2,IS-13,CSM-10,3.3,1,19319,73.7,12.0,0.0,3.0,100.0,69.7,,,,,
+PROJ-0512,CUST-0641,Mid-Market,Professional,2025-05-26,2025-08-08,2025-08-15,Live,Hypercare,74,81.0,7.0,0.0,Scope change,1,IS-08,CSM-08,8.1,4,54970,69.2,25.0,1.0,4.0,87.0,65.8,75.6,73.1,,,
+PROJ-0513,CUST-0406,Mid-Market,Professional,2025-09-05,2025-11-18,2025-12-01,Live,Hypercare,74,87.0,13.0,0.0,UAT defects / rework,1,IS-12,CSM-02,3.2,3,103144,88.9,11.0,1.0,4.0,82.6,70.3,,,,,
+PROJ-0514,CUST-0120,SMB,Starter,2024-07-05,2024-08-16,2024-07-31,Live,Hypercare,42,26.0,-16.0,1.0,No material blocker,0,IS-04,CSM-08,4.9,1,5991,53.3,28.0,1.0,2.0,89.4,82.6,90.8,100.0,0.0,0.0,0.0
+PROJ-0515,CUST-0790,SMB,Professional,2024-11-02,2024-12-14,2024-12-14,Live,Hypercare,42,42.0,0.0,1.0,No material blocker,0,IS-13,CSM-02,4.3,2,13817,84.8,14.0,0.0,3.0,97.3,81.7,91.5,95.1,0.0,1.0,2792.57
+PROJ-0516,CUST-0720,SMB,Professional,2024-04-17,2024-05-29,,Cancelled,Discovery,42,,,,No material blocker,0,IS-04,CSM-03,3.0,2,4302,90.6,,,,,,,,,,
+PROJ-0517,CUST-0816,SMB,Professional,2024-01-02,2024-02-13,2024-02-06,Live,Hypercare,42,35.0,-7.0,1.0,No material blocker,0,IS-09,CSM-10,4.2,0,10835,80.5,7.0,2.0,2.0,91.3,72.4,82.6,82.3,0.0,1.0,3586.99
+PROJ-0518,CUST-0604,Mid-Market,Professional,2024-11-06,2025-01-19,2025-01-12,Live,Hypercare,74,67.0,-7.0,1.0,No material blocker,0,IS-08,CSM-02,3.3,1,157925,72.1,11.0,0.0,4.0,74.7,62.4,72.5,77.4,,,
+PROJ-0519,CUST-0699,Mid-Market,Professional,2024-12-01,2025-02-13,2025-02-09,Live,Hypercare,74,70.0,-4.0,1.0,No material blocker,0,IS-06,CSM-03,2.2,4,20144,78.5,9.0,0.0,5.0,65.5,68.5,76.3,78.1,,,
+PROJ-0520,CUST-0052,SMB,Starter,2025-07-09,2025-08-20,,Cancelled,Configuration,42,,,,No material blocker,0,IS-12,CSM-10,2.1,1,24730,41.9,,,,,,,,,,
+PROJ-0521,CUST-0150,Enterprise,Enterprise,2024-01-26,2024-06-02,2024-08-10,Live,Hypercare,128,197.0,69.0,0.0,Customer data quality,3,IS-14,CSM-05,7.8,4,491947,75.1,21.0,1.0,9.0,93.0,53.8,64.3,63.8,0.0,1.0,135867.59
+PROJ-0522,CUST-0524,Enterprise,Enterprise,2024-12-15,2025-04-22,2025-05-12,Live,Hypercare,128,148.0,20.0,0.0,Vendor capacity,2,IS-08,CSM-10,7.8,10,349547,51.2,43.0,6.0,7.0,90.7,83.3,93.0,87.5,,,
+PROJ-0523,CUST-0223,Mid-Market,Professional,2024-06-19,2024-09-01,2024-09-21,Live,Hypercare,74,94.0,20.0,0.0,Integration / API dependency,2,IS-02,CSM-06,6.0,7,226246,96.3,27.0,3.0,5.0,55.1,50.4,58.0,52.4,0.0,0.0,0.0
+PROJ-0524,CUST-0670,Mid-Market,Professional,2024-12-18,2025-03-02,2025-04-25,Live,Hypercare,74,128.0,54.0,0.0,Customer data quality,3,IS-07,CSM-02,6.9,4,121812,69.7,20.0,1.0,4.0,97.3,67.6,75.2,61.8,,,
+PROJ-0525,CUST-0049,SMB,Starter,2024-06-05,2024-07-17,2024-07-14,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-09,CSM-02,2.5,0,2018,69.9,6.0,0.0,4.0,70.6,68.2,76.0,63.8,0.0,0.0,0.0
+PROJ-0526,CUST-0472,Mid-Market,Professional,2025-05-04,2025-07-17,2025-07-30,Live,Hypercare,74,87.0,13.0,0.0,Training attendance / scheduling,1,IS-06,CSM-01,2.7,2,16952,73.3,11.0,0.0,6.0,70.9,67.0,71.1,76.0,,,
+PROJ-0527,CUST-0405,SMB,Enterprise,2024-02-16,2024-03-29,2024-05-04,Live,Hypercare,42,78.0,36.0,0.0,Integration / API dependency,3,IS-01,CSM-02,3.5,1,16455,56.9,14.0,0.0,2.0,50.7,52.3,63.9,55.0,0.0,0.0,0.0
+PROJ-0528,CUST-0746,Enterprise,Professional,2024-11-06,2025-03-14,2025-03-17,Live,Hypercare,128,131.0,3.0,0.0,UAT defects / rework,1,IS-08,CSM-04,7.0,9,651627,70.4,21.0,2.0,8.0,76.0,56.7,68.3,63.2,,,
+PROJ-0529,CUST-0797,SMB,Starter,2024-03-12,2024-04-23,2024-04-28,Live,Hypercare,42,47.0,5.0,0.0,Customer resource availability,1,IS-02,CSM-05,3.6,2,36520,88.6,12.0,0.0,2.0,89.4,70.1,78.4,65.2,0.0,0.0,0.0
+PROJ-0530,CUST-0506,Enterprise,Enterprise,2024-07-12,2024-11-17,2025-03-20,Live,Hypercare,128,251.0,123.0,0.0,Integration / API dependency,6,IS-06,CSM-08,10.0,10,84572,45.7,45.0,4.0,9.0,70.1,52.8,62.7,54.8,,,
+PROJ-0531,CUST-0761,SMB,Starter,2024-07-20,2024-08-31,2024-09-26,Live,Hypercare,42,68.0,26.0,0.0,Scope change,2,IS-07,CSM-09,1.0,1,15229,57.9,6.0,0.0,4.0,64.0,49.9,56.3,44.8,0.0,0.0,0.0
+PROJ-0532,CUST-0591,Enterprise,Enterprise,2024-11-30,2025-04-07,2025-05-08,Live,Hypercare,128,159.0,31.0,0.0,Scope change,2,IS-06,CSM-05,7.6,9,109053,81.6,23.0,0.0,9.0,88.0,76.1,85.4,79.6,,,
+PROJ-0533,CUST-0261,SMB,Starter,2024-03-01,2024-04-12,2024-04-08,Live,Hypercare,42,38.0,-4.0,1.0,No material blocker,0,IS-02,CSM-07,1.2,1,2682,61.4,13.0,0.0,2.0,93.4,86.1,91.3,95.2,0.0,1.0,3502.42
+PROJ-0534,CUST-0675,SMB,Starter,2024-12-31,2025-02-11,2025-02-04,Live,Hypercare,42,35.0,-7.0,1.0,No material blocker,0,IS-02,CSM-05,1.1,2,4347,91.2,15.0,1.0,4.0,81.4,67.8,78.1,84.4,,,
+PROJ-0535,CUST-0404,Mid-Market,Starter,2024-07-01,2024-09-13,2024-10-23,Live,Hypercare,74,114.0,40.0,0.0,Customer data quality,3,IS-07,CSM-04,5.0,7,29347,73.2,21.0,1.0,6.0,100.0,70.5,77.2,60.3,0.0,0.0,0.0
+PROJ-0536,CUST-0543,SMB,Professional,2024-05-02,2024-06-13,,Cancelled,Configuration,42,,,,No material blocker,0,IS-05,CSM-05,3.3,2,2618,73.8,,,,,,,,,,
+PROJ-0537,CUST-0417,SMB,Starter,2025-05-17,2025-06-28,2025-06-22,Live,Hypercare,42,36.0,-6.0,1.0,No material blocker,0,IS-04,CSM-05,2.3,2,15694,87.4,11.0,1.0,4.0,88.8,58.5,69.7,65.5,,,
+PROJ-0538,CUST-0537,SMB,Starter,2024-03-01,2024-04-12,2024-04-25,Live,Hypercare,42,55.0,13.0,0.0,Customer resource availability,1,IS-02,CSM-04,5.6,0,3684,71.2,12.0,0.0,3.0,89.7,71.9,81.8,69.1,0.0,0.0,0.0
+PROJ-0539,CUST-0785,SMB,Starter,2024-03-03,2024-04-14,2024-04-17,Live,Hypercare,42,45.0,3.0,0.0,Scope change,1,IS-03,CSM-05,2.1,1,4748,46.0,18.0,1.0,2.0,45.0,53.6,61.7,64.8,0.0,1.0,2871.11
+PROJ-0540,CUST-0500,Mid-Market,Enterprise,2024-10-10,2024-12-23,2025-01-07,Live,Hypercare,74,89.0,15.0,0.0,Customer resource availability,1,IS-03,CSM-09,6.0,5,56226,25.9,30.0,4.0,5.0,100.0,80.2,91.9,78.8,,,
+PROJ-0541,CUST-0564,SMB,Starter,2025-01-02,2025-02-13,2025-02-15,Live,Hypercare,42,44.0,2.0,0.0,Integration / API dependency,1,IS-14,CSM-03,1.0,1,11278,86.2,11.0,1.0,2.0,70.3,77.8,89.4,86.8,,,
+PROJ-0542,CUST-0696,SMB,Professional,2025-09-08,2025-10-20,2025-11-11,Live,Hypercare,42,64.0,22.0,0.0,Customer resource availability,3,IS-10,CSM-06,4.7,2,6627,82.7,11.0,3.0,2.0,71.1,77.7,,,,,
+PROJ-0543,CUST-0648,Mid-Market,Professional,2024-09-27,2024-12-10,2024-12-22,Live,Hypercare,74,86.0,12.0,0.0,Integration / API dependency,1,IS-09,CSM-06,8.7,3,28659,53.6,28.0,0.0,6.0,92.1,71.4,78.9,82.7,0.0,1.0,20430.75
+PROJ-0544,CUST-0710,Mid-Market,Professional,2024-05-29,2024-08-11,2024-10-10,Live,Hypercare,74,134.0,60.0,0.0,Integration / API dependency,5,IS-14,CSM-02,7.3,4,48976,66.2,20.0,3.0,5.0,48.8,49.0,56.5,61.9,0.0,0.0,0.0
+PROJ-0545,CUST-0672,Enterprise,Enterprise,2025-01-22,2025-05-30,2025-05-14,Live,Hypercare,128,112.0,-16.0,1.0,No material blocker,0,IS-08,CSM-07,6.8,6,493012,73.9,24.0,1.0,8.0,91.1,77.7,84.8,73.5,,,
+PROJ-0546,CUST-0220,SMB,Starter,2024-09-06,2024-10-18,2024-10-22,Live,Hypercare,42,46.0,4.0,0.0,No material blocker,0,IS-03,CSM-09,3.6,1,6776,99.0,10.0,0.0,3.0,69.4,65.4,70.2,63.6,0.0,0.0,0.0
+PROJ-0547,CUST-0665,SMB,Starter,2025-05-18,2025-06-29,2025-06-25,Live,Hypercare,42,38.0,-4.0,1.0,No material blocker,0,IS-08,CSM-08,3.5,2,40992,69.2,12.0,0.0,4.0,70.4,71.7,81.5,77.3,,,
+PROJ-0548,CUST-0309,SMB,Starter,2024-06-25,2024-08-06,2024-08-04,Live,Hypercare,42,40.0,-2.0,1.0,No material blocker,0,IS-12,CSM-06,2.1,1,8700,81.1,10.0,2.0,2.0,73.2,63.2,71.9,74.4,0.0,0.0,0.0
+PROJ-0549,CUST-0527,Mid-Market,Enterprise,2025-09-09,2025-11-22,2025-11-13,Live,Hypercare,74,65.0,-9.0,1.0,No material blocker,0,IS-10,CSM-02,4.0,5,124692,75.9,23.0,1.0,4.0,69.1,72.5,,,,,
+PROJ-0550,CUST-0173,Mid-Market,Professional,2025-08-02,2025-10-15,,Cancelled,Discovery,74,,,,No material blocker,0,IS-06,CSM-05,7.2,5,62532,86.4,,,,,,,,,,
+PROJ-0551,CUST-0586,Mid-Market,Professional,2024-05-25,2024-08-07,2024-08-23,Live,Hypercare,74,90.0,16.0,0.0,Scope change,1,IS-01,CSM-01,7.6,6,20007,74.3,23.0,3.0,5.0,92.4,77.1,88.4,76.7,0.0,0.0,0.0
+PROJ-0552,CUST-0467,Enterprise,Enterprise,2025-06-13,2025-10-19,,In Progress,UAT,128,,,,Customer resource availability,3,IS-03,CSM-09,4.9,9,643232,51.0,30.0,3.0,,,,,,,,
+PROJ-0553,CUST-0201,SMB,Starter,2025-03-01,2025-04-12,2025-05-03,Live,Hypercare,42,63.0,21.0,0.0,Customer resource availability,2,IS-11,CSM-09,1.9,1,9649,58.7,15.0,2.0,3.0,89.5,62.3,70.4,77.5,,,
+PROJ-0554,CUST-0160,Mid-Market,Enterprise,2025-01-06,2025-03-21,2025-03-08,Live,Hypercare,74,61.0,-13.0,1.0,No material blocker,0,IS-09,CSM-08,7.6,5,52693,63.1,24.0,5.0,6.0,85.1,64.3,69.3,69.6,,,
+PROJ-0555,CUST-0409,Mid-Market,Professional,2024-01-15,2024-03-29,2024-04-03,Live,Hypercare,74,79.0,5.0,0.0,Customer data quality,1,IS-14,CSM-05,7.0,6,12567,77.8,30.0,1.0,4.0,69.0,70.5,79.4,86.0,0.0,1.0,28005.85
+PROJ-0556,CUST-0529,Mid-Market,Professional,2024-03-13,2024-05-26,2024-05-30,Live,Hypercare,74,78.0,4.0,0.0,No material blocker,0,IS-03,CSM-09,5.2,1,29966,49.8,21.0,0.0,4.0,89.9,67.3,75.5,76.8,0.0,0.0,0.0
+PROJ-0557,CUST-0544,Enterprise,Professional,2024-02-08,2024-06-15,2024-07-31,Live,Hypercare,128,174.0,46.0,0.0,Customer resource availability,1,IS-08,CSM-05,10.0,5,1505997,56.6,32.0,4.0,8.0,66.7,61.0,71.9,68.0,0.0,0.0,0.0
+PROJ-0558,CUST-0553,Enterprise,Professional,2024-06-08,2024-10-14,2024-09-03,Live,Hypercare,128,87.0,-41.0,1.0,No material blocker,0,IS-06,CSM-07,6.1,9,172085,92.9,28.0,2.0,7.0,68.5,56.2,64.7,76.0,0.0,1.0,40656.66
+PROJ-0559,CUST-0742,SMB,Starter,2025-07-25,2025-09-05,2025-09-06,Live,Hypercare,42,43.0,1.0,0.0,No material blocker,0,IS-01,CSM-04,5.6,1,3988,99.0,18.0,0.0,2.0,71.5,53.3,64.6,56.0,,,
+PROJ-0560,CUST-0436,Mid-Market,Enterprise,2025-02-09,2025-04-24,2025-06-02,Live,Hypercare,74,113.0,39.0,0.0,Scope change,4,IS-08,CSM-07,5.2,3,154375,63.7,25.0,1.0,6.0,100.0,77.6,83.5,62.2,,,
+PROJ-0561,CUST-0287,SMB,Starter,2024-10-22,2024-12-03,2025-01-11,Live,Hypercare,42,81.0,39.0,0.0,Customer resource availability,4,IS-13,CSM-07,3.1,1,15966,71.3,12.0,0.0,3.0,73.7,56.6,66.6,44.9,,,
+PROJ-0562,CUST-0399,Mid-Market,Professional,2024-02-06,2024-04-20,,Cancelled,Discovery,74,,,,No material blocker,0,IS-09,CSM-02,6.7,6,159870,77.2,,,,,,,,,,
+PROJ-0563,CUST-0237,Mid-Market,Professional,2025-08-03,2025-10-16,2025-10-23,Live,Hypercare,74,81.0,7.0,0.0,No material blocker,0,IS-07,CSM-02,4.4,1,15786,72.7,18.0,2.0,4.0,82.3,69.2,,,,,
+PROJ-0564,CUST-0217,SMB,Starter,2025-08-26,2025-10-07,2025-10-03,Live,Hypercare,42,38.0,-4.0,1.0,No material blocker,0,IS-14,CSM-02,1.0,0,7232,70.2,4.0,2.0,3.0,87.1,71.4,,,,,
+PROJ-0565,CUST-0255,Mid-Market,Professional,2025-02-25,2025-05-10,2025-07-24,Live,Hypercare,74,149.0,75.0,0.0,Integration / API dependency,5,IS-14,CSM-04,6.5,7,17498,99.0,27.0,1.0,4.0,75.8,54.4,62.7,66.8,,,
+PROJ-0566,CUST-0753,Mid-Market,Professional,2025-04-13,2025-06-26,2025-07-25,Live,Hypercare,74,103.0,29.0,0.0,Security / compliance review,2,IS-07,CSM-04,8.3,6,51973,88.7,24.0,1.0,4.0,73.3,69.0,80.3,68.6,,,
+PROJ-0567,CUST-0694,SMB,Professional,2024-08-29,2024-10-10,2024-10-17,Live,Hypercare,42,49.0,7.0,0.0,Customer resource availability,1,IS-11,CSM-08,4.0,0,6545,51.0,17.0,0.0,3.0,79.8,82.6,87.3,87.2,0.0,0.0,0.0
+PROJ-0568,CUST-0388,Mid-Market,Professional,2024-05-06,2024-07-19,2024-09-04,Live,Hypercare,74,121.0,47.0,0.0,Scope change,5,IS-06,CSM-09,7.2,4,128503,67.7,17.0,1.0,4.0,82.5,70.1,75.4,56.4,0.0,0.0,0.0
+PROJ-0569,CUST-0487,Mid-Market,Enterprise,2024-01-07,2024-03-21,2024-05-03,Live,Hypercare,74,117.0,43.0,0.0,Scope change,4,IS-11,CSM-07,4.5,0,71267,53.2,14.0,1.0,6.0,73.1,74.1,85.0,72.9,0.0,0.0,0.0
+PROJ-0570,CUST-0408,SMB,Starter,2024-03-25,2024-05-06,2024-05-11,Live,Hypercare,42,47.0,5.0,0.0,No material blocker,0,IS-02,CSM-06,2.4,1,2811,79.4,7.0,0.0,2.0,96.1,80.0,84.6,85.6,0.0,0.0,0.0
+PROJ-0571,CUST-0775,SMB,Starter,2025-07-22,2025-09-02,2025-09-15,Live,Hypercare,42,55.0,13.0,0.0,Training attendance / scheduling,1,IS-10,CSM-05,4.9,1,13699,59.6,16.0,1.0,2.0,84.9,70.8,76.4,61.8,,,
+PROJ-0572,CUST-0419,Mid-Market,Professional,2024-09-15,2024-11-28,2024-12-28,Live,Hypercare,74,104.0,30.0,0.0,Scope change,3,IS-06,CSM-09,4.9,6,193684,82.7,26.0,3.0,5.0,92.9,71.3,76.6,79.5,0.0,0.0,0.0
+PROJ-0573,CUST-0312,Mid-Market,Enterprise,2025-07-14,2025-09-26,2025-10-05,Live,Hypercare,74,83.0,9.0,0.0,Customer resource availability,2,IS-04,CSM-04,3.7,2,100152,65.3,15.0,3.0,5.0,83.6,80.9,,,,,
+PROJ-0574,CUST-0066,Mid-Market,Enterprise,2025-09-29,2025-12-12,,In Progress,Go-Live,74,,,,Integration / API dependency,1,IS-08,CSM-07,4.2,0,116103,77.3,6.0,1.0,4.0,98.9,,,,,,
+PROJ-0575,CUST-0630,Enterprise,Enterprise,2025-01-29,2025-06-06,2025-05-17,Live,Hypercare,128,108.0,-20.0,1.0,No material blocker,0,IS-10,CSM-10,6.4,7,432133,76.2,18.0,1.0,8.0,82.0,78.1,89.8,89.0,,,
+PROJ-0576,CUST-0758,Mid-Market,Enterprise,2025-08-14,2025-10-27,,Cancelled,Training,74,,,,Customer resource availability,1,IS-14,CSM-08,5.8,5,32950,64.9,20.0,3.0,5.0,84.7,,,,,,
+PROJ-0577,CUST-0315,SMB,Starter,2025-03-29,2025-05-10,2025-05-18,Live,Hypercare,42,50.0,8.0,0.0,Security / compliance review,2,IS-10,CSM-07,4.3,0,8596,61.4,8.0,1.0,2.0,73.9,74.1,82.5,65.9,,,
+PROJ-0578,CUST-0561,Mid-Market,Professional,2025-04-19,2025-07-02,2025-05-29,Live,Hypercare,74,40.0,-34.0,1.0,No material blocker,0,IS-04,CSM-01,5.4,3,37021,89.3,14.0,1.0,6.0,90.7,65.6,75.5,68.0,,,
+PROJ-0579,CUST-0452,SMB,Starter,2024-03-07,2024-04-18,2024-05-15,Live,Hypercare,42,69.0,27.0,0.0,Customer data quality,1,IS-13,CSM-06,4.3,1,12303,89.6,13.0,0.0,4.0,60.8,61.5,71.1,70.3,0.0,1.0,10697.89
+PROJ-0580,CUST-0003,SMB,Professional,2024-12-14,2025-01-25,2025-01-16,Live,Hypercare,42,33.0,-9.0,1.0,No material blocker,0,IS-04,CSM-03,5.4,3,4357,51.9,13.0,0.0,3.0,84.7,71.2,78.0,71.2,,,
+PROJ-0581,CUST-0125,SMB,Starter,2025-09-11,2025-10-23,2025-10-11,Live,Hypercare,42,30.0,-12.0,1.0,No material blocker,0,IS-04,CSM-05,4.3,2,13034,66.3,14.0,1.0,3.0,83.4,61.0,,,,,
+PROJ-0582,CUST-0179,SMB,Starter,2024-11-25,2025-01-06,2025-01-20,Live,Hypercare,42,56.0,14.0,0.0,Customer resource availability,1,IS-06,CSM-06,3.5,0,12158,92.5,8.0,0.0,3.0,100.0,86.2,90.3,84.9,,,
+PROJ-0583,CUST-0112,Mid-Market,Professional,2024-08-12,2024-10-25,2024-10-17,Live,Hypercare,74,66.0,-8.0,1.0,No material blocker,0,IS-01,CSM-06,4.1,2,42469,80.2,13.0,0.0,4.0,73.0,69.4,79.8,84.4,0.0,0.0,0.0
+PROJ-0584,CUST-0340,Mid-Market,Professional,2025-03-02,2025-05-15,2025-05-21,Live,Hypercare,74,80.0,6.0,0.0,No material blocker,0,IS-08,CSM-02,4.8,2,123016,98.5,11.0,0.0,4.0,97.3,75.0,79.4,73.2,,,
+PROJ-0585,CUST-0200,Enterprise,Professional,2025-04-25,2025-08-31,2025-09-13,Live,Hypercare,128,141.0,13.0,0.0,Customer resource availability,1,IS-08,CSM-02,8.1,6,334382,58.6,27.0,1.0,9.0,92.8,63.5,71.8,71.3,,,
+PROJ-0586,CUST-0351,Mid-Market,Professional,2024-11-22,2025-02-04,2025-03-11,Live,Hypercare,74,109.0,35.0,0.0,UAT defects / rework,2,IS-01,CSM-06,7.9,7,190646,77.0,28.0,1.0,6.0,94.7,59.4,65.3,41.2,,,
+PROJ-0587,CUST-0523,SMB,Enterprise,2024-11-12,2024-12-24,2025-01-21,Live,Hypercare,42,70.0,28.0,0.0,Scope change,3,IS-12,CSM-09,4.5,0,6263,54.2,20.0,5.0,3.0,69.3,66.8,72.9,66.2,,,
+PROJ-0588,CUST-0302,Enterprise,Enterprise,2025-08-23,2025-12-29,2025-11-22,Live,Hypercare,128,91.0,-37.0,1.0,No material blocker,0,IS-09,CSM-09,5.8,2,252107,76.0,16.0,2.0,8.0,91.5,91.4,,,,,
+PROJ-0589,CUST-0579,SMB,Professional,2024-12-30,2025-02-10,2025-01-24,Live,Hypercare,42,25.0,-17.0,1.0,No material blocker,0,IS-02,CSM-08,3.8,5,7656,77.0,14.0,0.0,4.0,91.0,66.4,77.2,65.5,,,
+PROJ-0590,CUST-0346,Mid-Market,Professional,2024-05-30,2024-08-12,2024-08-25,Live,Hypercare,74,87.0,13.0,0.0,Customer resource availability,2,IS-10,CSM-03,5.3,3,29224,61.3,16.0,3.0,5.0,76.1,53.9,65.7,63.4,0.0,1.0,15699.83
+PROJ-0591,CUST-0338,Enterprise,Enterprise,2024-12-25,2025-05-02,2025-05-10,Live,Hypercare,128,136.0,8.0,0.0,No material blocker,0,IS-09,CSM-03,7.6,7,215785,70.4,25.0,3.0,7.0,65.2,68.3,78.0,81.9,,,
+PROJ-0592,CUST-0421,Enterprise,Enterprise,2024-07-07,2024-11-12,2024-12-19,Live,Hypercare,128,165.0,37.0,0.0,Integration / API dependency,2,IS-08,CSM-05,9.3,10,225246,30.8,35.0,3.0,8.0,92.0,74.1,80.6,72.6,0.0,0.0,0.0
+PROJ-0593,CUST-0680,SMB,Starter,2024-04-26,2024-06-07,2024-06-13,Live,Hypercare,42,48.0,6.0,0.0,No material blocker,0,IS-11,CSM-07,2.8,2,9964,75.2,12.0,1.0,3.0,72.7,58.6,66.6,65.2,0.0,0.0,0.0
+PROJ-0594,CUST-0697,Mid-Market,Professional,2024-04-28,2024-07-11,2024-07-02,Live,Hypercare,74,65.0,-9.0,1.0,No material blocker,0,IS-13,CSM-02,4.4,4,68199,47.3,16.0,0.0,5.0,87.1,60.8,71.3,67.9,0.0,0.0,0.0
+PROJ-0595,CUST-0465,SMB,Starter,2025-04-21,2025-06-02,2025-06-12,Live,Hypercare,42,52.0,10.0,0.0,Scope change,1,IS-09,CSM-03,3.1,1,15280,60.1,14.0,0.0,3.0,59.1,62.3,69.0,59.7,,,
+PROJ-0596,CUST-0266,SMB,Professional,2024-11-02,2024-12-14,2025-01-10,Live,Hypercare,42,69.0,27.0,0.0,Customer resource availability,3,IS-05,CSM-08,5.4,2,18823,81.0,10.0,2.0,4.0,70.6,47.4,54.3,61.3,,,
+PROJ-0597,CUST-0099,SMB,Starter,2025-09-10,2025-10-22,2025-10-13,Live,Hypercare,42,33.0,-9.0,1.0,No material blocker,0,IS-13,CSM-10,2.8,0,13809,77.6,12.0,0.0,2.0,85.6,74.9,,,,,
+PROJ-0598,CUST-0359,SMB,Professional,2024-01-02,2024-02-13,2024-03-05,Live,Hypercare,42,63.0,21.0,0.0,UAT defects / rework,1,IS-14,CSM-01,1.9,0,5968,38.9,17.0,1.0,4.0,76.6,61.4,67.1,59.6,0.0,0.0,0.0
+PROJ-0599,CUST-0458,SMB,Starter,2024-09-28,2024-11-09,2024-11-16,Live,Hypercare,42,49.0,7.0,0.0,Integration / API dependency,1,IS-01,CSM-08,4.0,3,8423,71.1,11.0,0.0,2.0,98.4,77.4,84.1,97.8,0.0,0.0,0.0
+PROJ-0600,CUST-0159,SMB,Professional,2025-05-16,2025-06-27,2025-06-18,Live,Hypercare,42,33.0,-9.0,1.0,No material blocker,0,IS-09,CSM-10,6.4,3,8548,50.9,15.0,1.0,2.0,87.9,62.3,73.7,70.6,,,
+PROJ-0601,CUST-0673,Mid-Market,Professional,2025-09-29,2025-12-12,,In Progress,UAT,74,,,,Scope change,2,IS-11,CSM-10,5.6,1,30711,57.3,12.0,1.0,,,,,,,,
+PROJ-0602,CUST-0136,Mid-Market,Professional,2025-02-12,2025-04-27,2025-05-20,Live,Hypercare,74,97.0,23.0,0.0,Scope change,1,IS-01,CSM-06,5.4,3,28739,78.2,11.0,0.0,6.0,100.0,55.4,64.9,68.1,,,
+PROJ-0603,CUST-0355,SMB,Starter,2024-03-21,2024-05-02,2024-04-30,Live,Hypercare,42,40.0,-2.0,1.0,No material blocker,0,IS-09,CSM-10,1.8,3,2657,76.2,8.0,0.0,4.0,86.8,84.8,92.0,76.2,0.0,0.0,0.0
+PROJ-0604,CUST-0517,SMB,Professional,2025-02-21,2025-04-04,2025-04-05,Live,Hypercare,42,43.0,1.0,0.0,No material blocker,0,IS-01,CSM-04,4.6,2,4484,55.0,20.0,0.0,2.0,100.0,96.5,98.0,95.9,,,
+PROJ-0605,CUST-0693,SMB,Starter,2025-08-22,2025-10-03,2025-09-27,Live,Hypercare,42,36.0,-6.0,1.0,No material blocker,0,IS-10,CSM-08,4.6,0,3977,71.2,18.0,0.0,4.0,67.5,69.3,73.6,67.7,,,
+PROJ-0606,CUST-0439,SMB,Starter,2025-06-26,2025-08-07,2025-07-26,Live,Hypercare,42,30.0,-12.0,1.0,No material blocker,0,IS-13,CSM-02,2.0,1,4182,70.2,6.0,1.0,3.0,92.0,86.6,94.2,88.0,,,
+PROJ-0607,CUST-0522,Enterprise,Enterprise,2024-07-26,2024-12-01,2024-10-26,Live,Hypercare,128,92.0,-36.0,1.0,No material blocker,0,IS-12,CSM-05,6.7,5,276067,77.2,14.0,2.0,7.0,98.3,84.3,91.8,72.0,0.0,1.0,20984.59
+PROJ-0608,CUST-0501,Mid-Market,Professional,2025-02-24,2025-05-09,2025-05-13,Live,Hypercare,74,78.0,4.0,0.0,Customer resource availability,1,IS-09,CSM-08,5.9,2,72386,83.3,18.0,3.0,5.0,63.1,50.8,55.3,46.3,,,
+PROJ-0609,CUST-0456,Mid-Market,Professional,2025-02-24,2025-05-09,2025-05-06,Live,Hypercare,74,71.0,-3.0,1.0,No material blocker,0,IS-04,CSM-01,6.9,1,31649,71.9,16.0,1.0,5.0,62.0,71.9,82.7,75.7,,,
+PROJ-0610,CUST-0017,SMB,Starter,2024-02-06,2024-03-19,2024-02-26,Live,Hypercare,42,20.0,-22.0,1.0,No material blocker,0,IS-02,CSM-07,4.2,3,7008,69.8,9.0,0.0,2.0,89.9,58.0,68.2,70.7,0.0,0.0,0.0
+PROJ-0611,CUST-0034,Enterprise,Enterprise,2024-11-10,2025-03-18,2025-06-08,Live,Hypercare,128,210.0,82.0,0.0,Integration / API dependency,6,IS-02,CSM-10,6.7,7,278456,87.3,16.0,1.0,7.0,59.6,65.0,71.0,63.9,,,
+PROJ-0612,CUST-0598,SMB,Professional,2025-02-06,2025-03-20,2025-03-28,Live,Hypercare,42,50.0,8.0,0.0,Customer resource availability,1,IS-04,CSM-03,4.4,4,17182,81.4,15.0,1.0,4.0,80.2,82.2,93.0,81.4,,,
+PROJ-0613,CUST-0650,Mid-Market,Enterprise,2025-06-02,2025-08-15,2025-09-28,Live,Hypercare,74,118.0,44.0,0.0,Scope change,5,IS-13,CSM-07,9.1,6,101400,45.3,28.0,3.0,5.0,79.6,55.8,66.3,57.7,,,
+PROJ-0614,CUST-0525,SMB,Starter,2024-06-10,2024-07-22,2024-07-07,Live,Hypercare,42,27.0,-15.0,1.0,No material blocker,0,IS-06,CSM-07,1.0,0,13553,76.7,4.0,0.0,2.0,76.2,54.9,61.4,63.3,0.0,0.0,0.0
+PROJ-0615,CUST-0425,Mid-Market,Professional,2025-02-17,2025-05-02,2025-05-19,Live,Hypercare,74,91.0,17.0,0.0,Customer resource availability,1,IS-04,CSM-08,4.8,4,42515,62.8,18.0,0.0,6.0,86.2,70.5,80.5,76.3,,,
+PROJ-0616,CUST-0412,SMB,Starter,2024-03-09,2024-04-20,2024-04-08,Live,Hypercare,42,30.0,-12.0,1.0,No material blocker,0,IS-12,CSM-05,2.9,2,11105,75.3,11.0,4.0,2.0,99.7,79.4,86.3,79.4,0.0,0.0,0.0
+PROJ-0617,CUST-0270,Mid-Market,Starter,2025-05-03,2025-07-16,2025-08-30,Live,Hypercare,74,119.0,45.0,0.0,UAT defects / rework,5,IS-12,CSM-07,4.8,5,69429,62.5,17.0,3.0,4.0,78.0,66.8,74.4,64.7,,,
+PROJ-0618,CUST-0562,Mid-Market,Professional,2025-06-21,2025-09-03,2025-08-17,Live,Hypercare,74,57.0,-17.0,1.0,No material blocker,0,IS-01,CSM-04,3.2,3,168029,72.8,16.0,2.0,6.0,84.0,61.1,72.9,71.3,,,
+PROJ-0619,CUST-0729,SMB,Starter,2024-02-04,2024-03-17,2024-05-15,Live,Hypercare,42,101.0,59.0,0.0,Integration / API dependency,6,IS-05,CSM-04,7.9,2,11709,63.4,16.0,1.0,2.0,66.3,30.8,42.2,19.7,1.0,0.0,0.0
+PROJ-0620,CUST-0533,Mid-Market,Professional,2025-09-24,2025-12-07,2025-12-04,In Hypercare,Hypercare,74,71.0,-3.0,1.0,No material blocker,0,IS-06,CSM-06,3.6,3,25520,68.1,21.0,1.0,5.0,94.1,,,,,,
+PROJ-0621,CUST-0263,Mid-Market,Professional,2024-06-07,2024-08-20,2024-08-08,Live,Hypercare,74,62.0,-12.0,1.0,No material blocker,0,IS-02,CSM-02,7.2,0,17658,67.1,14.0,1.0,5.0,62.1,71.1,78.2,76.9,0.0,0.0,0.0
+PROJ-0622,CUST-0121,SMB,Professional,2024-11-25,2025-01-06,2024-12-29,Live,Hypercare,42,34.0,-8.0,1.0,No material blocker,0,IS-05,CSM-10,1.7,0,8067,78.2,4.0,0.0,3.0,68.6,76.8,85.0,72.9,0.0,1.0,2950.59
+PROJ-0623,CUST-0718,SMB,Professional,2024-10-16,2024-11-27,2024-11-20,Live,Hypercare,42,35.0,-7.0,1.0,Customer resource availability,1,IS-07,CSM-07,4.2,1,14580,63.5,12.0,0.0,3.0,75.0,66.9,74.6,78.9,0.0,0.0,0.0
+PROJ-0624,CUST-0692,Enterprise,Professional,2024-09-17,2025-01-23,2025-01-15,Live,Hypercare,128,120.0,-8.0,1.0,No material blocker,0,IS-13,CSM-06,4.8,6,99413,96.6,23.0,0.0,7.0,96.0,70.7,79.9,79.2,,,
+PROJ-0625,CUST-0502,Enterprise,Enterprise,2024-02-10,2024-06-17,,Cancelled,Data Migration,128,,,,Customer resource availability,2,IS-08,CSM-06,9.7,9,489809,56.7,,,,,,,,,,
+PROJ-0626,CUST-0548,Mid-Market,Professional,2024-11-21,2025-02-03,2025-03-30,Live,Hypercare,74,129.0,55.0,0.0,Customer resource availability,3,IS-06,CSM-04,8.1,4,25975,99.0,24.0,0.0,4.0,74.0,55.7,63.9,92.6,,,
+PROJ-0627,CUST-0738,Mid-Market,Professional,2024-03-05,2024-05-18,2024-06-16,Live,Hypercare,74,103.0,29.0,0.0,Integration / API dependency,2,IS-08,CSM-08,5.2,3,51942,53.9,21.0,1.0,4.0,96.0,57.6,63.2,67.3,0.0,0.0,0.0
+PROJ-0628,CUST-0298,Mid-Market,Professional,2025-03-24,2025-06-06,2025-07-03,Live,Hypercare,74,101.0,27.0,0.0,Scope change,2,IS-06,CSM-06,4.9,3,74020,79.5,20.0,3.0,5.0,72.2,57.5,66.3,67.1,,,
+PROJ-0629,CUST-0726,Mid-Market,Professional,2025-07-18,2025-09-30,2025-10-09,Live,Hypercare,74,83.0,9.0,0.0,Customer data quality,1,IS-14,CSM-08,8.0,5,131671,72.4,17.0,3.0,5.0,57.9,62.0,,,,,
+PROJ-0630,CUST-0374,Mid-Market,Professional,2025-02-17,2025-05-02,2025-05-19,Live,Hypercare,74,91.0,17.0,0.0,Customer data quality,1,IS-04,CSM-02,5.1,1,47160,64.3,14.0,0.0,5.0,95.2,63.3,73.0,71.2,,,
+PROJ-0631,CUST-0606,Enterprise,Enterprise,2024-06-14,2024-10-20,2024-08-26,Live,Hypercare,128,73.0,-55.0,1.0,No material blocker,0,IS-08,CSM-07,7.0,9,472835,86.3,27.0,1.0,8.0,85.7,66.0,72.2,66.8,0.0,1.0,60988.79
+PROJ-0632,CUST-0400,SMB,Starter,2025-04-05,2025-05-17,2025-06-13,Live,Hypercare,42,69.0,27.0,0.0,Integration / API dependency,3,IS-07,CSM-02,2.7,4,10260,53.4,11.0,2.0,4.0,54.4,51.3,58.2,52.9,,,
+PROJ-0633,CUST-0732,Enterprise,Professional,2024-05-27,2024-10-02,2024-12-23,Live,Hypercare,128,210.0,82.0,0.0,Vendor capacity,5,IS-07,CSM-01,7.4,4,622246,75.8,28.0,2.0,8.0,84.1,58.0,65.0,59.5,0.0,0.0,0.0
+PROJ-0634,CUST-0130,Mid-Market,Enterprise,2024-09-20,2024-12-03,2025-01-03,Live,Hypercare,74,105.0,31.0,0.0,Integration / API dependency,2,IS-01,CSM-01,6.4,1,26806,54.4,15.0,1.0,6.0,71.3,71.6,76.7,68.3,,,
+PROJ-0635,CUST-0531,Mid-Market,Starter,2024-09-24,2024-12-07,2024-11-16,Live,Hypercare,74,53.0,-21.0,1.0,No material blocker,0,IS-08,CSM-01,3.4,5,47630,99.0,11.0,1.0,5.0,94.0,70.4,74.6,72.7,0.0,0.0,0.0
+PROJ-0636,CUST-0428,Mid-Market,Starter,2025-08-30,2025-11-12,2025-11-02,Live,Hypercare,74,64.0,-10.0,1.0,No material blocker,0,IS-09,CSM-03,4.4,3,16091,55.5,13.0,2.0,5.0,90.3,85.0,,,,,
+PROJ-0637,CUST-0578,SMB,Starter,2024-07-24,2024-09-04,2024-09-13,Live,Hypercare,42,51.0,9.0,0.0,UAT defects / rework,1,IS-01,CSM-10,1.4,2,5813,76.7,8.0,0.0,2.0,79.5,53.5,64.5,56.4,0.0,0.0,0.0
+PROJ-0638,CUST-0354,SMB,Starter,2024-10-21,2024-12-02,2024-12-13,Live,Hypercare,42,53.0,11.0,0.0,Scope change,2,IS-05,CSM-07,1.7,0,11518,67.6,7.0,1.0,2.0,72.1,43.3,54.4,69.0,0.0,0.0,0.0
+PROJ-0639,CUST-0813,Enterprise,Enterprise,2024-05-18,2024-09-23,2024-08-30,Live,Hypercare,128,104.0,-24.0,1.0,No material blocker,0,IS-04,CSM-04,6.6,8,189006,65.1,24.0,2.0,7.0,86.4,67.0,74.7,81.9,0.0,1.0,29198.96
+PROJ-0640,CUST-0660,Enterprise,Professional,2025-08-07,2025-12-13,,In Progress,UAT,128,,,,Integration / API dependency,2,IS-14,CSM-03,7.5,3,3572614,57.1,16.0,0.0,,,,,,,,
+PROJ-0641,CUST-0096,SMB,Starter,2024-10-09,2024-11-20,2024-11-21,Live,Hypercare,42,43.0,1.0,0.0,No material blocker,0,IS-02,CSM-10,4.9,0,25033,83.2,9.0,0.0,4.0,97.4,75.6,87.5,81.4,0.0,0.0,0.0
+PROJ-0642,CUST-0257,SMB,Professional,2025-07-18,2025-08-29,2025-08-26,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-07,CSM-09,3.6,1,2866,70.4,6.0,0.0,4.0,65.7,95.4,98.0,93.9,,,
+PROJ-0643,CUST-0076,SMB,Starter,2024-10-01,2024-11-12,2024-10-29,Live,Hypercare,42,28.0,-14.0,1.0,No material blocker,0,IS-08,CSM-03,1.0,1,16698,62.1,10.0,0.0,2.0,96.4,85.7,95.7,93.8,0.0,0.0,0.0
+PROJ-0644,CUST-0184,SMB,Starter,2024-07-07,2024-08-18,2024-08-24,Live,Hypercare,42,48.0,6.0,0.0,No material blocker,0,IS-06,CSM-03,3.3,1,4465,54.0,19.0,2.0,4.0,74.3,69.7,75.4,69.7,0.0,0.0,0.0
+PROJ-0645,CUST-0778,Mid-Market,Professional,2025-03-30,2025-06-12,2025-05-22,Live,Hypercare,74,53.0,-21.0,1.0,No material blocker,0,IS-13,CSM-08,6.1,5,60568,58.8,29.0,0.0,4.0,85.3,84.1,88.4,82.7,,,
+PROJ-0646,CUST-0280,SMB,Starter,2025-09-04,2025-10-16,2025-10-06,Live,Hypercare,42,32.0,-10.0,1.0,No material blocker,0,IS-14,CSM-02,1.0,3,39081,58.6,11.0,0.0,4.0,83.7,61.4,,,,,
+PROJ-0647,CUST-0538,Enterprise,Enterprise,2024-02-24,2024-07-01,2024-07-27,Live,Hypercare,128,154.0,26.0,0.0,Scope change,1,IS-05,CSM-04,6.4,6,258701,66.4,25.0,0.0,7.0,77.9,51.5,62.4,69.7,0.0,0.0,0.0
+PROJ-0648,CUST-0485,Mid-Market,Enterprise,2025-01-30,2025-04-14,,Cancelled,Discovery,74,,,,No material blocker,0,IS-09,CSM-09,3.9,3,77765,43.4,,,,,,,,,,
+PROJ-0649,CUST-0709,Mid-Market,Starter,2025-09-16,2025-11-29,2025-11-21,Live,Hypercare,74,66.0,-8.0,1.0,No material blocker,0,IS-09,CSM-04,3.8,4,153114,83.0,12.0,0.0,5.0,89.3,58.1,,,,,
+PROJ-0650,CUST-0429,SMB,Enterprise,2024-11-26,2025-01-07,2025-01-27,Live,Hypercare,42,62.0,20.0,0.0,Integration / API dependency,2,IS-01,CSM-05,3.3,3,4198,61.8,11.0,0.0,4.0,100.0,87.6,93.8,89.0,,,
+PROJ-0651,CUST-0097,SMB,Starter,2025-07-24,2025-09-04,2025-08-24,Live,Hypercare,42,31.0,-11.0,1.0,No material blocker,0,IS-02,CSM-02,4.3,1,4955,99.0,14.0,1.0,4.0,72.1,74.4,79.1,78.8,,,
+PROJ-0652,CUST-0321,Mid-Market,Starter,2025-03-13,2025-05-26,2025-07-14,Live,Hypercare,74,123.0,49.0,0.0,UAT defects / rework,3,IS-07,CSM-01,5.1,0,46622,57.3,10.0,1.0,5.0,79.8,52.7,60.6,60.6,,,
+PROJ-0653,CUST-0745,Mid-Market,Professional,2024-04-02,2024-06-15,2024-06-08,Live,Hypercare,74,67.0,-7.0,1.0,No material blocker,0,IS-09,CSM-08,7.2,5,41621,68.8,18.0,1.0,4.0,93.1,72.6,82.3,82.8,0.0,0.0,0.0
+PROJ-0654,CUST-0733,Enterprise,Enterprise,2025-09-06,2026-01-12,,In Progress,UAT,128,,,,Vendor capacity,2,IS-10,CSM-07,7.2,5,387663,39.8,30.0,0.0,,,,,,,,
+PROJ-0655,CUST-0182,SMB,Starter,2024-01-18,2024-02-29,2024-03-15,Live,Hypercare,42,57.0,15.0,0.0,Scope change,1,IS-12,CSM-05,3.3,3,6390,73.0,13.0,2.0,4.0,78.0,69.7,78.7,77.5,0.0,0.0,0.0
+PROJ-0656,CUST-0038,SMB,Starter,2024-05-10,2024-06-21,2024-06-20,Live,Hypercare,42,41.0,-1.0,1.0,No material blocker,0,IS-03,CSM-01,1.0,0,18184,64.0,3.0,0.0,3.0,83.6,74.9,81.1,72.9,0.0,0.0,0.0
+PROJ-0657,CUST-0702,SMB,Starter,2024-06-08,2024-07-20,2024-07-24,Live,Hypercare,42,46.0,4.0,0.0,No material blocker,0,IS-11,CSM-10,5.8,3,9798,68.9,9.0,2.0,4.0,84.1,70.8,78.5,67.4,0.0,1.0,1987.65
+PROJ-0658,CUST-0310,Mid-Market,Professional,2024-10-30,2025-01-12,2025-02-02,Live,Hypercare,74,95.0,21.0,0.0,Training attendance / scheduling,1,IS-10,CSM-04,5.1,1,241266,70.1,16.0,2.0,5.0,78.2,56.3,65.8,65.7,,,
+PROJ-0659,CUST-0324,SMB,Starter,2025-07-01,2025-08-12,2025-09-06,Live,Hypercare,42,67.0,25.0,0.0,Vendor capacity,3,IS-13,CSM-05,4.0,2,5405,69.7,12.0,0.0,2.0,78.2,82.6,88.6,73.4,,,
+PROJ-0660,CUST-0098,Enterprise,Professional,2024-05-09,2024-09-14,2024-11-14,Live,Hypercare,128,189.0,61.0,0.0,Scope change,3,IS-09,CSM-10,7.6,11,174242,63.9,29.0,0.0,8.0,89.7,62.9,72.4,67.6,0.0,0.0,0.0
+PROJ-0661,CUST-0317,SMB,Starter,2024-03-26,2024-05-07,2024-05-01,Live,Hypercare,42,36.0,-6.0,1.0,No material blocker,0,IS-04,CSM-06,4.9,4,6538,61.0,24.0,1.0,3.0,95.5,78.0,87.6,88.8,0.0,1.0,2645.21
+PROJ-0662,CUST-0401,SMB,Professional,2024-02-21,2024-04-03,2024-04-10,Live,Hypercare,42,49.0,7.0,0.0,Security / compliance review,1,IS-02,CSM-03,4.7,1,4803,83.3,8.0,1.0,3.0,97.9,69.0,77.3,80.3,0.0,1.0,2878.24
+PROJ-0663,CUST-0367,SMB,Starter,2024-02-28,2024-04-10,2024-04-02,Live,Hypercare,42,34.0,-8.0,1.0,No material blocker,0,IS-04,CSM-10,2.9,1,6408,97.0,14.0,0.0,4.0,100.0,76.0,87.9,76.5,0.0,0.0,0.0
+PROJ-0664,CUST-0258,Mid-Market,Professional,2025-08-24,2025-11-06,2025-10-23,Live,Hypercare,74,60.0,-14.0,1.0,No material blocker,0,IS-08,CSM-04,7.8,8,124200,67.0,27.0,1.0,6.0,75.5,68.9,,,,,
+PROJ-0665,CUST-0613,Enterprise,Enterprise,2024-11-12,2025-03-20,2025-05-05,Live,Hypercare,128,174.0,46.0,0.0,Customer data quality,3,IS-10,CSM-04,6.8,7,529470,62.3,22.0,2.0,8.0,77.5,70.1,78.0,79.0,,,
+PROJ-0666,CUST-0695,SMB,Starter,2024-12-26,2025-02-06,2025-02-24,Live,Hypercare,42,60.0,18.0,0.0,Customer resource availability,2,IS-07,CSM-09,3.4,0,3173,77.1,9.0,1.0,3.0,72.6,69.1,74.5,66.8,,,
+PROJ-0667,CUST-0111,Enterprise,Enterprise,2025-05-08,2025-09-13,2025-09-23,Live,Hypercare,128,138.0,10.0,0.0,Scope change,1,IS-07,CSM-10,6.0,4,503770,31.7,32.0,0.0,7.0,72.0,70.1,76.8,75.6,,,
+PROJ-0668,CUST-0058,Enterprise,Enterprise,2024-01-02,2024-05-09,2024-07-10,Live,Hypercare,128,190.0,62.0,0.0,Scope change,3,IS-10,CSM-07,7.0,7,227028,64.7,21.0,0.0,7.0,66.5,54.5,64.4,64.3,0.0,0.0,0.0
+PROJ-0669,CUST-0145,Enterprise,Enterprise,2025-07-13,2025-11-18,2025-11-02,Live,Hypercare,128,112.0,-16.0,1.0,No material blocker,0,IS-13,CSM-03,5.5,9,797556,74.5,26.0,2.0,8.0,100.0,90.0,,,,,
+PROJ-0670,CUST-0239,Mid-Market,Professional,2024-01-22,2024-04-05,2024-04-27,Live,Hypercare,74,96.0,22.0,0.0,Scope change,1,IS-04,CSM-08,7.3,4,15914,85.1,25.0,3.0,6.0,83.7,66.0,71.1,76.0,0.0,0.0,0.0
+PROJ-0671,CUST-0703,SMB,Professional,2024-08-15,2024-09-26,2024-09-26,Live,Hypercare,42,42.0,0.0,1.0,No material blocker,0,IS-10,CSM-03,2.3,0,5781,63.6,5.0,0.0,4.0,90.3,78.3,83.0,77.5,0.0,0.0,0.0
+PROJ-0672,CUST-0268,SMB,Starter,2025-03-01,2025-04-12,2025-05-07,Live,Hypercare,42,67.0,25.0,0.0,Scope change,3,IS-11,CSM-04,6.4,0,5464,61.9,10.0,0.0,4.0,56.2,55.2,66.7,58.6,,,
+PROJ-0673,CUST-0791,Mid-Market,Enterprise,2024-01-19,2024-04-02,2024-04-27,Live,Hypercare,74,99.0,25.0,0.0,Customer data quality,3,IS-12,CSM-10,5.6,6,77262,67.5,20.0,2.0,4.0,85.9,62.5,69.6,67.4,0.0,0.0,0.0
+PROJ-0674,CUST-0807,Mid-Market,Professional,2025-03-30,2025-06-12,2025-07-02,Live,Hypercare,74,94.0,20.0,0.0,Customer data quality,2,IS-08,CSM-02,8.8,4,103514,99.0,17.0,2.0,5.0,74.5,83.7,89.3,79.9,,,
+PROJ-0675,CUST-0508,SMB,Starter,2024-09-12,2024-10-24,2024-11-01,Live,Hypercare,42,50.0,8.0,0.0,Customer resource availability,1,IS-07,CSM-01,6.2,1,36722,50.6,16.0,2.0,3.0,87.7,74.2,84.7,75.9,0.0,1.0,1073.56
+PROJ-0676,CUST-0251,SMB,Starter,2024-03-09,2024-04-20,,Cancelled,Training,42,,,,Customer resource availability,1,IS-07,CSM-05,3.0,0,2714,56.2,11.0,1.0,4.0,94.0,,,,,,
+PROJ-0677,CUST-0272,Enterprise,Enterprise,2025-03-18,2025-07-24,,Cancelled,Configuration,128,,,,Customer resource availability,2,IS-06,CSM-06,6.5,9,133366,96.6,,,,,,,,,,
+PROJ-0678,CUST-0341,Enterprise,Enterprise,2025-09-26,2026-02-01,,In Progress,Data Migration,128,,,,Vendor capacity,1,IS-04,CSM-04,10.0,8,740231,51.4,,,,,,,,,,
+PROJ-0679,CUST-0148,SMB,Professional,2024-01-21,2024-03-03,2024-02-26,Live,Hypercare,42,36.0,-6.0,1.0,No material blocker,0,IS-10,CSM-08,1.0,2,7968,73.9,9.0,2.0,3.0,100.0,83.4,91.9,86.7,0.0,0.0,0.0
+PROJ-0680,CUST-0211,SMB,Professional,2025-03-17,2025-04-28,2025-04-30,Live,Hypercare,42,44.0,2.0,0.0,UAT defects / rework,1,IS-12,CSM-08,1.6,1,10487,67.9,2.0,0.0,3.0,69.0,70.1,76.0,83.1,,,
+PROJ-0681,CUST-0282,Mid-Market,Professional,2024-04-15,2024-06-28,2024-08-08,Live,Hypercare,74,115.0,41.0,0.0,Integration / API dependency,2,IS-07,CSM-01,4.0,7,117293,59.7,28.0,3.0,5.0,96.8,67.5,72.3,63.4,0.0,0.0,0.0
+PROJ-0682,CUST-0809,SMB,Starter,2024-02-23,2024-04-05,2024-03-26,Live,Hypercare,42,32.0,-10.0,1.0,No material blocker,0,IS-05,CSM-05,1.0,3,18113,90.4,8.0,0.0,3.0,58.4,54.0,65.4,48.4,0.0,0.0,0.0
+PROJ-0683,CUST-0806,SMB,Professional,2024-06-06,2024-07-18,2024-07-20,Live,Hypercare,42,44.0,2.0,0.0,No material blocker,0,IS-06,CSM-06,3.8,0,2726,99.0,7.0,3.0,3.0,71.3,76.7,81.2,77.2,0.0,0.0,0.0
+PROJ-0684,CUST-0186,Mid-Market,Professional,2024-07-08,2024-09-20,2024-10-21,Live,Hypercare,74,105.0,31.0,0.0,Customer resource availability,2,IS-05,CSM-09,6.7,4,38050,65.9,14.0,1.0,6.0,68.9,60.4,68.7,62.4,0.0,0.0,0.0
+PROJ-0685,CUST-0473,SMB,Starter,2024-12-22,2025-02-02,2025-03-11,Live,Hypercare,42,79.0,37.0,0.0,Vendor capacity,3,IS-05,CSM-05,5.6,2,4656,62.5,10.0,1.0,2.0,71.5,49.2,60.8,52.8,,,
+PROJ-0686,CUST-0042,Enterprise,Enterprise,2024-07-11,2024-11-16,2024-12-20,Live,Hypercare,128,162.0,34.0,0.0,Customer data quality,2,IS-12,CSM-06,8.5,8,178636,85.2,26.0,1.0,8.0,87.5,63.9,73.3,74.0,0.0,0.0,0.0
+PROJ-0687,CUST-0493,Enterprise,Professional,2025-05-21,2025-09-26,2025-11-08,Live,Hypercare,128,171.0,43.0,0.0,Integration / API dependency,1,IS-10,CSM-07,9.3,11,1049496,71.0,30.0,3.0,8.0,85.3,80.5,,,,,
+PROJ-0688,CUST-0081,Mid-Market,Enterprise,2025-04-11,2025-06-24,2025-06-25,Live,Hypercare,74,75.0,1.0,0.0,No material blocker,0,IS-11,CSM-05,7.0,6,67461,71.4,20.0,0.0,4.0,56.9,56.9,65.4,52.7,,,
+PROJ-0689,CUST-0781,Enterprise,Enterprise,2024-10-09,2025-02-14,2025-03-23,Live,Hypercare,128,165.0,37.0,0.0,Integration / API dependency,2,IS-04,CSM-04,4.5,9,156787,85.1,8.0,0.0,8.0,94.4,76.6,83.2,75.5,,,
+PROJ-0690,CUST-0783,Mid-Market,Professional,2025-05-30,2025-08-12,2025-09-15,Live,Hypercare,74,108.0,34.0,0.0,Scope change,2,IS-05,CSM-06,5.4,5,163644,94.1,13.0,0.0,6.0,83.3,62.0,68.3,66.5,,,
+PROJ-0691,CUST-0760,SMB,Starter,2025-07-10,2025-08-21,2025-09-01,Live,Hypercare,42,53.0,11.0,0.0,Scope change,2,IS-08,CSM-02,4.3,0,2007,83.6,5.0,1.0,3.0,78.2,74.4,85.3,84.1,,,
+PROJ-0692,CUST-0163,Mid-Market,Professional,2025-06-27,2025-09-09,2025-09-27,Live,Hypercare,74,92.0,18.0,0.0,Customer data quality,2,IS-05,CSM-02,5.2,3,158072,97.5,17.0,0.0,4.0,77.6,80.7,87.8,85.9,,,
+PROJ-0693,CUST-0521,SMB,Professional,2024-11-30,2025-01-11,,Cancelled,Configuration,42,,,,No material blocker,0,IS-13,CSM-04,5.5,1,5976,57.5,,,,,,,,,,
+PROJ-0694,CUST-0480,Mid-Market,Professional,2024-10-10,2024-12-23,2024-12-05,Live,Hypercare,74,56.0,-18.0,1.0,No material blocker,0,IS-07,CSM-03,8.0,4,72564,68.5,12.0,0.0,4.0,88.7,76.9,86.5,91.2,0.0,0.0,0.0
+PROJ-0695,CUST-0618,SMB,Starter,2025-02-17,2025-03-31,2025-04-04,Live,Hypercare,42,46.0,4.0,0.0,UAT defects / rework,1,IS-10,CSM-07,3.6,2,5221,62.6,12.0,2.0,3.0,64.4,58.3,64.2,66.5,,,
+PROJ-0696,CUST-0291,Mid-Market,Professional,2025-09-18,2025-12-01,,In Progress,Training,74,,,,Security / compliance review,3,IS-13,CSM-04,4.8,3,25810,79.6,11.0,2.0,6.0,87.3,,,,,,
+PROJ-0697,CUST-0171,Mid-Market,Professional,2025-04-10,2025-06-23,2025-06-27,Live,Hypercare,74,78.0,4.0,0.0,Integration / API dependency,1,IS-02,CSM-03,3.7,3,52457,64.7,13.0,0.0,5.0,100.0,65.4,71.7,67.1,,,
+PROJ-0698,CUST-0101,Mid-Market,Enterprise,2025-02-04,2025-04-19,2025-04-24,Live,Hypercare,74,79.0,5.0,0.0,Customer resource availability,1,IS-01,CSM-03,5.1,4,111811,73.8,12.0,1.0,5.0,71.6,70.1,76.4,79.6,,,
+PROJ-0699,CUST-0238,SMB,Starter,2024-03-01,2024-04-12,2024-04-14,Live,Hypercare,42,44.0,2.0,0.0,No material blocker,0,IS-13,CSM-01,8.3,4,6261,47.1,39.0,1.0,2.0,84.3,57.2,67.9,65.6,0.0,0.0,0.0
+PROJ-0700,CUST-0590,SMB,Starter,2024-07-30,2024-09-10,2024-10-01,Live,Hypercare,42,63.0,21.0,0.0,Vendor capacity,2,IS-03,CSM-03,2.9,0,20355,44.7,10.0,1.0,2.0,79.6,60.1,68.5,56.8,0.0,1.0,3992.4
+PROJ-0701,CUST-0293,Enterprise,Professional,2024-03-27,2024-08-02,2024-10-06,Live,Hypercare,128,193.0,65.0,0.0,Customer data quality,3,IS-13,CSM-05,6.3,7,197441,77.4,26.0,0.0,7.0,79.0,57.8,68.2,58.3,0.0,0.0,0.0
+PROJ-0702,CUST-0558,Mid-Market,Starter,2025-09-29,2025-12-12,2025-12-31,In Hypercare,Hypercare,74,93.0,19.0,0.0,Customer resource availability,2,IS-05,CSM-05,8.3,3,157164,99.0,16.0,5.0,6.0,92.8,,,,,,
+PROJ-0703,CUST-0534,SMB,Starter,2024-03-26,2024-05-07,2024-05-05,Live,Hypercare,42,40.0,-2.0,1.0,No material blocker,0,IS-14,CSM-04,3.0,1,11655,64.0,12.0,1.0,2.0,100.0,76.4,83.2,77.3,0.0,0.0,0.0
+PROJ-0704,CUST-0193,SMB,Starter,2025-02-21,2025-04-04,2025-03-25,Live,Hypercare,42,32.0,-10.0,1.0,No material blocker,0,IS-04,CSM-03,4.1,0,21150,86.2,16.0,2.0,4.0,76.7,51.5,63.5,51.9,,,
+PROJ-0705,CUST-0589,SMB,Starter,2024-10-20,2024-12-01,2024-11-29,Live,Hypercare,42,40.0,-2.0,1.0,No material blocker,0,IS-03,CSM-05,3.1,3,2359,96.1,8.0,0.0,3.0,81.3,59.9,66.2,64.3,0.0,0.0,0.0
+PROJ-0706,CUST-0031,SMB,Starter,2024-12-24,2025-02-04,2025-01-24,Live,Hypercare,42,31.0,-11.0,1.0,No material blocker,0,IS-07,CSM-03,1.4,1,7372,99.0,6.0,1.0,2.0,86.2,61.7,70.9,65.8,,,
+PROJ-0707,CUST-0471,SMB,Professional,2025-07-19,2025-08-30,2025-08-30,Live,Hypercare,42,42.0,0.0,1.0,No material blocker,0,IS-01,CSM-06,4.1,1,9998,92.8,14.0,3.0,3.0,100.0,64.8,73.8,73.5,,,
+PROJ-0708,CUST-0276,SMB,Starter,2025-09-11,2025-10-23,2025-11-20,Live,Hypercare,42,70.0,28.0,0.0,Customer resource availability,3,IS-05,CSM-05,5.1,2,19535,50.3,18.0,0.0,4.0,100.0,65.4,,,,,
+PROJ-0709,CUST-0204,SMB,Starter,2025-03-07,2025-04-18,2025-04-05,Live,Hypercare,42,29.0,-13.0,1.0,No material blocker,0,IS-11,CSM-10,1.0,2,4011,84.7,6.0,1.0,2.0,84.2,79.9,85.8,84.2,,,
+PROJ-0710,CUST-0128,Enterprise,Professional,2024-11-08,2025-03-16,2025-05-07,Live,Hypercare,128,180.0,52.0,0.0,Scope change,3,IS-14,CSM-10,7.0,8,550960,64.6,25.0,1.0,7.0,81.6,57.3,65.5,58.3,,,
+PROJ-0711,CUST-0587,Mid-Market,Enterprise,2024-08-29,2024-11-11,2024-10-31,Live,Hypercare,74,63.0,-11.0,1.0,No material blocker,0,IS-03,CSM-07,6.5,2,53338,79.9,16.0,0.0,6.0,70.8,75.6,84.6,75.8,0.0,0.0,0.0
+PROJ-0712,CUST-0779,SMB,Professional,2024-11-06,2024-12-18,2024-12-19,Live,Hypercare,42,43.0,1.0,0.0,Customer resource availability,1,IS-08,CSM-03,3.2,1,7708,62.8,14.0,1.0,2.0,70.3,74.1,79.7,74.7,0.0,0.0,0.0
+PROJ-0713,CUST-0142,SMB,Starter,2025-07-06,2025-08-17,2025-09-07,Live,Hypercare,42,63.0,21.0,0.0,Scope change,1,IS-12,CSM-08,1.0,0,4093,81.0,7.0,0.0,2.0,76.7,62.9,72.8,65.6,,,
+PROJ-0714,CUST-0430,Enterprise,Enterprise,2024-08-09,2024-12-15,2025-05-02,Live,Hypercare,128,266.0,138.0,0.0,Scope change,6,IS-05,CSM-08,6.7,7,341220,73.4,24.0,2.0,9.0,90.6,51.8,60.5,54.1,,,
+PROJ-0715,CUST-0686,SMB,Starter,2025-06-02,2025-07-14,2025-07-24,Live,Hypercare,42,52.0,10.0,0.0,Integration / API dependency,1,IS-01,CSM-05,3.0,0,5291,71.8,7.0,1.0,2.0,79.7,64.7,70.5,69.8,,,
+PROJ-0716,CUST-0658,SMB,Starter,2025-02-23,2025-04-06,,Cancelled,Data Migration,42,,,,No material blocker,0,IS-05,CSM-01,4.7,3,1982,63.9,,,,,,,,,,
+PROJ-0717,CUST-0707,Enterprise,Enterprise,2024-12-24,2025-05-01,2025-06-25,Live,Hypercare,128,183.0,55.0,0.0,Vendor capacity,4,IS-09,CSM-01,9.8,6,540936,60.8,28.0,1.0,7.0,87.9,94.1,98.0,90.9,,,
+PROJ-0718,CUST-0166,SMB,Starter,2024-12-18,2025-01-29,2025-01-16,Live,Hypercare,42,29.0,-13.0,1.0,No material blocker,0,IS-10,CSM-07,1.0,1,8514,88.5,10.0,0.0,4.0,57.0,56.7,68.5,58.2,,,
+PROJ-0719,CUST-0283,Enterprise,Enterprise,2024-09-13,2025-01-19,,Cancelled,Discovery,128,,,,Security / compliance review,1,IS-14,CSM-04,7.1,10,117643,55.9,,,,,,,,,,
+PROJ-0720,CUST-0151,SMB,Professional,2025-07-29,2025-09-09,2025-10-07,Live,Hypercare,42,70.0,28.0,0.0,Integration / API dependency,2,IS-12,CSM-05,3.1,2,13183,81.0,15.0,2.0,3.0,79.5,59.2,,,,,
+PROJ-0721,CUST-0259,SMB,Starter,2024-11-23,2025-01-04,2024-12-26,Live,Hypercare,42,33.0,-9.0,1.0,No material blocker,0,IS-09,CSM-07,2.7,0,6081,71.6,7.0,0.0,2.0,80.9,61.2,72.3,69.3,0.0,0.0,0.0
+PROJ-0722,CUST-0798,SMB,Professional,2025-01-10,2025-02-21,2025-03-11,Live,Hypercare,42,60.0,18.0,0.0,Security / compliance review,1,IS-07,CSM-09,5.2,1,4734,77.9,6.0,0.0,2.0,81.2,52.0,61.0,54.3,,,
+PROJ-0723,CUST-0305,SMB,Professional,2024-05-18,2024-06-29,2024-06-23,Live,Hypercare,42,36.0,-6.0,1.0,No material blocker,0,IS-02,CSM-04,1.2,0,6251,54.2,10.0,3.0,4.0,64.0,66.1,77.1,76.8,0.0,1.0,8325.37
+PROJ-0724,CUST-0663,Enterprise,Enterprise,2024-11-13,2025-03-21,2025-04-08,Live,Hypercare,128,146.0,18.0,0.0,Vendor capacity,1,IS-08,CSM-01,1.8,5,773911,75.0,11.0,1.0,8.0,91.1,84.0,94.2,85.5,,,
+PROJ-0725,CUST-0766,Enterprise,Professional,2025-04-25,2025-08-31,2025-09-28,Live,Hypercare,128,156.0,28.0,0.0,Integration / API dependency,1,IS-09,CSM-08,10.0,11,1190102,65.7,30.0,4.0,9.0,74.5,61.7,70.3,55.0,,,
+PROJ-0726,CUST-0174,SMB,Starter,2025-04-26,2025-06-07,2025-06-23,Live,Hypercare,42,58.0,16.0,0.0,Scope change,1,IS-05,CSM-02,3.3,0,19346,76.4,10.0,1.0,4.0,92.4,66.0,73.8,63.7,,,
+PROJ-0727,CUST-0264,SMB,Starter,2024-03-28,2024-05-09,2024-05-12,Live,Hypercare,42,45.0,3.0,0.0,Scope change,1,IS-08,CSM-01,1.0,2,3079,83.4,14.0,1.0,4.0,83.9,80.7,91.1,87.8,0.0,1.0,9356.72
+PROJ-0728,CUST-0127,SMB,Starter,2024-04-28,2024-06-09,2024-06-14,Live,Hypercare,42,47.0,5.0,0.0,No material blocker,0,IS-06,CSM-06,4.9,0,9943,70.4,6.0,1.0,4.0,95.4,67.9,76.5,78.4,0.0,0.0,0.0
+PROJ-0729,CUST-0664,SMB,Starter,2024-10-03,2024-11-14,2024-11-24,Live,Hypercare,42,52.0,10.0,0.0,No material blocker,0,IS-05,CSM-04,1.7,2,5246,60.5,13.0,0.0,4.0,85.8,67.8,73.7,78.8,0.0,0.0,0.0
+PROJ-0730,CUST-0123,Mid-Market,Professional,2024-06-29,2024-09-11,2024-09-24,Live,Hypercare,74,87.0,13.0,0.0,Customer data quality,2,IS-12,CSM-09,4.0,4,32305,99.0,10.0,1.0,4.0,100.0,72.9,83.3,83.8,0.0,1.0,17561.48
+PROJ-0731,CUST-0799,Enterprise,Enterprise,2025-04-18,2025-08-24,,In Progress,UAT,128,,,,Customer resource availability,4,IS-04,CSM-10,9.5,6,476079,83.9,21.0,0.0,,,,,,,,
+PROJ-0732,CUST-0445,SMB,Professional,2024-02-25,2024-04-07,2024-05-09,Live,Hypercare,42,74.0,32.0,0.0,Customer resource availability,3,IS-12,CSM-07,3.1,2,14691,83.3,9.0,1.0,4.0,80.4,71.0,77.3,67.7,0.0,1.0,9813.16
+PROJ-0733,CUST-0107,SMB,Starter,2025-03-29,2025-05-10,2025-05-04,Live,Hypercare,42,36.0,-6.0,1.0,No material blocker,0,IS-12,CSM-09,2.8,2,8830,75.0,16.0,2.0,2.0,92.9,83.0,93.5,87.6,,,
+PROJ-0734,CUST-0805,SMB,Starter,2025-06-02,2025-07-14,2025-07-31,Live,Hypercare,42,59.0,17.0,0.0,Vendor capacity,1,IS-13,CSM-10,5.9,2,18224,57.3,25.0,0.0,3.0,90.0,68.2,79.2,81.0,,,
+PROJ-0735,CUST-0444,SMB,Starter,2024-07-25,2024-09-05,2024-09-06,Live,Hypercare,42,43.0,1.0,0.0,No material blocker,0,IS-13,CSM-04,3.5,3,1423,32.9,19.0,4.0,2.0,96.9,65.5,77.3,70.7,0.0,0.0,0.0
+PROJ-0736,CUST-0397,SMB,Starter,2025-04-19,2025-05-31,2025-06-05,Live,Hypercare,42,47.0,5.0,0.0,No material blocker,0,IS-02,CSM-04,3.3,3,4305,85.1,7.0,0.0,4.0,97.7,85.1,93.9,75.1,,,
+PROJ-0737,CUST-0063,Enterprise,Enterprise,2024-10-14,2025-02-19,2025-04-23,Live,Hypercare,128,191.0,63.0,0.0,UAT defects / rework,3,IS-14,CSM-03,8.9,9,1399444,53.8,27.0,3.0,8.0,60.4,66.1,76.6,64.4,,,
+PROJ-0738,CUST-0476,Enterprise,Enterprise,2024-08-16,2024-12-22,2025-01-20,Live,Hypercare,128,157.0,29.0,0.0,Scope change,2,IS-13,CSM-04,7.3,10,515929,86.1,26.0,1.0,8.0,83.7,75.7,82.1,65.1,,,
+PROJ-0739,CUST-0055,Enterprise,Professional,2025-05-04,2025-09-09,2025-09-20,Live,Hypercare,128,139.0,11.0,0.0,Customer data quality,1,IS-01,CSM-06,7.7,7,679947,47.1,34.0,2.0,7.0,95.7,77.8,86.2,87.9,,,
+PROJ-0740,CUST-0005,SMB,Professional,2024-06-23,2024-08-04,2024-07-21,Live,Hypercare,42,28.0,-14.0,1.0,No material blocker,0,IS-08,CSM-07,5.1,0,8098,76.6,11.0,0.0,4.0,82.3,70.8,80.5,72.4,0.0,1.0,4058.61
+PROJ-0741,CUST-0230,SMB,Professional,2024-12-30,2025-02-10,,Cancelled,UAT,42,,,,No material blocker,0,IS-07,CSM-06,6.3,0,5213,60.1,11.0,1.0,,,,,,,,
+PROJ-0742,CUST-0815,Mid-Market,Enterprise,2024-07-07,2024-09-19,2024-11-07,Live,Hypercare,74,123.0,49.0,0.0,UAT defects / rework,3,IS-01,CSM-01,6.8,2,62429,31.4,32.0,2.0,6.0,72.1,30.7,38.4,50.8,1.0,0.0,0.0
+PROJ-0743,CUST-0765,SMB,Starter,2024-03-07,2024-04-18,2024-04-20,Live,Hypercare,42,44.0,2.0,0.0,No material blocker,0,IS-11,CSM-08,1.0,1,7229,55.1,8.0,2.0,3.0,91.2,65.2,72.7,68.0,0.0,0.0,0.0
+PROJ-0744,CUST-0774,Enterprise,Enterprise,2024-12-07,2025-04-14,2025-06-04,Live,Hypercare,128,179.0,51.0,0.0,Scope change,4,IS-03,CSM-03,10.0,5,463107,71.2,30.0,4.0,8.0,100.0,72.9,77.3,73.5,,,
+PROJ-0745,CUST-0209,SMB,Professional,2025-02-10,2025-03-24,2025-03-25,Live,Hypercare,42,43.0,1.0,0.0,No material blocker,0,IS-08,CSM-03,4.5,2,2667,92.8,7.0,0.0,4.0,71.0,61.2,67.4,74.4,,,
+PROJ-0746,CUST-0185,Enterprise,Professional,2024-01-18,2024-05-25,2024-08-22,Live,Hypercare,128,217.0,89.0,0.0,Customer resource availability,6,IS-07,CSM-10,9.9,6,231307,99.0,25.0,0.0,8.0,79.3,61.9,68.2,67.3,0.0,0.0,0.0
+PROJ-0747,CUST-0689,SMB,Starter,2024-03-05,2024-04-16,,Cancelled,Configuration,42,,,,No material blocker,0,IS-02,CSM-01,2.9,2,2691,76.0,,,,,,,,,,
+PROJ-0748,CUST-0509,Enterprise,Enterprise,2025-08-06,2025-12-12,,Stalled,Data Migration,128,,,,Scope change,1,IS-02,CSM-03,6.8,9,146811,70.1,,,,,,,,,,
+PROJ-0749,CUST-0700,SMB,Starter,2024-06-22,2024-08-03,2024-08-14,Live,Hypercare,42,53.0,11.0,0.0,Scope change,1,IS-14,CSM-10,1.2,1,3243,65.9,8.0,0.0,3.0,87.8,66.8,75.2,76.0,0.0,0.0,0.0
+PROJ-0750,CUST-0603,Mid-Market,Professional,2025-02-22,2025-05-07,2025-04-29,Live,Hypercare,74,66.0,-8.0,1.0,No material blocker,0,IS-04,CSM-09,5.0,4,88529,90.5,15.0,0.0,4.0,76.9,78.7,84.3,74.2,,,
+PROJ-0751,CUST-0464,Mid-Market,Enterprise,2024-03-28,2024-06-10,2024-05-17,Live,Hypercare,74,50.0,-24.0,1.0,No material blocker,0,IS-14,CSM-02,3.0,5,18840,86.5,13.0,1.0,5.0,100.0,74.4,84.4,84.3,0.0,0.0,0.0
+PROJ-0752,CUST-0196,SMB,Starter,2024-07-12,2024-08-23,2024-09-09,Live,Hypercare,42,59.0,17.0,0.0,Integration / API dependency,1,IS-01,CSM-08,1.5,1,2876,50.6,16.0,4.0,4.0,83.0,66.3,74.4,62.3,0.0,0.0,0.0
+PROJ-0753,CUST-0356,Mid-Market,Professional,2024-07-16,2024-09-28,2024-09-09,Live,Hypercare,74,55.0,-19.0,1.0,No material blocker,0,IS-09,CSM-01,3.0,2,340512,74.9,8.0,0.0,6.0,52.3,63.1,73.5,80.5,0.0,0.0,0.0
+PROJ-0754,CUST-0416,SMB,Enterprise,2025-08-27,2025-10-08,2025-10-27,Live,Hypercare,42,61.0,19.0,0.0,Integration / API dependency,1,IS-02,CSM-08,2.0,3,8049,65.5,9.0,1.0,2.0,68.6,79.5,,,,,
+PROJ-0755,CUST-0477,SMB,Starter,2024-01-28,2024-03-10,2024-03-16,Live,Hypercare,42,48.0,6.0,0.0,No material blocker,0,IS-13,CSM-01,4.1,0,7542,39.1,28.0,0.0,3.0,72.9,56.2,65.1,63.1,0.0,0.0,0.0
+PROJ-0756,CUST-0519,SMB,Starter,2024-08-07,2024-09-18,2024-09-25,Live,Hypercare,42,49.0,7.0,0.0,Training attendance / scheduling,1,IS-09,CSM-06,3.7,0,9038,55.4,11.0,1.0,4.0,76.6,67.5,73.5,80.4,0.0,0.0,0.0
+PROJ-0757,CUST-0631,Mid-Market,Professional,2024-03-08,2024-05-21,2024-06-10,Live,Hypercare,74,94.0,20.0,0.0,Vendor capacity,2,IS-07,CSM-02,4.4,3,76000,81.9,12.0,0.0,6.0,87.8,69.7,74.0,77.2,0.0,0.0,0.0
+PROJ-0758,CUST-0565,Mid-Market,Professional,2025-04-01,2025-06-14,2025-08-23,Live,Hypercare,74,144.0,70.0,0.0,Scope change,5,IS-03,CSM-02,4.2,3,170907,49.0,22.0,2.0,6.0,75.0,69.4,74.2,72.5,,,
+PROJ-0759,CUST-0716,Mid-Market,Professional,2025-08-21,2025-11-03,2025-12-12,In Hypercare,Hypercare,74,113.0,39.0,0.0,UAT defects / rework,3,IS-02,CSM-03,5.9,2,51130,51.7,21.0,3.0,6.0,90.1,,,,,,
+PROJ-0760,CUST-0074,SMB,Starter,2025-04-29,2025-06-10,2025-05-24,Live,Hypercare,42,25.0,-17.0,1.0,No material blocker,0,IS-09,CSM-01,2.5,1,14249,63.2,8.0,1.0,2.0,67.8,76.1,81.0,74.2,,,
+PROJ-0761,CUST-0057,SMB,Starter,2024-12-13,2025-01-24,2025-02-21,Live,Hypercare,42,70.0,28.0,0.0,UAT defects / rework,2,IS-03,CSM-03,5.6,1,3754,92.2,12.0,1.0,3.0,86.2,70.4,75.5,71.8,,,
+PROJ-0762,CUST-0563,Mid-Market,Starter,2025-07-20,2025-10-02,,In Progress,Training,74,,,,Scope change,4,IS-03,CSM-01,5.1,2,6120,51.0,22.0,3.0,4.0,72.7,,,,,,
+PROJ-0763,CUST-0811,Mid-Market,Professional,2024-12-30,2025-03-14,2025-03-28,Live,Hypercare,74,88.0,14.0,0.0,Customer resource availability,2,IS-02,CSM-09,2.8,4,39452,87.5,9.0,1.0,4.0,97.1,80.5,84.6,81.3,,,
+PROJ-0764,CUST-0623,Mid-Market,Professional,2024-04-30,2024-07-13,2024-07-13,Live,Hypercare,74,74.0,0.0,1.0,No material blocker,0,IS-05,CSM-05,6.0,2,495539,89.6,12.0,0.0,6.0,66.7,69.4,78.2,66.0,0.0,1.0,40303.59
+PROJ-0765,CUST-0225,SMB,Professional,2024-08-08,2024-09-19,2024-09-30,Live,Hypercare,42,53.0,11.0,0.0,No material blocker,0,IS-09,CSM-07,4.0,2,11678,69.4,16.0,6.0,2.0,91.5,78.1,83.9,68.7,0.0,0.0,0.0
+PROJ-0766,CUST-0040,Enterprise,Enterprise,2025-01-27,2025-06-04,2025-11-21,In Hypercare,Hypercare,128,298.0,170.0,0.0,Customer data quality,7,IS-11,CSM-08,7.9,8,154193,64.0,27.0,1.0,7.0,84.3,38.0,,,,,
+PROJ-0767,CUST-0600,SMB,Starter,2024-04-26,2024-06-07,,Cancelled,Training,42,,,,No material blocker,0,IS-13,CSM-05,4.8,0,9427,69.0,18.0,1.0,2.0,77.4,,,,,,
+PROJ-0768,CUST-0727,Mid-Market,Professional,2025-03-25,2025-06-07,2025-05-15,Live,Hypercare,74,51.0,-23.0,1.0,No material blocker,0,IS-04,CSM-03,3.7,4,121414,78.3,20.0,0.0,6.0,70.7,61.7,68.4,61.5,,,
+PROJ-0769,CUST-0228,Enterprise,Enterprise,2025-08-01,2025-12-07,2025-12-28,In Hypercare,Hypercare,128,149.0,21.0,0.0,Customer data quality,2,IS-11,CSM-06,6.7,3,745236,66.8,25.0,0.0,7.0,82.0,,,,,,
+PROJ-0770,CUST-0787,Mid-Market,Enterprise,2025-08-07,2025-10-20,2025-10-22,Live,Hypercare,74,76.0,2.0,0.0,Vendor capacity,1,IS-08,CSM-02,3.1,2,119160,84.7,19.0,1.0,5.0,99.8,98.0,,,,,
+PROJ-0771,CUST-0624,Mid-Market,Enterprise,2025-01-13,2025-03-28,2025-05-17,Live,Hypercare,74,124.0,50.0,0.0,Integration / API dependency,4,IS-12,CSM-03,4.6,6,16752,79.7,12.0,1.0,4.0,99.0,73.6,84.7,74.5,,,
+PROJ-0772,CUST-0300,Enterprise,Professional,2024-05-11,2024-09-16,2024-10-09,Live,Hypercare,128,151.0,23.0,0.0,Integration / API dependency,1,IS-08,CSM-07,7.6,14,242247,65.7,25.0,0.0,7.0,79.5,56.2,68.1,73.8,0.0,1.0,46736.36
+PROJ-0773,CUST-0691,Enterprise,Enterprise,2025-03-06,2025-07-12,2025-08-05,Live,Hypercare,128,152.0,24.0,0.0,Scope change,1,IS-14,CSM-03,6.7,5,735156,87.2,17.0,2.0,9.0,67.8,91.7,95.9,89.8,,,
+PROJ-0774,CUST-0304,SMB,Starter,2024-11-04,2024-12-16,2024-12-10,Live,Hypercare,42,36.0,-6.0,1.0,No material blocker,0,IS-09,CSM-05,1.7,1,7147,57.8,8.0,1.0,2.0,80.2,77.8,82.6,75.3,0.0,1.0,11131.46
+PROJ-0775,CUST-0067,Mid-Market,Professional,2025-07-07,2025-09-19,2025-10-15,Live,Hypercare,74,100.0,26.0,0.0,Customer data quality,3,IS-01,CSM-10,5.0,3,65703,87.1,17.0,0.0,6.0,62.8,60.1,,,,,
+PROJ-0776,CUST-0443,Mid-Market,Enterprise,2024-12-09,2025-02-21,2025-04-01,Live,Hypercare,74,113.0,39.0,0.0,Security / compliance review,5,IS-14,CSM-10,6.2,1,117651,97.8,17.0,2.0,6.0,52.5,44.8,50.0,51.8,,,
+PROJ-0777,CUST-0817,Mid-Market,Enterprise,2024-05-24,2024-08-06,2024-10-08,Live,Hypercare,74,137.0,63.0,0.0,Scope change,5,IS-11,CSM-10,6.4,4,36474,93.3,23.0,3.0,6.0,79.4,69.1,74.8,57.8,0.0,0.0,0.0
+PROJ-0778,CUST-0748,SMB,Professional,2024-03-17,2024-04-28,,Cancelled,Training,42,,,,Integration / API dependency,2,IS-07,CSM-01,3.6,1,4156,46.7,16.0,2.0,2.0,100.0,,,,,,
+PROJ-0779,CUST-0161,Mid-Market,Professional,2024-06-26,2024-09-08,2024-09-26,Live,Hypercare,74,92.0,18.0,0.0,UAT defects / rework,1,IS-08,CSM-02,9.1,6,5891,87.8,32.0,1.0,4.0,84.4,72.0,76.1,86.1,0.0,0.0,0.0
+PROJ-0780,CUST-0079,Enterprise,Professional,2024-12-01,2025-04-08,2025-04-26,Live,Hypercare,128,146.0,18.0,0.0,Integration / API dependency,1,IS-05,CSM-05,7.2,9,399573,99.0,21.0,3.0,9.0,83.4,85.3,95.9,91.1,,,
+PROJ-0781,CUST-0639,Mid-Market,Enterprise,2024-05-06,2024-07-19,2024-08-02,Live,Hypercare,74,88.0,14.0,0.0,Customer resource availability,1,IS-05,CSM-03,6.9,3,48265,74.7,21.0,2.0,5.0,72.1,75.9,81.5,76.2,0.0,0.0,0.0
+PROJ-0782,CUST-0088,SMB,Professional,2025-02-06,2025-03-20,2025-03-26,Live,Hypercare,42,48.0,6.0,0.0,UAT defects / rework,1,IS-13,CSM-10,3.5,0,3824,34.9,19.0,0.0,4.0,91.4,65.7,72.7,67.8,,,
+PROJ-0783,CUST-0771,SMB,Starter,2024-10-09,2024-11-20,2024-12-05,Live,Hypercare,42,57.0,15.0,0.0,Customer data quality,1,IS-03,CSM-04,3.7,2,18781,86.2,14.0,2.0,3.0,95.6,65.0,75.7,60.3,0.0,0.0,0.0
+PROJ-0784,CUST-0588,Mid-Market,Professional,2024-01-29,2024-04-12,2024-05-29,Live,Hypercare,74,121.0,47.0,0.0,Customer data quality,2,IS-10,CSM-07,4.4,3,77856,48.7,17.0,1.0,4.0,100.0,66.7,77.2,74.0,0.0,1.0,32965.11
+PROJ-0785,CUST-0062,SMB,Starter,2024-02-06,2024-03-19,2024-04-07,Live,Hypercare,42,61.0,19.0,0.0,Integration / API dependency,1,IS-13,CSM-03,6.4,3,10058,73.2,11.0,2.0,4.0,81.1,69.0,80.7,84.3,0.0,0.0,0.0
+PROJ-0786,CUST-0122,SMB,Professional,2024-06-11,2024-07-23,2024-07-12,Live,Hypercare,42,31.0,-11.0,1.0,No material blocker,0,IS-11,CSM-08,1.7,1,5515,84.8,8.0,1.0,4.0,74.6,87.5,92.8,75.2,0.0,1.0,12465.57
+PROJ-0787,CUST-0087,SMB,Starter,2024-12-21,2025-02-01,2025-02-21,Live,Hypercare,42,62.0,20.0,0.0,Vendor capacity,1,IS-06,CSM-09,3.7,0,9154,81.2,5.0,1.0,4.0,88.0,60.8,66.4,72.2,,,
+PROJ-0788,CUST-0581,Enterprise,Enterprise,2025-04-21,2025-08-27,2025-11-13,In Hypercare,Hypercare,128,206.0,78.0,0.0,Customer resource availability,5,IS-06,CSM-07,7.1,9,377824,51.0,34.0,2.0,8.0,89.9,68.9,,,,,
+PROJ-0789,CUST-0307,SMB,Professional,2024-12-24,2025-02-04,2025-02-04,Live,Hypercare,42,42.0,0.0,1.0,No material blocker,0,IS-02,CSM-06,4.7,1,18721,51.8,13.0,0.0,2.0,89.2,72.7,80.5,79.3,,,
+PROJ-0790,CUST-0308,Mid-Market,Professional,2024-08-14,2024-10-27,2024-12-29,Live,Hypercare,74,137.0,63.0,0.0,Integration / API dependency,4,IS-03,CSM-07,6.2,8,38815,63.6,21.0,1.0,4.0,74.1,69.7,78.4,68.1,0.0,0.0,0.0
+PROJ-0791,CUST-0617,SMB,Professional,2024-02-28,2024-04-10,2024-04-29,Live,Hypercare,42,61.0,19.0,0.0,Customer resource availability,2,IS-10,CSM-01,4.1,0,17925,51.0,10.0,1.0,4.0,87.3,60.9,71.9,63.7,0.0,0.0,0.0
+PROJ-0792,CUST-0221,Mid-Market,Starter,2025-01-17,2025-04-01,2025-03-23,Live,Hypercare,74,65.0,-9.0,1.0,No material blocker,0,IS-06,CSM-04,3.9,2,164846,73.3,13.0,0.0,4.0,85.6,80.5,89.1,75.9,,,
+PROJ-0793,CUST-0424,Mid-Market,Starter,2024-07-27,2024-10-09,,Cancelled,Training,74,,,,No material blocker,0,IS-14,CSM-09,6.8,3,110488,80.9,16.0,2.0,4.0,69.9,,,,,,
+PROJ-0794,CUST-0438,SMB,Starter,2024-06-26,2024-08-07,2024-08-01,Live,Hypercare,42,36.0,-6.0,1.0,No material blocker,0,IS-07,CSM-08,5.1,3,4895,77.3,17.0,3.0,3.0,74.5,56.2,65.9,65.4,0.0,0.0,0.0
+PROJ-0795,CUST-0734,Enterprise,Enterprise,2025-02-06,2025-06-14,2025-07-26,Live,Hypercare,128,170.0,42.0,0.0,UAT defects / rework,3,IS-02,CSM-09,6.3,3,158429,46.3,28.0,2.0,9.0,91.8,67.5,79.5,67.4,,,
+PROJ-0796,CUST-0364,SMB,Starter,2024-02-19,2024-04-01,2024-03-22,Live,Hypercare,42,32.0,-10.0,1.0,No material blocker,0,IS-03,CSM-08,1.7,0,8315,96.4,10.0,0.0,4.0,99.8,50.5,55.1,59.4,0.0,1.0,3873.05
+PROJ-0797,CUST-0666,Enterprise,Enterprise,2025-07-27,2025-12-02,2025-12-05,Live,Hypercare,128,131.0,3.0,0.0,UAT defects / rework,1,IS-05,CSM-06,6.2,5,176988,88.7,20.0,1.0,8.0,87.3,,,,,,
+PROJ-0798,CUST-0731,Mid-Market,Professional,2025-04-28,2025-07-11,2025-06-30,Live,Hypercare,74,63.0,-11.0,1.0,No material blocker,0,IS-08,CSM-09,7.7,5,32412,55.9,20.0,1.0,5.0,85.7,75.6,82.1,91.7,,,
+PROJ-0799,CUST-0628,Mid-Market,Enterprise,2025-08-27,2025-11-09,2025-12-17,In Hypercare,Hypercare,74,112.0,38.0,0.0,Integration / API dependency,4,IS-03,CSM-10,8.5,4,93380,94.4,25.0,2.0,5.0,75.1,,,,,,
+PROJ-0800,CUST-0769,Enterprise,Enterprise,2024-07-16,2024-11-21,2025-03-25,Live,Hypercare,128,252.0,124.0,0.0,Customer data quality,5,IS-01,CSM-02,6.8,7,310477,46.4,31.0,2.0,7.0,57.8,47.8,53.3,56.5,,,
+PROJ-0801,CUST-0075,Mid-Market,Professional,2024-04-28,2024-07-11,2024-07-15,Live,Hypercare,74,78.0,4.0,0.0,Integration / API dependency,1,IS-07,CSM-03,2.8,9,41154,88.1,19.0,0.0,6.0,100.0,76.6,82.7,83.6,0.0,0.0,0.0
+PROJ-0802,CUST-0077,SMB,Starter,2025-02-13,2025-03-27,2025-03-24,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-05,CSM-05,3.1,1,8870,79.4,9.0,0.0,3.0,88.1,72.8,83.6,77.8,,,
+PROJ-0803,CUST-0102,SMB,Starter,2024-05-09,2024-06-20,2024-07-03,Live,Hypercare,42,55.0,13.0,0.0,Integration / API dependency,1,IS-13,CSM-08,2.6,2,7314,50.3,17.0,2.0,3.0,90.4,69.4,78.2,65.0,0.0,0.0,0.0
+PROJ-0804,CUST-0117,Enterprise,Enterprise,2025-07-08,2025-11-13,2025-10-01,Live,Hypercare,128,85.0,-43.0,1.0,No material blocker,0,IS-10,CSM-06,7.7,6,253941,56.4,34.0,3.0,9.0,92.3,66.9,75.6,81.5,,,
+PROJ-0805,CUST-0629,SMB,Professional,2025-03-14,2025-04-25,2025-04-17,Live,Hypercare,42,34.0,-8.0,1.0,No material blocker,0,IS-14,CSM-08,3.8,1,4859,99.0,17.0,0.0,2.0,78.7,70.8,76.7,77.4,,,
+PROJ-0806,CUST-0792,Mid-Market,Professional,2025-09-19,2025-12-02,2025-12-08,Live,Hypercare,74,80.0,6.0,0.0,No material blocker,0,IS-01,CSM-10,8.7,2,238753,86.2,11.0,2.0,4.0,62.8,,,,,,
+PROJ-0807,CUST-0459,Enterprise,Enterprise,2024-03-21,2024-07-27,2024-08-17,Live,Hypercare,128,149.0,21.0,0.0,UAT defects / rework,2,IS-09,CSM-09,8.4,4,181247,80.4,27.0,2.0,9.0,87.5,79.5,85.1,89.4,0.0,1.0,86391.76
+PROJ-0808,CUST-0622,Enterprise,Enterprise,2024-06-13,2024-10-19,2024-11-03,Live,Hypercare,128,143.0,15.0,0.0,Scope change,1,IS-14,CSM-01,8.2,1,126678,79.1,13.0,1.0,8.0,74.3,60.8,71.8,78.5,0.0,0.0,0.0
+PROJ-0809,CUST-0620,Mid-Market,Professional,2024-03-06,2024-05-19,2024-07-05,Live,Hypercare,74,121.0,47.0,0.0,Customer resource availability,4,IS-12,CSM-08,9.4,5,68293,75.2,23.0,1.0,4.0,74.4,58.0,67.6,69.4,0.0,0.0,0.0
+PROJ-0810,CUST-0006,Enterprise,Enterprise,2024-10-03,2025-02-08,2025-02-12,Live,Hypercare,128,132.0,4.0,0.0,No material blocker,0,IS-13,CSM-07,8.2,7,199998,75.1,26.0,2.0,9.0,95.9,69.2,73.4,83.8,,,
+PROJ-0811,CUST-0260,Mid-Market,Enterprise,2024-12-17,2025-03-01,2025-03-07,Live,Hypercare,74,80.0,6.0,0.0,Customer resource availability,1,IS-14,CSM-07,8.5,4,77710,78.9,29.0,3.0,6.0,69.9,72.2,78.6,73.4,,,
+PROJ-0812,CUST-0713,SMB,Starter,2025-06-07,2025-07-19,2025-07-18,Live,Hypercare,42,41.0,-1.0,1.0,No material blocker,0,IS-11,CSM-09,1.5,1,7281,35.5,12.0,0.0,3.0,78.4,72.9,84.5,77.6,,,
+PROJ-0813,CUST-0043,Mid-Market,Professional,2024-12-20,2025-03-04,2025-04-09,Live,Hypercare,74,110.0,36.0,0.0,Integration / API dependency,3,IS-12,CSM-09,5.7,3,43128,91.5,13.0,1.0,5.0,62.1,52.1,63.5,69.5,,,
+PROJ-0814,CUST-0045,Mid-Market,Professional,2024-01-12,2024-03-26,2024-04-03,Live,Hypercare,74,82.0,8.0,0.0,Vendor capacity,1,IS-13,CSM-01,3.2,6,60905,51.1,26.0,2.0,6.0,86.9,59.7,66.3,69.9,0.0,0.0,0.0
+PROJ-0815,CUST-0106,SMB,Starter,2025-05-09,2025-06-20,2025-06-12,Live,Hypercare,42,34.0,-8.0,1.0,No material blocker,0,IS-08,CSM-06,3.2,2,7865,94.3,14.0,0.0,2.0,100.0,67.4,75.1,65.0,,,
+PROJ-0816,CUST-0512,Enterprise,Enterprise,2025-01-19,2025-05-27,2025-08-22,Live,Hypercare,128,215.0,87.0,0.0,Customer data quality,3,IS-03,CSM-10,5.6,2,180886,86.4,12.0,0.0,8.0,91.2,69.2,78.4,70.5,,,
+PROJ-0817,CUST-0314,SMB,Starter,2025-01-24,2025-03-07,2025-03-14,Live,Hypercare,42,49.0,7.0,0.0,UAT defects / rework,1,IS-08,CSM-01,2.9,0,4303,55.3,19.0,1.0,2.0,57.6,76.5,82.3,74.6,,,
+PROJ-0818,CUST-0050,Mid-Market,Enterprise,2025-05-20,2025-08-02,2025-08-29,Live,Hypercare,74,101.0,27.0,0.0,Security / compliance review,3,IS-13,CSM-03,7.4,3,102929,45.9,27.0,2.0,5.0,57.8,70.4,76.1,59.6,,,
+PROJ-0819,CUST-0152,Mid-Market,Starter,2024-09-30,2024-12-13,2024-12-21,Live,Hypercare,74,82.0,8.0,0.0,Integration / API dependency,1,IS-05,CSM-04,6.0,7,21986,92.7,17.0,0.0,6.0,55.0,54.3,61.4,54.3,0.0,0.0,0.0
+PROJ-0820,CUST-0188,Enterprise,Professional,2025-07-28,2025-12-03,2025-11-14,Live,Hypercare,128,109.0,-19.0,1.0,No material blocker,0,IS-02,CSM-06,7.4,5,586852,60.6,24.0,2.0,8.0,91.0,69.0,,,,,
+PROJ-0821,CUST-0575,SMB,Professional,2024-02-08,2024-03-21,,Cancelled,Training,42,,,,No material blocker,0,IS-09,CSM-05,4.5,2,9823,72.1,11.0,1.0,2.0,74.6,,,,,,
+PROJ-0822,CUST-0085,SMB,Professional,2025-09-30,2025-11-11,2025-12-05,Live,Hypercare,42,66.0,24.0,0.0,Customer resource availability,2,IS-03,CSM-06,6.6,5,6290,71.4,21.0,0.0,4.0,100.0,,,,,,
+PROJ-0823,CUST-0795,Mid-Market,Professional,2024-10-22,2025-01-04,2025-01-15,Live,Hypercare,74,85.0,11.0,0.0,UAT defects / rework,1,IS-11,CSM-05,4.4,1,13155,84.1,3.0,0.0,5.0,71.1,67.2,77.8,75.9,,,
+PROJ-0824,CUST-0541,SMB,Starter,2025-08-03,2025-09-14,2025-09-04,Live,Hypercare,42,32.0,-10.0,1.0,No material blocker,0,IS-08,CSM-10,3.5,1,4786,79.7,6.0,0.0,4.0,71.1,72.7,76.9,73.0,,,
+PROJ-0825,CUST-0450,SMB,Starter,2025-02-28,2025-04-11,2025-04-08,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-08,CSM-10,2.5,1,3117,59.6,13.0,1.0,3.0,79.9,67.2,79.1,72.6,,,
+PROJ-0826,CUST-0482,Mid-Market,Professional,2024-11-04,2025-01-17,2025-02-14,Live,Hypercare,74,102.0,28.0,0.0,Vendor capacity,2,IS-10,CSM-08,6.7,5,104297,83.5,20.0,3.0,5.0,94.2,50.0,57.7,61.5,,,
+PROJ-0827,CUST-0086,SMB,Starter,2024-01-16,2024-02-27,2024-03-11,Live,Hypercare,42,55.0,13.0,0.0,Integration / API dependency,2,IS-02,CSM-09,1.0,3,3491,42.3,19.0,3.0,3.0,96.9,62.9,66.9,51.0,1.0,0.0,0.0
+PROJ-0828,CUST-0030,Mid-Market,Professional,2025-07-16,2025-09-28,2025-09-27,Live,Hypercare,74,73.0,-1.0,1.0,No material blocker,0,IS-14,CSM-08,6.6,6,234624,84.4,24.0,2.0,5.0,100.0,86.5,93.2,75.7,,,
+PROJ-0829,CUST-0404,Mid-Market,Starter,2025-04-14,2025-06-27,2025-07-08,Live,Hypercare,74,85.0,11.0,0.0,Scope change,1,IS-01,CSM-05,6.9,5,77450,40.9,28.0,2.0,5.0,81.8,64.7,75.9,64.5,,,
+PROJ-0830,CUST-0054,SMB,Professional,2024-08-23,2024-10-04,2024-10-21,Live,Hypercare,42,59.0,17.0,0.0,Scope change,2,IS-06,CSM-02,4.5,2,26831,78.8,12.0,2.0,2.0,89.4,70.2,78.5,91.7,0.0,0.0,0.0
+PROJ-0831,CUST-0535,SMB,Starter,2024-01-03,2024-02-14,,Cancelled,Configuration,42,,,,No material blocker,0,IS-12,CSM-05,1.9,1,10180,70.9,,,,,,,,,,
+PROJ-0832,CUST-0431,SMB,Professional,2025-05-25,2025-07-06,2025-07-03,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-02,CSM-01,1.0,0,15580,78.1,4.0,2.0,3.0,100.0,63.1,72.4,66.6,,,
+PROJ-0833,CUST-0639,Mid-Market,Enterprise,2024-01-22,2024-04-05,2024-05-08,Live,Hypercare,74,107.0,33.0,0.0,Customer data quality,3,IS-14,CSM-08,7.2,3,87449,75.3,13.0,1.0,6.0,94.1,61.7,67.0,68.4,0.0,0.0,0.0
+PROJ-0834,CUST-0291,Mid-Market,Professional,2024-09-27,2024-12-10,2024-11-30,Live,Hypercare,74,64.0,-10.0,1.0,No material blocker,0,IS-04,CSM-02,6.3,7,86442,73.6,20.0,2.0,4.0,59.0,71.6,79.0,84.2,0.0,1.0,10507.97
+PROJ-0835,CUST-0207,SMB,Starter,2025-07-31,2025-09-11,2025-09-10,Live,Hypercare,42,41.0,-1.0,1.0,No material blocker,0,IS-10,CSM-09,2.2,1,5307,73.2,11.0,1.0,3.0,82.2,66.4,76.2,81.1,,,
+PROJ-0836,CUST-0543,SMB,Professional,2024-01-01,2024-02-12,2024-02-08,Live,Hypercare,42,38.0,-4.0,1.0,No material blocker,0,IS-02,CSM-01,6.0,0,7828,71.3,17.0,0.0,4.0,93.9,68.2,76.5,85.9,0.0,1.0,5907.34
+PROJ-0837,CUST-0103,Mid-Market,Professional,2025-06-15,2025-08-28,2025-08-23,Live,Hypercare,74,69.0,-5.0,1.0,Training attendance / scheduling,1,IS-02,CSM-01,4.8,2,16695,79.7,16.0,1.0,5.0,88.4,72.9,82.5,87.2,,,
+PROJ-0838,CUST-0574,SMB,Professional,2025-06-27,2025-08-08,2025-08-24,Live,Hypercare,42,58.0,16.0,0.0,Customer resource availability,1,IS-12,CSM-10,6.3,2,1386,78.2,17.0,0.0,2.0,83.5,80.7,89.5,79.5,,,
+PROJ-0839,CUST-0181,Enterprise,Enterprise,2024-01-21,2024-05-28,2024-10-06,Live,Hypercare,128,259.0,131.0,0.0,Vendor capacity,4,IS-11,CSM-02,7.1,4,432927,73.6,18.0,1.0,8.0,83.7,58.2,64.1,50.1,1.0,0.0,0.0
+PROJ-0840,CUST-0680,SMB,Starter,2024-09-30,2024-11-11,2024-11-15,Live,Hypercare,42,46.0,4.0,0.0,No material blocker,0,IS-02,CSM-10,4.1,2,8269,68.4,9.0,1.0,3.0,81.2,72.7,84.0,78.6,0.0,0.0,0.0
+PROJ-0841,CUST-0741,SMB,Starter,2024-04-21,2024-06-02,2024-05-20,Live,Hypercare,42,29.0,-13.0,1.0,No material blocker,0,IS-08,CSM-08,1.0,0,8554,38.4,19.0,2.0,2.0,81.7,74.1,85.6,77.7,0.0,0.0,0.0
+PROJ-0842,CUST-0509,Enterprise,Enterprise,2025-01-04,2025-05-12,2025-05-02,Live,Hypercare,128,118.0,-10.0,1.0,No material blocker,0,IS-04,CSM-03,6.4,8,172020,87.5,37.0,5.0,7.0,96.1,76.9,86.5,74.0,,,
+PROJ-0843,CUST-0254,Mid-Market,Professional,2024-12-17,2025-03-01,2025-03-10,Live,Hypercare,74,83.0,9.0,0.0,UAT defects / rework,2,IS-07,CSM-02,5.8,5,47980,84.2,24.0,1.0,6.0,99.0,73.4,81.7,72.1,,,
+PROJ-0844,CUST-0203,Enterprise,Enterprise,2025-07-04,2025-11-09,2025-12-31,In Hypercare,Hypercare,128,180.0,52.0,0.0,Customer resource availability,4,IS-02,CSM-06,8.9,4,255131,83.0,18.0,3.0,8.0,93.0,,,,,,
+PROJ-0845,CUST-0478,SMB,Starter,2024-11-17,2024-12-29,2024-12-15,Live,Hypercare,42,28.0,-14.0,1.0,No material blocker,0,IS-09,CSM-02,1.0,0,16186,74.7,4.0,0.0,3.0,94.2,81.5,91.3,81.1,0.0,0.0,0.0
+PROJ-0846,CUST-0094,Enterprise,Enterprise,2025-09-07,2026-01-13,,In Progress,UAT,128,,,,Customer data quality,1,IS-12,CSM-01,6.7,8,804519,52.4,25.0,0.0,,,,,,,,
+PROJ-0847,CUST-0266,SMB,Professional,2024-07-19,2024-08-30,2024-09-30,Live,Hypercare,42,73.0,31.0,0.0,Integration / API dependency,3,IS-07,CSM-09,4.1,0,4706,98.4,11.0,0.0,4.0,87.7,58.3,68.9,63.1,0.0,0.0,0.0
+PROJ-0848,CUST-0572,Mid-Market,Enterprise,2024-06-19,2024-09-01,2024-09-23,Live,Hypercare,74,96.0,22.0,0.0,Scope change,1,IS-04,CSM-10,5.9,2,40162,97.5,17.0,1.0,4.0,82.7,58.5,66.7,64.4,0.0,0.0,0.0
+PROJ-0849,CUST-0017,SMB,Starter,2025-05-01,2025-06-12,2025-05-28,Live,Hypercare,42,27.0,-15.0,1.0,No material blocker,0,IS-04,CSM-02,2.5,1,65112,91.2,13.0,2.0,3.0,81.6,70.1,77.3,84.5,,,
+PROJ-0850,CUST-0596,Enterprise,Enterprise,2024-06-13,2024-10-19,2024-12-25,Live,Hypercare,128,195.0,67.0,0.0,Vendor capacity,3,IS-04,CSM-09,9.8,14,399773,74.4,34.0,1.0,7.0,97.3,76.1,81.4,77.2,0.0,0.0,0.0
+PROJ-0851,CUST-0568,Mid-Market,Professional,2024-03-09,2024-05-22,2024-05-03,Live,Hypercare,74,55.0,-19.0,1.0,No material blocker,0,IS-08,CSM-05,4.3,4,41492,86.2,17.0,2.0,5.0,84.5,80.8,88.5,81.0,0.0,0.0,0.0
+PROJ-0852,CUST-0378,Enterprise,Enterprise,2024-10-04,2025-02-09,2025-04-21,Live,Hypercare,128,199.0,71.0,0.0,Scope change,3,IS-02,CSM-01,6.4,9,800508,67.8,27.0,2.0,8.0,97.3,67.9,74.4,78.2,,,
+PROJ-0853,CUST-0307,SMB,Professional,2024-04-28,2024-06-09,2024-06-25,Live,Hypercare,42,58.0,16.0,0.0,Integration / API dependency,2,IS-02,CSM-08,4.4,2,5965,77.0,12.0,1.0,3.0,71.5,54.0,60.6,57.6,0.0,0.0,0.0
+PROJ-0854,CUST-0643,Enterprise,Enterprise,2025-01-16,2025-05-24,2025-06-14,Live,Hypercare,128,149.0,21.0,0.0,Scope change,1,IS-09,CSM-03,10.0,5,2221642,48.6,30.0,1.0,7.0,93.7,84.4,91.1,88.6,,,
+PROJ-0855,CUST-0530,Mid-Market,Professional,2024-12-11,2025-02-23,2025-02-14,Live,Hypercare,74,65.0,-9.0,1.0,No material blocker,0,IS-12,CSM-05,4.0,4,19673,72.7,13.0,2.0,4.0,80.4,61.5,72.0,77.3,,,
+PROJ-0856,CUST-0501,Mid-Market,Professional,2024-10-23,2025-01-05,2025-01-15,Live,Hypercare,74,84.0,10.0,0.0,Vendor capacity,1,IS-11,CSM-09,3.6,2,159551,77.0,8.0,0.0,6.0,100.0,75.6,86.0,71.8,,,
+PROJ-0857,CUST-0450,SMB,Starter,2025-01-23,2025-03-06,2025-03-07,Live,Hypercare,42,43.0,1.0,0.0,No material blocker,0,IS-01,CSM-01,1.6,1,2510,88.7,10.0,0.0,2.0,72.1,73.6,85.6,75.2,,,
+PROJ-0858,CUST-0543,SMB,Professional,2024-04-17,2024-05-29,2024-06-11,Live,Hypercare,42,55.0,13.0,0.0,No material blocker,0,IS-11,CSM-04,4.0,3,8758,80.0,10.0,1.0,4.0,94.4,85.3,90.9,80.9,0.0,0.0,0.0
+PROJ-0859,CUST-0803,Mid-Market,Starter,2025-08-10,2025-10-23,2025-10-02,Live,Hypercare,74,53.0,-21.0,1.0,No material blocker,0,IS-07,CSM-02,5.7,4,35525,75.8,23.0,2.0,6.0,78.6,67.0,71.1,73.2,,,
+PROJ-0860,CUST-0373,Enterprise,Enterprise,2024-04-27,2024-09-02,2024-10-22,Live,Hypercare,128,178.0,50.0,0.0,Customer resource availability,3,IS-08,CSM-10,5.7,10,171903,79.2,18.0,2.0,9.0,92.3,44.6,53.1,50.8,1.0,0.0,0.0
+PROJ-0861,CUST-0153,SMB,Starter,2024-12-26,2025-02-06,2025-01-27,Live,Hypercare,42,32.0,-10.0,1.0,No material blocker,0,IS-09,CSM-03,2.7,0,6019,77.2,9.0,0.0,3.0,67.0,57.1,67.6,61.4,,,
+PROJ-0862,CUST-0234,Enterprise,Enterprise,2024-12-10,2025-04-17,2025-08-16,Live,Hypercare,128,249.0,121.0,0.0,Integration / API dependency,4,IS-08,CSM-06,8.6,7,1678931,96.7,31.0,2.0,8.0,83.8,53.5,62.1,58.6,,,
+PROJ-0863,CUST-0139,SMB,Starter,2024-01-31,2024-03-13,2024-03-27,Live,Hypercare,42,56.0,14.0,0.0,Customer resource availability,2,IS-01,CSM-08,4.0,0,6653,60.7,16.0,1.0,3.0,75.9,69.0,76.1,69.9,0.0,0.0,0.0
+PROJ-0864,CUST-0385,Enterprise,Enterprise,2025-08-16,2025-12-22,,In Progress,Go-Live,128,,,,Security / compliance review,1,IS-07,CSM-10,7.6,14,96668,77.6,28.0,1.0,9.0,100.0,,,,,,
+PROJ-0865,CUST-0792,Mid-Market,Professional,2024-03-10,2024-05-23,2024-06-07,Live,Hypercare,74,89.0,15.0,0.0,Scope change,1,IS-07,CSM-02,6.1,5,84777,79.6,14.0,0.0,4.0,81.5,78.0,83.5,78.9,0.0,1.0,38706.32
+PROJ-0866,CUST-0241,Enterprise,Professional,2025-02-21,2025-06-29,2025-05-24,Live,Hypercare,128,92.0,-36.0,1.0,No material blocker,0,IS-14,CSM-08,7.6,9,144942,76.3,34.0,2.0,8.0,87.6,68.0,74.3,68.7,,,
+PROJ-0867,CUST-0468,Enterprise,Professional,2024-05-30,2024-10-05,2025-01-15,Live,Hypercare,128,230.0,102.0,0.0,Customer data quality,6,IS-01,CSM-06,10.0,7,547668,78.8,25.0,2.0,9.0,65.8,53.8,59.0,47.0,,,
+PROJ-0868,CUST-0163,Mid-Market,Professional,2024-09-18,2024-12-01,2024-12-22,Live,Hypercare,74,95.0,21.0,0.0,Scope change,1,IS-09,CSM-10,5.1,4,123468,57.3,14.0,1.0,6.0,77.6,65.0,72.5,68.1,0.0,1.0,20412.29
+PROJ-0869,CUST-0026,Mid-Market,Professional,2025-06-15,2025-08-28,2025-09-30,Live,Hypercare,74,107.0,33.0,0.0,Customer data quality,3,IS-13,CSM-07,5.4,4,48344,40.3,23.0,3.0,5.0,70.6,62.0,66.2,53.7,,,
+PROJ-0870,CUST-0065,Enterprise,Professional,2025-08-09,2025-12-15,,In Progress,Training,128,,,,Integration / API dependency,1,IS-02,CSM-09,8.1,5,249223,66.2,28.0,1.0,8.0,97.8,,,,,,
+PROJ-0871,CUST-0628,Mid-Market,Enterprise,2025-06-24,2025-09-06,2025-10-14,Live,Hypercare,74,112.0,38.0,0.0,Scope change,3,IS-11,CSM-10,5.7,4,33252,59.6,21.0,0.0,5.0,81.6,62.4,,,,,
+PROJ-0872,CUST-0162,Mid-Market,Enterprise,2025-07-22,2025-10-04,2025-09-30,Live,Hypercare,74,70.0,-4.0,1.0,No material blocker,0,IS-09,CSM-03,5.8,2,94990,75.7,15.0,3.0,6.0,84.7,86.1,90.1,99.7,,,
+PROJ-0873,CUST-0818,SMB,Professional,2024-11-05,2024-12-17,2024-12-22,Live,Hypercare,42,47.0,5.0,0.0,Vendor capacity,1,IS-02,CSM-04,1.5,4,3279,71.7,17.0,3.0,3.0,73.2,65.6,70.8,67.3,0.0,0.0,0.0
+PROJ-0874,CUST-0418,SMB,Professional,2024-02-07,2024-03-20,2024-04-21,Live,Hypercare,42,74.0,32.0,0.0,Scope change,3,IS-01,CSM-04,5.2,1,12545,99.0,20.0,3.0,4.0,78.5,67.0,72.7,67.1,0.0,1.0,6092.99
+PROJ-0875,CUST-0647,SMB,Starter,2025-04-23,2025-06-04,2025-07-24,Live,Hypercare,42,92.0,50.0,0.0,Customer resource availability,5,IS-03,CSM-07,1.3,0,35208,48.6,10.0,1.0,4.0,93.1,38.0,44.1,41.2,,,
+PROJ-0876,CUST-0307,SMB,Professional,2024-09-22,2024-11-03,2024-10-24,Live,Hypercare,42,32.0,-10.0,1.0,No material blocker,0,IS-01,CSM-06,4.0,1,65025,70.5,3.0,0.0,2.0,72.8,80.5,87.2,94.1,0.0,0.0,0.0
+PROJ-0877,CUST-0449,Mid-Market,Professional,2024-04-10,2024-06-23,2024-05-24,Live,Hypercare,74,44.0,-30.0,1.0,No material blocker,0,IS-08,CSM-02,5.6,1,122204,95.6,17.0,0.0,6.0,83.2,76.4,80.7,69.1,0.0,0.0,0.0
+PROJ-0878,CUST-0070,Enterprise,Enterprise,2024-12-03,2025-04-10,2025-05-31,Live,Hypercare,128,179.0,51.0,0.0,Customer data quality,4,IS-07,CSM-09,8.0,4,131655,74.1,17.0,1.0,8.0,80.9,83.2,89.2,88.4,,,
+PROJ-0879,CUST-0308,Mid-Market,Professional,2025-09-23,2025-12-06,2025-12-23,In Hypercare,Hypercare,74,91.0,17.0,0.0,Integration / API dependency,1,IS-07,CSM-09,6.5,6,47549,88.8,19.0,2.0,4.0,52.0,,,,,,
+PROJ-0880,CUST-0358,SMB,Starter,2025-09-06,2025-10-18,2025-10-22,Live,Hypercare,42,46.0,4.0,0.0,Integration / API dependency,1,IS-12,CSM-09,3.8,0,16096,73.5,12.0,1.0,4.0,76.7,80.7,,,,,
+PROJ-0881,CUST-0139,SMB,Starter,2025-02-20,2025-04-03,2025-04-14,Live,Hypercare,42,53.0,11.0,0.0,Integration / API dependency,1,IS-02,CSM-07,4.0,3,5675,67.5,21.0,3.0,4.0,82.6,67.7,75.5,72.0,,,
+PROJ-0882,CUST-0448,Mid-Market,Professional,2024-02-21,2024-05-05,2024-05-23,Live,Hypercare,74,92.0,18.0,0.0,UAT defects / rework,1,IS-11,CSM-08,5.3,1,21045,61.8,8.0,2.0,6.0,77.5,85.8,90.6,96.5,0.0,1.0,16673.63
+PROJ-0883,CUST-0439,SMB,Starter,2025-09-16,2025-10-28,2025-10-25,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-07,CSM-02,1.0,2,7286,60.6,18.0,0.0,2.0,100.0,86.5,,,,,
+PROJ-0884,CUST-0331,SMB,Starter,2024-05-13,2024-06-24,2024-06-22,Live,Hypercare,42,40.0,-2.0,1.0,No material blocker,0,IS-01,CSM-05,2.5,0,2007,58.0,11.0,0.0,3.0,81.0,65.7,77.5,70.8,0.0,0.0,0.0
+PROJ-0885,CUST-0132,Mid-Market,Professional,2024-11-03,2025-01-16,2025-01-20,Live,Hypercare,74,78.0,4.0,0.0,Customer resource availability,1,IS-03,CSM-05,5.1,2,89452,81.1,16.0,3.0,5.0,79.6,62.6,74.3,71.4,,,
+PROJ-0886,CUST-0081,Mid-Market,Enterprise,2025-03-21,2025-06-03,,Cancelled,Training,74,,,,No material blocker,0,IS-08,CSM-04,4.3,2,45277,78.6,6.0,0.0,4.0,66.5,,,,,,
+PROJ-0887,CUST-0018,Mid-Market,Professional,2025-01-31,2025-04-15,,Cancelled,Discovery,74,,,,No material blocker,0,IS-03,CSM-04,7.7,5,124466,95.2,,,,,,,,,,
+PROJ-0888,CUST-0730,SMB,Starter,2025-01-11,2025-02-22,2025-02-18,Live,Hypercare,42,38.0,-4.0,1.0,No material blocker,0,IS-13,CSM-05,3.7,0,4560,56.2,11.0,0.0,2.0,58.2,52.1,61.4,63.0,,,
+PROJ-0889,CUST-0734,Enterprise,Enterprise,2025-04-27,2025-09-02,2025-09-30,Live,Hypercare,128,156.0,28.0,0.0,Scope change,2,IS-10,CSM-10,8.2,6,314753,68.3,21.0,1.0,8.0,62.7,68.0,80.0,83.1,,,
+PROJ-0890,CUST-0584,Mid-Market,Enterprise,2024-06-27,2024-09-09,2024-11-01,Live,Hypercare,74,127.0,53.0,0.0,Scope change,3,IS-02,CSM-08,7.4,2,24884,60.5,15.0,0.0,5.0,80.2,51.6,63.4,53.7,0.0,0.0,0.0
+PROJ-0891,CUST-0421,Enterprise,Enterprise,2024-01-03,2024-05-10,2024-07-26,Live,Hypercare,128,205.0,77.0,0.0,Scope change,4,IS-12,CSM-10,8.2,7,126288,68.4,19.0,3.0,7.0,100.0,95.9,98.0,91.7,0.0,0.0,0.0
+PROJ-0892,CUST-0773,SMB,Starter,2025-02-04,2025-03-18,2025-03-29,Live,Hypercare,42,53.0,11.0,0.0,No material blocker,0,IS-03,CSM-07,3.8,1,804,48.2,20.0,0.0,3.0,100.0,68.8,77.5,68.2,,,
+PROJ-0893,CUST-0663,Enterprise,Enterprise,2024-08-29,2025-01-04,,Cancelled,Discovery,128,,,,No material blocker,0,IS-14,CSM-03,6.9,10,260311,75.6,,,,,,,,,,
+PROJ-0894,CUST-0683,Mid-Market,Professional,2025-09-09,2025-11-22,2025-12-02,Live,Hypercare,74,84.0,10.0,0.0,Customer resource availability,2,IS-09,CSM-01,4.2,5,43503,92.2,21.0,3.0,4.0,67.8,,,,,,
+PROJ-0895,CUST-0410,Mid-Market,Starter,2024-03-19,2024-06-01,2024-06-22,Live,Hypercare,74,95.0,21.0,0.0,Customer data quality,1,IS-07,CSM-07,6.2,5,65575,75.2,23.0,0.0,5.0,70.7,66.4,72.6,68.0,0.0,0.0,0.0
+PROJ-0896,CUST-0095,SMB,Starter,2024-12-29,2025-02-09,2025-02-05,Live,Hypercare,42,38.0,-4.0,1.0,No material blocker,0,IS-09,CSM-09,1.3,1,23505,57.5,7.0,1.0,2.0,76.5,60.7,66.6,69.8,,,
+PROJ-0897,CUST-0532,SMB,Professional,2024-05-09,2024-06-20,2024-06-17,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-09,CSM-07,1.5,1,5049,42.2,15.0,0.0,3.0,71.7,77.8,88.2,88.5,0.0,0.0,0.0
+PROJ-0898,CUST-0054,SMB,Professional,2024-10-24,2024-12-05,2025-01-04,Live,Hypercare,42,72.0,30.0,0.0,Customer resource availability,4,IS-01,CSM-10,3.7,2,4728,43.4,17.0,1.0,2.0,81.7,46.4,53.1,44.6,,,
+PROJ-0899,CUST-0332,SMB,Starter,2025-02-05,2025-03-19,2025-03-22,Live,Hypercare,42,45.0,3.0,0.0,No material blocker,0,IS-03,CSM-01,3.2,0,5033,99.0,11.0,0.0,4.0,86.7,55.8,60.9,58.8,,,
+PROJ-0900,CUST-0175,SMB,Enterprise,2024-04-13,2024-05-25,2024-06-02,Live,Hypercare,42,50.0,8.0,0.0,No material blocker,0,IS-07,CSM-10,6.7,2,11570,74.0,16.0,3.0,3.0,91.1,73.7,83.2,82.0,0.0,0.0,0.0
+PROJ-0901,CUST-0576,Mid-Market,Professional,2024-05-14,2024-07-27,2024-09-10,Live,Hypercare,74,119.0,45.0,0.0,Integration / API dependency,4,IS-13,CSM-01,2.7,4,52238,70.2,10.0,0.0,5.0,80.2,76.9,81.6,76.8,0.0,0.0,0.0
+PROJ-0902,CUST-0002,SMB,Professional,2024-12-22,2025-02-02,2025-02-10,Live,Hypercare,42,50.0,8.0,0.0,Scope change,1,IS-12,CSM-02,3.5,1,8772,53.5,12.0,0.0,4.0,98.0,82.7,91.5,98.2,,,
+PROJ-0903,CUST-0244,Mid-Market,Starter,2025-05-04,2025-07-17,2025-07-21,Live,Hypercare,74,78.0,4.0,0.0,UAT defects / rework,1,IS-10,CSM-06,6.9,3,13589,64.1,19.0,0.0,4.0,87.6,78.6,82.6,83.6,,,
+PROJ-0904,CUST-0656,SMB,Starter,2025-06-05,2025-07-17,2025-07-05,Live,Hypercare,42,30.0,-12.0,1.0,No material blocker,0,IS-07,CSM-05,2.7,0,8483,42.0,15.0,0.0,2.0,66.6,80.1,86.0,78.1,,,
+PROJ-0905,CUST-0774,Enterprise,Enterprise,2025-05-06,2025-09-11,2025-08-24,Live,Hypercare,128,110.0,-18.0,1.0,No material blocker,0,IS-10,CSM-10,8.3,10,228310,92.3,31.0,1.0,8.0,82.2,72.8,81.0,93.5,,,
+PROJ-0906,CUST-0269,SMB,Professional,2025-09-20,2025-11-01,2025-10-14,Live,Hypercare,42,24.0,-18.0,1.0,No material blocker,0,IS-02,CSM-09,3.6,1,7654,55.7,14.0,1.0,3.0,82.5,90.3,,,,,
+PROJ-0907,CUST-0333,SMB,Enterprise,2024-06-09,2024-07-21,2024-07-12,Live,Hypercare,42,33.0,-9.0,1.0,No material blocker,0,IS-13,CSM-01,6.8,2,9734,81.9,13.0,1.0,3.0,100.0,92.6,98.0,100.0,0.0,0.0,0.0
+PROJ-0908,CUST-0608,Mid-Market,Professional,2025-07-07,2025-09-19,2025-09-28,Live,Hypercare,74,83.0,9.0,0.0,Scope change,1,IS-13,CSM-01,3.2,0,273664,73.3,19.0,3.0,6.0,81.7,71.4,79.1,74.2,,,
+PROJ-0909,CUST-0347,Mid-Market,Enterprise,2025-07-02,2025-09-14,2025-09-27,Live,Hypercare,74,87.0,13.0,0.0,Customer data quality,1,IS-07,CSM-08,6.3,8,12691,75.9,23.0,0.0,4.0,85.2,66.3,70.4,74.8,,,
+PROJ-0910,CUST-0737,Enterprise,Professional,2024-09-10,2025-01-16,2025-02-03,Live,Hypercare,128,146.0,18.0,0.0,Integration / API dependency,2,IS-08,CSM-09,9.7,9,689899,34.6,41.0,3.0,7.0,69.7,60.4,67.2,74.8,,,
+PROJ-0911,CUST-0042,Enterprise,Enterprise,2024-10-22,2025-02-27,,Cancelled,Training,128,,,,Vendor capacity,2,IS-02,CSM-05,5.8,7,694735,55.1,28.0,2.0,7.0,65.9,,,,,,
+PROJ-0912,CUST-0778,Mid-Market,Professional,2024-01-11,2024-03-25,2024-06-26,Live,Hypercare,74,167.0,93.0,0.0,Customer data quality,7,IS-13,CSM-01,7.0,2,21865,63.6,15.0,1.0,6.0,79.9,48.6,53.1,54.8,1.0,0.0,0.0
+PROJ-0913,CUST-0234,Enterprise,Enterprise,2025-09-21,2026-01-27,,In Progress,UAT,128,,,,Scope change,1,IS-09,CSM-10,9.9,10,152400,65.6,29.0,3.0,,,,,,,,
+PROJ-0914,CUST-0091,Enterprise,Enterprise,2024-11-14,2025-03-22,2025-04-17,Live,Hypercare,128,154.0,26.0,0.0,Scope change,1,IS-07,CSM-06,7.4,8,666130,67.2,23.0,2.0,9.0,59.3,72.2,78.1,64.5,,,
+PROJ-0915,CUST-0124,SMB,Professional,2025-06-08,2025-07-20,2025-07-17,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-11,CSM-05,1.5,2,130093,65.0,8.0,0.0,3.0,90.0,77.2,82.8,73.6,,,
+PROJ-0916,CUST-0784,SMB,Starter,2025-09-27,2025-11-08,2025-11-11,Live,Hypercare,42,45.0,3.0,0.0,No material blocker,0,IS-09,CSM-04,2.8,3,22356,57.4,18.0,0.0,4.0,89.7,71.7,,,,,
+PROJ-0917,CUST-0528,Mid-Market,Professional,2025-08-27,2025-11-09,2025-11-08,Live,Hypercare,74,73.0,-1.0,1.0,No material blocker,0,IS-09,CSM-03,6.3,1,18893,66.9,10.0,1.0,4.0,79.5,70.1,,,,,
+PROJ-0918,CUST-0483,Enterprise,Enterprise,2025-03-29,2025-08-04,2025-08-22,Live,Hypercare,128,146.0,18.0,0.0,Training attendance / scheduling,1,IS-01,CSM-10,10.0,10,255796,75.2,33.0,0.0,8.0,76.6,73.4,83.9,87.7,,,
+PROJ-0919,CUST-0400,SMB,Starter,2024-07-10,2024-08-21,2024-08-09,Live,Hypercare,42,30.0,-12.0,1.0,No material blocker,0,IS-14,CSM-08,4.0,1,36594,76.8,9.0,2.0,3.0,65.0,43.2,53.9,57.9,0.0,0.0,0.0
+PROJ-0920,CUST-0259,SMB,Starter,2025-09-14,2025-10-26,2025-11-13,Live,Hypercare,42,60.0,18.0,0.0,Integration / API dependency,2,IS-07,CSM-04,5.4,0,5214,61.3,6.0,0.0,3.0,98.7,68.5,,,,,
+PROJ-0921,CUST-0162,Mid-Market,Enterprise,2024-12-18,2025-03-02,2025-07-05,Live,Hypercare,74,199.0,125.0,0.0,Scope change,7,IS-03,CSM-04,5.0,6,123026,76.1,18.0,0.0,4.0,79.4,31.0,39.3,32.9,,,
+PROJ-0922,CUST-0793,Mid-Market,Professional,2024-08-13,2024-10-26,2024-10-25,Live,Hypercare,74,73.0,-1.0,1.0,No material blocker,0,IS-05,CSM-03,6.4,3,64149,67.9,19.0,1.0,4.0,93.4,81.9,86.2,96.3,0.0,0.0,0.0
+PROJ-0923,CUST-0557,Mid-Market,Professional,2024-09-15,2024-11-28,2024-11-11,Live,Hypercare,74,57.0,-17.0,1.0,No material blocker,0,IS-09,CSM-01,2.8,2,13330,65.6,11.0,1.0,4.0,69.7,62.1,69.1,66.5,0.0,0.0,0.0
+PROJ-0924,CUST-0602,Mid-Market,Professional,2024-08-03,2024-10-16,2024-11-06,Live,Hypercare,74,95.0,21.0,0.0,UAT defects / rework,2,IS-01,CSM-09,8.6,7,84279,91.3,23.0,1.0,5.0,65.3,57.7,62.3,49.1,0.0,0.0,0.0
+PROJ-0925,CUST-0587,Mid-Market,Enterprise,2024-02-14,2024-04-28,2024-07-02,Live,Hypercare,74,139.0,65.0,0.0,Integration / API dependency,7,IS-05,CSM-08,5.3,5,182900,47.9,18.0,1.0,4.0,69.5,60.8,66.7,53.1,0.0,0.0,0.0
+PROJ-0926,CUST-0188,Enterprise,Professional,2024-06-20,2024-10-26,2025-03-13,Live,Hypercare,128,266.0,138.0,0.0,Integration / API dependency,4,IS-03,CSM-01,7.4,8,781532,94.9,19.0,0.0,8.0,73.1,47.4,51.4,47.8,,,
+PROJ-0927,CUST-0438,SMB,Starter,2025-04-05,2025-05-17,,Cancelled,Data Migration,42,,,,No material blocker,0,IS-03,CSM-06,1.0,2,2227,69.9,,,,,,,,,,
+PROJ-0928,CUST-0428,Mid-Market,Starter,2025-01-17,2025-04-01,2025-04-01,Live,Hypercare,74,74.0,0.0,1.0,No material blocker,0,IS-01,CSM-06,8.3,3,94829,94.8,23.0,1.0,5.0,87.8,77.8,89.6,81.9,,,
+PROJ-0929,CUST-0559,Enterprise,Enterprise,2025-08-13,2025-12-19,,In Progress,Data Migration,128,,,,Vendor capacity,3,IS-07,CSM-04,7.0,7,866913,66.6,,,,,,,,,,
+PROJ-0930,CUST-0164,Mid-Market,Professional,2025-02-23,2025-05-08,2025-06-02,Live,Hypercare,74,99.0,25.0,0.0,Training attendance / scheduling,2,IS-04,CSM-02,5.8,2,11645,51.7,22.0,1.0,4.0,69.5,52.4,63.0,63.9,,,
+PROJ-0931,CUST-0387,SMB,Starter,2024-09-06,2024-10-18,2024-10-15,Live,Hypercare,42,39.0,-3.0,1.0,No material blocker,0,IS-14,CSM-09,7.4,1,5281,56.7,22.0,1.0,2.0,71.5,80.9,88.4,100.0,0.0,1.0,12217.48
+PROJ-0932,CUST-0335,Mid-Market,Professional,2024-06-24,2024-09-06,2024-08-29,Live,Hypercare,74,66.0,-8.0,1.0,No material blocker,0,IS-04,CSM-04,5.5,2,19250,45.0,23.0,4.0,6.0,75.8,60.8,71.7,52.7,0.0,0.0,0.0
+PROJ-0933,CUST-0461,Mid-Market,Enterprise,2025-06-02,2025-08-15,2025-10-20,Live,Hypercare,74,140.0,66.0,0.0,Integration / API dependency,4,IS-05,CSM-10,7.9,7,157121,80.3,23.0,1.0,4.0,91.3,46.5,,,,,
+PROJ-0934,CUST-0178,Mid-Market,Enterprise,2025-06-13,2025-08-26,2025-08-27,Live,Hypercare,74,75.0,1.0,0.0,No material blocker,0,IS-07,CSM-06,5.5,2,8076,44.8,19.0,3.0,6.0,93.0,80.2,90.2,91.2,,,
+PROJ-0935,CUST-0327,SMB,Starter,2025-02-18,2025-04-01,2025-04-05,Live,Hypercare,42,46.0,4.0,0.0,No material blocker,0,IS-05,CSM-05,1.8,1,5319,89.9,7.0,0.0,4.0,85.2,53.7,62.1,73.1,,,
+PROJ-0936,CUST-0023,Mid-Market,Professional,2024-05-05,2024-07-18,2024-07-31,Live,Hypercare,74,87.0,13.0,0.0,Vendor capacity,2,IS-03,CSM-10,4.7,5,37336,66.5,24.0,1.0,5.0,78.9,77.9,86.9,78.3,0.0,0.0,0.0
+PROJ-0937,CUST-0620,Mid-Market,Professional,2024-07-15,2024-09-27,2024-09-29,Live,Hypercare,74,76.0,2.0,0.0,Integration / API dependency,1,IS-04,CSM-09,4.6,0,88992,81.5,11.0,2.0,6.0,86.7,88.7,96.9,94.3,0.0,1.0,13905.59
+PROJ-0938,CUST-0016,Mid-Market,Professional,2025-03-22,2025-06-04,2025-05-31,Live,Hypercare,74,70.0,-4.0,1.0,Customer resource availability,1,IS-08,CSM-07,5.4,6,72150,73.1,24.0,1.0,4.0,69.1,77.3,86.3,74.4,,,
+PROJ-0939,CUST-0266,SMB,Professional,2024-10-10,2024-11-21,2024-11-17,Live,Hypercare,42,38.0,-4.0,1.0,Scope change,1,IS-02,CSM-05,3.7,2,8535,64.2,9.0,0.0,3.0,82.8,73.6,78.7,78.6,0.0,0.0,0.0
+PROJ-0940,CUST-0101,Mid-Market,Enterprise,2024-12-31,2025-03-15,2025-03-27,Live,Hypercare,74,86.0,12.0,0.0,Customer resource availability,1,IS-08,CSM-09,7.2,2,71312,74.1,17.0,2.0,4.0,88.1,78.7,84.2,69.2,,,
+PROJ-0941,CUST-0390,SMB,Starter,2025-08-17,2025-09-28,2025-10-10,Live,Hypercare,42,54.0,12.0,0.0,Customer resource availability,1,IS-13,CSM-06,3.6,1,6495,54.8,16.0,1.0,3.0,78.1,47.8,,,,,
+PROJ-0942,CUST-0120,SMB,Starter,2024-12-19,2025-01-30,2025-02-25,Live,Hypercare,42,68.0,26.0,0.0,Scope change,2,IS-13,CSM-07,6.4,2,8919,67.1,12.0,1.0,2.0,91.6,79.8,84.0,67.6,,,
+PROJ-0943,CUST-0041,SMB,Starter,2025-05-27,2025-07-08,2025-06-28,Live,Hypercare,42,32.0,-10.0,1.0,No material blocker,0,IS-01,CSM-08,3.0,2,2915,96.0,9.0,1.0,4.0,88.3,75.9,80.7,77.1,,,
+PROJ-0944,CUST-0058,Enterprise,Enterprise,2025-01-16,2025-05-24,2025-06-23,Live,Hypercare,128,158.0,30.0,0.0,Scope change,3,IS-05,CSM-05,6.1,7,375903,85.2,18.0,3.0,7.0,95.3,78.0,83.9,89.4,,,
+PROJ-0945,CUST-0332,SMB,Starter,2024-04-08,2024-05-20,2024-05-21,Live,Hypercare,42,43.0,1.0,0.0,No material blocker,0,IS-13,CSM-03,2.7,2,11193,67.0,12.0,2.0,4.0,73.5,65.0,70.1,70.6,1.0,0.0,0.0
+PROJ-0946,CUST-0401,SMB,Professional,2025-07-03,2025-08-14,2025-08-07,Live,Hypercare,42,35.0,-7.0,1.0,No material blocker,0,IS-04,CSM-05,4.4,4,7420,81.5,15.0,1.0,2.0,99.1,81.6,88.8,83.3,,,
+PROJ-0947,CUST-0515,Enterprise,Enterprise,2025-06-20,2025-10-26,2025-11-20,Live,Hypercare,128,153.0,25.0,0.0,Vendor capacity,1,IS-05,CSM-10,9.4,10,351254,67.4,30.0,0.0,9.0,77.9,64.3,,,,,
+PROJ-0948,CUST-0706,SMB,Starter,2024-06-27,2024-08-08,2024-08-03,Live,Hypercare,42,37.0,-5.0,1.0,No material blocker,0,IS-04,CSM-05,3.3,1,3192,76.7,6.0,0.0,2.0,80.4,82.5,90.6,77.3,0.0,0.0,0.0
+PROJ-0949,CUST-0535,SMB,Starter,2024-08-16,2024-09-27,2024-09-15,Live,Hypercare,42,30.0,-12.0,1.0,No material blocker,0,IS-08,CSM-01,3.2,3,5682,44.4,23.0,1.0,2.0,77.7,79.4,84.8,83.0,0.0,1.0,5704.18
+PROJ-0950,CUST-0599,Enterprise,Enterprise,2025-07-29,2025-12-04,,In Progress,UAT,128,,,,Customer data quality,3,IS-11,CSM-02,7.3,7,2059676,75.4,19.0,2.0,,,,,,,,
+PROJ-0951,CUST-0665,SMB,Starter,2025-05-29,2025-07-10,2025-07-15,Live,Hypercare,42,47.0,5.0,0.0,Customer resource availability,1,IS-08,CSM-05,4.4,3,2293,49.5,29.0,1.0,4.0,99.0,68.3,78.3,74.0,,,
+PROJ-0952,CUST-0335,Mid-Market,Professional,2025-01-03,2025-03-18,2025-03-28,Live,Hypercare,74,84.0,10.0,0.0,Customer resource availability,1,IS-01,CSM-03,6.1,4,88031,60.5,17.0,3.0,4.0,80.7,66.9,76.7,82.7,,,
+PROJ-0953,CUST-0068,Enterprise,Enterprise,2024-03-07,2024-07-13,2024-09-21,Live,Hypercare,128,198.0,70.0,0.0,Vendor capacity,4,IS-08,CSM-05,5.4,6,138119,73.6,23.0,3.0,7.0,80.3,54.7,59.9,36.3,0.0,0.0,0.0
+PROJ-0954,CUST-0074,SMB,Starter,2025-05-20,2025-07-01,2025-07-26,Live,Hypercare,42,67.0,25.0,0.0,Customer resource availability,2,IS-11,CSM-03,3.1,3,5473,58.8,17.0,1.0,3.0,67.6,58.5,62.5,52.5,,,
+PROJ-0955,CUST-0159,SMB,Professional,2024-11-09,2024-12-21,2024-12-16,Live,Hypercare,42,37.0,-5.0,1.0,No material blocker,0,IS-09,CSM-05,3.0,2,8560,95.1,10.0,1.0,4.0,100.0,64.1,74.1,67.8,0.0,1.0,4473.85
+PROJ-0956,CUST-0716,Mid-Market,Professional,2024-04-02,2024-06-15,2024-08-03,Live,Hypercare,74,123.0,49.0,0.0,Security / compliance review,3,IS-13,CSM-10,8.5,4,54914,71.4,16.0,0.0,4.0,89.0,46.2,57.9,48.1,0.0,1.0,12825.6
+PROJ-0957,CUST-0215,Mid-Market,Professional,2025-04-12,2025-06-25,2025-06-12,Live,Hypercare,74,61.0,-13.0,1.0,No material blocker,0,IS-14,CSM-09,4.1,2,70464,88.1,11.0,2.0,4.0,100.0,80.7,86.8,78.1,,,
+PROJ-0958,CUST-0414,Mid-Market,Professional,2025-05-05,2025-07-18,2025-07-15,Live,Hypercare,74,71.0,-3.0,1.0,No material blocker,0,IS-04,CSM-08,3.6,4,140491,71.7,14.0,2.0,6.0,58.1,74.6,82.1,66.6,,,
+PROJ-0959,CUST-0807,Mid-Market,Professional,2025-03-26,2025-06-08,2025-06-30,Live,Hypercare,74,96.0,22.0,0.0,UAT defects / rework,2,IS-02,CSM-02,6.7,5,17280,61.9,24.0,1.0,5.0,91.7,59.1,63.9,72.3,,,
+PROJ-0960,CUST-0194,SMB,Professional,2025-03-20,2025-05-01,2025-05-22,Live,Hypercare,42,63.0,21.0,0.0,Vendor capacity,1,IS-09,CSM-07,3.9,1,9928,53.5,24.0,0.0,4.0,87.3,63.0,71.3,65.2,,,

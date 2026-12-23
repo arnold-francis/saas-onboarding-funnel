@@ -1,0 +1,1253 @@
+blocker_id,project_id,stage,delay_reason,owner_type,delay_days_attributed,resolved_flag
+BLK-00001,PROJ-0001,Data Migration,Customer data quality,Customer,18,1
+BLK-00002,PROJ-0001,Training,Training attendance / scheduling,Customer,5,1
+BLK-00003,PROJ-0002,Data Migration,Customer data quality,Customer,18,1
+BLK-00004,PROJ-0003,Configuration,Vendor capacity,Vendor,14,1
+BLK-00005,PROJ-0003,Data Migration,Integration / API dependency,Third party,18,1
+BLK-00006,PROJ-0004,Configuration,Integration / API dependency,Third party,8,1
+BLK-00007,PROJ-0007,Data Migration,Customer data quality,Customer,14,1
+BLK-00008,PROJ-0007,UAT,Scope change,Shared,10,1
+BLK-00009,PROJ-0008,Kickoff,Vendor capacity,Vendor,6,1
+BLK-00010,PROJ-0008,Discovery,Security / compliance review,Shared,6,1
+BLK-00011,PROJ-0008,Configuration,Vendor capacity,Vendor,12,1
+BLK-00012,PROJ-0008,Data Migration,Customer data quality,Customer,5,1
+BLK-00013,PROJ-0008,UAT,UAT defects / rework,Shared,10,1
+BLK-00014,PROJ-0009,Kickoff,Customer resource availability,Customer,13,1
+BLK-00015,PROJ-0009,Discovery,Security / compliance review,Shared,28,1
+BLK-00016,PROJ-0009,Configuration,Vendor capacity,Vendor,123,1
+BLK-00017,PROJ-0010,Kickoff,Vendor capacity,Vendor,5,1
+BLK-00018,PROJ-0010,Discovery,Security / compliance review,Shared,26,1
+BLK-00019,PROJ-0010,Configuration,Integration / API dependency,Third party,11,1
+BLK-00020,PROJ-0010,Data Migration,Customer data quality,Customer,11,1
+BLK-00021,PROJ-0010,UAT,UAT defects / rework,Shared,21,1
+BLK-00022,PROJ-0011,Kickoff,Customer resource availability,Customer,13,1
+BLK-00023,PROJ-0011,Configuration,Integration / API dependency,Third party,17,1
+BLK-00024,PROJ-0011,Data Migration,Integration / API dependency,Third party,23,1
+BLK-00025,PROJ-0011,Go-Live,UAT defects / rework,Shared,8,1
+BLK-00026,PROJ-0014,Data Migration,Customer data quality,Customer,7,1
+BLK-00027,PROJ-0014,UAT,UAT defects / rework,Shared,13,1
+BLK-00028,PROJ-0016,Discovery,Security / compliance review,Shared,8,1
+BLK-00029,PROJ-0016,Training,Training attendance / scheduling,Customer,7,1
+BLK-00030,PROJ-0018,Configuration,Integration / API dependency,Third party,8,1
+BLK-00031,PROJ-0018,Data Migration,Customer data quality,Customer,27,1
+BLK-00032,PROJ-0020,UAT,UAT defects / rework,Shared,9,1
+BLK-00033,PROJ-0022,Data Migration,Customer data quality,Customer,9,1
+BLK-00034,PROJ-0022,Training,Customer resource availability,Customer,6,1
+BLK-00035,PROJ-0022,Go-Live,Security / compliance review,Shared,5,1
+BLK-00036,PROJ-0024,Configuration,Integration / API dependency,Third party,20,1
+BLK-00037,PROJ-0024,Data Migration,Customer data quality,Customer,15,1
+BLK-00038,PROJ-0025,UAT,UAT defects / rework,Shared,8,1
+BLK-00039,PROJ-0028,Data Migration,Customer data quality,Customer,25,1
+BLK-00040,PROJ-0028,Training,Training attendance / scheduling,Customer,5,1
+BLK-00041,PROJ-0029,UAT,UAT defects / rework,Shared,5,1
+BLK-00042,PROJ-0029,Training,Training attendance / scheduling,Customer,5,1
+BLK-00043,PROJ-0030,Kickoff,Customer resource availability,Customer,11,1
+BLK-00044,PROJ-0030,Discovery,Customer resource availability,Customer,18,1
+BLK-00045,PROJ-0030,Configuration,Integration / API dependency,Third party,12,1
+BLK-00046,PROJ-0030,UAT,UAT defects / rework,Shared,13,1
+BLK-00047,PROJ-0030,Training,Training attendance / scheduling,Customer,10,1
+BLK-00048,PROJ-0033,Configuration,Integration / API dependency,Third party,7,1
+BLK-00049,PROJ-0033,Data Migration,Customer data quality,Customer,10,1
+BLK-00050,PROJ-0033,UAT,UAT defects / rework,Shared,14,1
+BLK-00051,PROJ-0036,UAT,UAT defects / rework,Shared,7,1
+BLK-00052,PROJ-0040,Discovery,Scope change,Shared,16,1
+BLK-00053,PROJ-0040,Configuration,Integration / API dependency,Third party,11,1
+BLK-00054,PROJ-0040,Data Migration,Integration / API dependency,Third party,32,1
+BLK-00055,PROJ-0040,UAT,Customer resource availability,Customer,8,1
+BLK-00056,PROJ-0040,Training,Customer resource availability,Customer,5,1
+BLK-00057,PROJ-0040,Go-Live,Integration / API dependency,Third party,5,1
+BLK-00058,PROJ-0042,Kickoff,Vendor capacity,Vendor,6,1
+BLK-00059,PROJ-0042,Discovery,Scope change,Shared,21,1
+BLK-00060,PROJ-0042,Configuration,Scope change,Shared,57,1
+BLK-00061,PROJ-0042,Data Migration,Integration / API dependency,Third party,51,1
+BLK-00062,PROJ-0042,UAT,Scope change,Shared,10,1
+BLK-00063,PROJ-0043,Data Migration,Customer data quality,Customer,13,1
+BLK-00064,PROJ-0043,UAT,UAT defects / rework,Shared,6,1
+BLK-00065,PROJ-0044,Discovery,Customer resource availability,Customer,27,1
+BLK-00066,PROJ-0044,Configuration,Integration / API dependency,Third party,32,1
+BLK-00067,PROJ-0044,Data Migration,Customer data quality,Customer,21,1
+BLK-00068,PROJ-0044,UAT,Customer resource availability,Customer,6,1
+BLK-00069,PROJ-0044,Training,Training attendance / scheduling,Customer,8,1
+BLK-00070,PROJ-0045,Configuration,Scope change,Shared,12,1
+BLK-00071,PROJ-0045,Data Migration,Customer data quality,Customer,5,1
+BLK-00072,PROJ-0047,Data Migration,Customer data quality,Customer,8,1
+BLK-00073,PROJ-0047,UAT,UAT defects / rework,Shared,8,1
+BLK-00074,PROJ-0048,UAT,UAT defects / rework,Shared,16,1
+BLK-00075,PROJ-0049,UAT,Customer resource availability,Customer,11,1
+BLK-00076,PROJ-0052,Configuration,Integration / API dependency,Third party,10,1
+BLK-00077,PROJ-0052,Data Migration,Customer data quality,Customer,8,1
+BLK-00078,PROJ-0052,UAT,Customer resource availability,Customer,5,1
+BLK-00079,PROJ-0053,Discovery,Security / compliance review,Shared,14,1
+BLK-00080,PROJ-0056,Data Migration,Integration / API dependency,Third party,5,1
+BLK-00081,PROJ-0057,Data Migration,Customer data quality,Customer,15,1
+BLK-00082,PROJ-0057,UAT,Customer resource availability,Customer,6,1
+BLK-00083,PROJ-0058,Discovery,Scope change,Shared,6,1
+BLK-00084,PROJ-0060,Discovery,Customer resource availability,Customer,7,1
+BLK-00085,PROJ-0060,Data Migration,Customer data quality,Customer,5,1
+BLK-00086,PROJ-0060,UAT,Scope change,Shared,6,1
+BLK-00087,PROJ-0060,Training,Customer resource availability,Customer,6,1
+BLK-00088,PROJ-0061,Configuration,Vendor capacity,Vendor,5,1
+BLK-00089,PROJ-0062,Discovery,Customer resource availability,Customer,7,1
+BLK-00090,PROJ-0064,Configuration,Integration / API dependency,Third party,35,1
+BLK-00091,PROJ-0064,Data Migration,Customer data quality,Customer,14,1
+BLK-00092,PROJ-0064,Training,Training attendance / scheduling,Customer,5,1
+BLK-00093,PROJ-0067,Configuration,Scope change,Shared,8,1
+BLK-00094,PROJ-0067,Data Migration,Customer data quality,Customer,11,1
+BLK-00095,PROJ-0067,UAT,Customer resource availability,Customer,5,1
+BLK-00096,PROJ-0070,Data Migration,Customer resource availability,Customer,8,1
+BLK-00097,PROJ-0071,Discovery,Customer resource availability,Customer,5,1
+BLK-00098,PROJ-0071,Configuration,Scope change,Shared,10,1
+BLK-00099,PROJ-0071,Data Migration,Integration / API dependency,Third party,6,1
+BLK-00100,PROJ-0071,UAT,UAT defects / rework,Shared,10,1
+BLK-00101,PROJ-0071,Training,Training attendance / scheduling,Customer,8,1
+BLK-00102,PROJ-0072,UAT,Customer resource availability,Customer,5,1
+BLK-00103,PROJ-0074,Training,Customer resource availability,Customer,6,1
+BLK-00104,PROJ-0075,Training,Training attendance / scheduling,Customer,10,1
+BLK-00105,PROJ-0076,Configuration,Scope change,Shared,16,1
+BLK-00106,PROJ-0076,Data Migration,Customer data quality,Customer,14,1
+BLK-00107,PROJ-0076,UAT,Customer resource availability,Customer,9,1
+BLK-00108,PROJ-0076,Training,Training attendance / scheduling,Customer,6,1
+BLK-00109,PROJ-0077,UAT,Scope change,Shared,5,1
+BLK-00110,PROJ-0080,UAT,UAT defects / rework,Shared,5,1
+BLK-00111,PROJ-0081,Discovery,Customer resource availability,Customer,17,1
+BLK-00112,PROJ-0081,Training,Customer resource availability,Customer,20,1
+BLK-00113,PROJ-0083,Data Migration,Integration / API dependency,Third party,8,1
+BLK-00114,PROJ-0085,Discovery,Security / compliance review,Shared,6,1
+BLK-00115,PROJ-0085,UAT,Customer resource availability,Customer,5,1
+BLK-00116,PROJ-0085,Training,Customer resource availability,Customer,6,1
+BLK-00117,PROJ-0086,Discovery,Scope change,Shared,8,1
+BLK-00118,PROJ-0086,Configuration,Integration / API dependency,Third party,16,1
+BLK-00119,PROJ-0086,Data Migration,Customer data quality,Customer,20,1
+BLK-00120,PROJ-0087,Configuration,Scope change,Shared,12,1
+BLK-00121,PROJ-0090,UAT,UAT defects / rework,Shared,13,1
+BLK-00122,PROJ-0094,Discovery,Security / compliance review,Shared,5,1
+BLK-00123,PROJ-0094,Configuration,Vendor capacity,Vendor,12,1
+BLK-00124,PROJ-0094,Data Migration,Customer data quality,Customer,5,1
+BLK-00125,PROJ-0095,Configuration,Scope change,Shared,18,1
+BLK-00126,PROJ-0095,Data Migration,Customer data quality,Customer,8,1
+BLK-00127,PROJ-0095,UAT,UAT defects / rework,Shared,15,1
+BLK-00128,PROJ-0095,Go-Live,Security / compliance review,Shared,5,1
+BLK-00129,PROJ-0096,Configuration,Scope change,Shared,9,1
+BLK-00130,PROJ-0097,Discovery,Customer resource availability,Customer,6,1
+BLK-00131,PROJ-0097,Data Migration,Customer data quality,Customer,5,1
+BLK-00132,PROJ-0099,Configuration,Scope change,Shared,11,1
+BLK-00133,PROJ-0099,Data Migration,Integration / API dependency,Third party,5,1
+BLK-00134,PROJ-0099,UAT,UAT defects / rework,Shared,6,1
+BLK-00135,PROJ-0100,Discovery,Scope change,Shared,16,1
+BLK-00136,PROJ-0100,Configuration,Integration / API dependency,Third party,17,1
+BLK-00137,PROJ-0102,Discovery,Customer resource availability,Customer,7,1
+BLK-00138,PROJ-0102,Configuration,Scope change,Shared,12,1
+BLK-00139,PROJ-0102,Training,Customer resource availability,Customer,8,1
+BLK-00140,PROJ-0103,UAT,Customer resource availability,Customer,6,1
+BLK-00141,PROJ-0104,Discovery,Customer resource availability,Customer,5,1
+BLK-00142,PROJ-0104,Configuration,Scope change,Shared,26,1
+BLK-00143,PROJ-0104,Data Migration,Customer data quality,Customer,7,1
+BLK-00144,PROJ-0104,UAT,Scope change,Shared,10,1
+BLK-00145,PROJ-0104,Training,Training attendance / scheduling,Customer,5,1
+BLK-00146,PROJ-0105,UAT,UAT defects / rework,Shared,10,1
+BLK-00147,PROJ-0106,UAT,Customer resource availability,Customer,12,1
+BLK-00148,PROJ-0107,Discovery,Customer resource availability,Customer,32,1
+BLK-00149,PROJ-0107,Configuration,Scope change,Shared,33,1
+BLK-00150,PROJ-0107,Data Migration,Customer resource availability,Customer,42,1
+BLK-00151,PROJ-0107,UAT,UAT defects / rework,Shared,25,1
+BLK-00152,PROJ-0107,Training,Customer resource availability,Customer,13,1
+BLK-00153,PROJ-0107,Go-Live,Security / compliance review,Shared,12,1
+BLK-00154,PROJ-0108,Configuration,Vendor capacity,Vendor,7,1
+BLK-00155,PROJ-0110,Discovery,Scope change,Shared,5,1
+BLK-00156,PROJ-0110,Configuration,Integration / API dependency,Third party,5,1
+BLK-00157,PROJ-0110,Data Migration,Customer data quality,Customer,7,1
+BLK-00158,PROJ-0110,UAT,UAT defects / rework,Shared,6,1
+BLK-00159,PROJ-0112,Discovery,Scope change,Shared,5,1
+BLK-00160,PROJ-0113,Data Migration,Customer data quality,Customer,22,1
+BLK-00161,PROJ-0114,Configuration,Scope change,Shared,8,1
+BLK-00162,PROJ-0115,Kickoff,Customer resource availability,Customer,5,1
+BLK-00163,PROJ-0115,Data Migration,Integration / API dependency,Third party,6,1
+BLK-00164,PROJ-0115,Training,Customer resource availability,Customer,11,1
+BLK-00165,PROJ-0118,Discovery,Scope change,Shared,21,1
+BLK-00166,PROJ-0118,Data Migration,Customer data quality,Customer,8,1
+BLK-00167,PROJ-0118,UAT,Customer resource availability,Customer,14,1
+BLK-00168,PROJ-0118,Training,Customer resource availability,Customer,7,1
+BLK-00169,PROJ-0119,UAT,UAT defects / rework,Shared,6,1
+BLK-00170,PROJ-0121,Discovery,Scope change,Shared,8,1
+BLK-00171,PROJ-0121,Configuration,Integration / API dependency,Third party,35,1
+BLK-00172,PROJ-0121,Training,Training attendance / scheduling,Customer,5,1
+BLK-00173,PROJ-0122,Discovery,Security / compliance review,Shared,6,1
+BLK-00174,PROJ-0122,Configuration,Scope change,Shared,8,1
+BLK-00175,PROJ-0122,UAT,UAT defects / rework,Shared,9,1
+BLK-00176,PROJ-0126,Configuration,Integration / API dependency,Third party,11,1
+BLK-00177,PROJ-0126,Data Migration,Customer data quality,Customer,12,1
+BLK-00178,PROJ-0127,Discovery,Scope change,Shared,6,1
+BLK-00179,PROJ-0127,Configuration,Vendor capacity,Vendor,15,1
+BLK-00180,PROJ-0127,Data Migration,Customer data quality,Customer,5,1
+BLK-00181,PROJ-0127,UAT,UAT defects / rework,Shared,5,1
+BLK-00182,PROJ-0127,Training,Training attendance / scheduling,Customer,5,1
+BLK-00183,PROJ-0128,Data Migration,Customer data quality,Customer,16,1
+BLK-00184,PROJ-0128,UAT,UAT defects / rework,Shared,5,1
+BLK-00185,PROJ-0130,Discovery,Scope change,Shared,9,1
+BLK-00186,PROJ-0130,Configuration,Integration / API dependency,Third party,19,1
+BLK-00187,PROJ-0130,Data Migration,Integration / API dependency,Third party,10,1
+BLK-00188,PROJ-0130,UAT,UAT defects / rework,Shared,15,1
+BLK-00189,PROJ-0130,Training,Training attendance / scheduling,Customer,6,1
+BLK-00190,PROJ-0130,Go-Live,Integration / API dependency,Third party,6,1
+BLK-00191,PROJ-0131,Discovery,Security / compliance review,Shared,26,1
+BLK-00192,PROJ-0131,Configuration,Vendor capacity,Vendor,30,1
+BLK-00193,PROJ-0131,Data Migration,Customer resource availability,Customer,48,1
+BLK-00194,PROJ-0131,Training,Training attendance / scheduling,Customer,11,1
+BLK-00195,PROJ-0131,Go-Live,Security / compliance review,Shared,12,1
+BLK-00196,PROJ-0135,Configuration,Vendor capacity,Vendor,12,1
+BLK-00197,PROJ-0135,Data Migration,Integration / API dependency,Third party,11,1
+BLK-00198,PROJ-0137,Kickoff,Security / compliance review,Shared,8,1
+BLK-00199,PROJ-0137,Discovery,Security / compliance review,Shared,17,1
+BLK-00200,PROJ-0137,Configuration,Scope change,Shared,43,1
+BLK-00201,PROJ-0137,Data Migration,Customer data quality,Customer,26,1
+BLK-00202,PROJ-0137,UAT,UAT defects / rework,Shared,13,1
+BLK-00203,PROJ-0137,Training,Customer resource availability,Customer,12,1
+BLK-00204,PROJ-0137,Go-Live,Integration / API dependency,Third party,8,1
+BLK-00205,PROJ-0138,Data Migration,Customer resource availability,Customer,22,1
+BLK-00206,PROJ-0138,UAT,Scope change,Shared,31,1
+BLK-00207,PROJ-0139,Kickoff,Security / compliance review,Shared,12,1
+BLK-00208,PROJ-0139,Discovery,Customer resource availability,Customer,33,1
+BLK-00209,PROJ-0139,Configuration,Scope change,Shared,50,1
+BLK-00210,PROJ-0139,Data Migration,Customer data quality,Customer,34,1
+BLK-00211,PROJ-0139,UAT,Customer resource availability,Customer,16,1
+BLK-00212,PROJ-0139,Go-Live,Integration / API dependency,Third party,11,1
+BLK-00213,PROJ-0144,Configuration,Vendor capacity,Vendor,8,1
+BLK-00214,PROJ-0145,Data Migration,Customer data quality,Customer,23,1
+BLK-00215,PROJ-0145,Training,Customer resource availability,Customer,10,1
+BLK-00216,PROJ-0147,Data Migration,Customer data quality,Customer,5,1
+BLK-00217,PROJ-0148,Data Migration,Customer data quality,Customer,6,1
+BLK-00218,PROJ-0149,Data Migration,Customer data quality,Customer,13,1
+BLK-00219,PROJ-0149,UAT,Customer resource availability,Customer,8,1
+BLK-00220,PROJ-0152,Discovery,Scope change,Shared,5,1
+BLK-00221,PROJ-0152,Configuration,Vendor capacity,Vendor,13,1
+BLK-00222,PROJ-0152,Data Migration,Integration / API dependency,Third party,12,1
+BLK-00223,PROJ-0153,Discovery,Security / compliance review,Shared,7,1
+BLK-00224,PROJ-0154,Kickoff,Customer resource availability,Customer,10,1
+BLK-00225,PROJ-0154,Discovery,Customer resource availability,Customer,16,1
+BLK-00226,PROJ-0154,Data Migration,Customer data quality,Customer,13,1
+BLK-00227,PROJ-0154,UAT,UAT defects / rework,Shared,10,1
+BLK-00228,PROJ-0154,Go-Live,Security / compliance review,Shared,6,1
+BLK-00229,PROJ-0155,Discovery,Security / compliance review,Shared,15,1
+BLK-00230,PROJ-0155,Configuration,Integration / API dependency,Third party,22,1
+BLK-00231,PROJ-0155,Data Migration,Customer data quality,Customer,10,1
+BLK-00232,PROJ-0155,UAT,Customer resource availability,Customer,16,1
+BLK-00233,PROJ-0155,Go-Live,Integration / API dependency,Third party,8,1
+BLK-00234,PROJ-0159,Data Migration,Customer data quality,Customer,8,1
+BLK-00235,PROJ-0159,UAT,UAT defects / rework,Shared,11,1
+BLK-00236,PROJ-0160,Discovery,Scope change,Shared,11,1
+BLK-00237,PROJ-0160,Configuration,Integration / API dependency,Third party,18,1
+BLK-00238,PROJ-0160,Data Migration,Customer resource availability,Customer,12,1
+BLK-00239,PROJ-0160,UAT,UAT defects / rework,Shared,8,1
+BLK-00240,PROJ-0160,Training,Training attendance / scheduling,Customer,5,1
+BLK-00241,PROJ-0161,Discovery,Scope change,Shared,8,1
+BLK-00242,PROJ-0161,Configuration,Scope change,Shared,6,1
+BLK-00243,PROJ-0163,Discovery,Security / compliance review,Shared,10,1
+BLK-00244,PROJ-0163,Configuration,Integration / API dependency,Third party,22,1
+BLK-00245,PROJ-0163,Training,Training attendance / scheduling,Customer,30,1
+BLK-00246,PROJ-0163,Go-Live,UAT defects / rework,Shared,5,1
+BLK-00247,PROJ-0164,UAT,Scope change,Shared,5,1
+BLK-00248,PROJ-0165,Kickoff,Vendor capacity,Vendor,6,1
+BLK-00249,PROJ-0165,Configuration,Scope change,Shared,31,1
+BLK-00250,PROJ-0165,Data Migration,Customer resource availability,Customer,38,1
+BLK-00251,PROJ-0165,UAT,Scope change,Shared,12,1
+BLK-00252,PROJ-0165,Training,Customer resource availability,Customer,5,1
+BLK-00253,PROJ-0166,Discovery,Scope change,Shared,8,1
+BLK-00254,PROJ-0167,UAT,UAT defects / rework,Shared,8,1
+BLK-00255,PROJ-0169,Data Migration,Customer data quality,Customer,5,1
+BLK-00256,PROJ-0172,Discovery,Customer resource availability,Customer,9,1
+BLK-00257,PROJ-0172,Configuration,Vendor capacity,Vendor,19,1
+BLK-00258,PROJ-0172,UAT,Customer resource availability,Customer,5,1
+BLK-00259,PROJ-0174,Configuration,Scope change,Shared,7,1
+BLK-00260,PROJ-0174,UAT,UAT defects / rework,Shared,8,1
+BLK-00261,PROJ-0176,Configuration,Scope change,Shared,20,1
+BLK-00262,PROJ-0176,UAT,UAT defects / rework,Shared,23,1
+BLK-00263,PROJ-0181,UAT,UAT defects / rework,Shared,5,1
+BLK-00264,PROJ-0182,Discovery,Security / compliance review,Shared,12,1
+BLK-00265,PROJ-0185,Configuration,Scope change,Shared,6,1
+BLK-00266,PROJ-0185,UAT,UAT defects / rework,Shared,12,1
+BLK-00267,PROJ-0186,Configuration,Scope change,Shared,11,1
+BLK-00268,PROJ-0189,Kickoff,Security / compliance review,Shared,6,1
+BLK-00269,PROJ-0189,Data Migration,Customer data quality,Customer,18,1
+BLK-00270,PROJ-0191,Go-Live,Integration / API dependency,Third party,8,1
+BLK-00271,PROJ-0193,UAT,UAT defects / rework,Shared,7,1
+BLK-00272,PROJ-0194,Discovery,Security / compliance review,Shared,7,1
+BLK-00273,PROJ-0194,Data Migration,Customer data quality,Customer,5,1
+BLK-00274,PROJ-0195,Discovery,Security / compliance review,Shared,10,1
+BLK-00275,PROJ-0195,Configuration,Vendor capacity,Vendor,33,1
+BLK-00276,PROJ-0195,Data Migration,Integration / API dependency,Third party,44,1
+BLK-00277,PROJ-0196,Data Migration,Customer data quality,Customer,6,1
+BLK-00278,PROJ-0196,Training,Training attendance / scheduling,Customer,11,1
+BLK-00279,PROJ-0197,UAT,Customer resource availability,Customer,9,1
+BLK-00280,PROJ-0198,Discovery,Scope change,Shared,11,1
+BLK-00281,PROJ-0198,Configuration,Scope change,Shared,18,1
+BLK-00282,PROJ-0199,Data Migration,Integration / API dependency,Third party,9,1
+BLK-00283,PROJ-0200,UAT,Customer resource availability,Customer,5,1
+BLK-00284,PROJ-0202,Configuration,Vendor capacity,Vendor,10,1
+BLK-00285,PROJ-0202,Data Migration,Customer data quality,Customer,10,1
+BLK-00286,PROJ-0202,UAT,Scope change,Shared,7,1
+BLK-00287,PROJ-0204,Discovery,Customer resource availability,Customer,5,1
+BLK-00288,PROJ-0204,Configuration,Vendor capacity,Vendor,7,1
+BLK-00289,PROJ-0206,Data Migration,Customer data quality,Customer,5,1
+BLK-00290,PROJ-0207,Training,Customer resource availability,Customer,6,1
+BLK-00291,PROJ-0209,Configuration,Scope change,Shared,14,1
+BLK-00292,PROJ-0209,Data Migration,Customer resource availability,Customer,22,1
+BLK-00293,PROJ-0209,UAT,Customer resource availability,Customer,6,1
+BLK-00294,PROJ-0210,Configuration,Vendor capacity,Vendor,17,1
+BLK-00295,PROJ-0210,Data Migration,Integration / API dependency,Third party,15,1
+BLK-00296,PROJ-0210,UAT,Customer resource availability,Customer,22,1
+BLK-00297,PROJ-0213,Configuration,Scope change,Shared,5,1
+BLK-00298,PROJ-0213,UAT,UAT defects / rework,Shared,12,1
+BLK-00299,PROJ-0214,Discovery,Security / compliance review,Shared,5,1
+BLK-00300,PROJ-0216,Configuration,Vendor capacity,Vendor,12,1
+BLK-00301,PROJ-0219,Kickoff,Vendor capacity,Vendor,8,1
+BLK-00302,PROJ-0219,Discovery,Scope change,Shared,5,1
+BLK-00303,PROJ-0219,Go-Live,Integration / API dependency,Third party,8,1
+BLK-00304,PROJ-0223,Data Migration,Customer data quality,Customer,5,1
+BLK-00305,PROJ-0223,UAT,Customer resource availability,Customer,8,1
+BLK-00306,PROJ-0225,Configuration,Integration / API dependency,Third party,15,1
+BLK-00307,PROJ-0226,Configuration,Scope change,Shared,9,1
+BLK-00308,PROJ-0226,Data Migration,Integration / API dependency,Third party,9,1
+BLK-00309,PROJ-0226,UAT,UAT defects / rework,Shared,9,1
+BLK-00310,PROJ-0226,Training,Training attendance / scheduling,Customer,8,1
+BLK-00311,PROJ-0227,Data Migration,Customer data quality,Customer,7,1
+BLK-00312,PROJ-0229,Kickoff,Customer resource availability,Customer,5,1
+BLK-00313,PROJ-0229,Discovery,Security / compliance review,Shared,31,1
+BLK-00314,PROJ-0229,Data Migration,Integration / API dependency,Third party,14,1
+BLK-00315,PROJ-0229,UAT,Customer resource availability,Customer,17,1
+BLK-00316,PROJ-0229,Training,Customer resource availability,Customer,6,1
+BLK-00317,PROJ-0234,Data Migration,Customer data quality,Customer,11,1
+BLK-00318,PROJ-0235,Discovery,Security / compliance review,Shared,10,1
+BLK-00319,PROJ-0235,UAT,UAT defects / rework,Shared,5,1
+BLK-00320,PROJ-0237,Configuration,Integration / API dependency,Third party,11,1
+BLK-00321,PROJ-0238,Discovery,Customer resource availability,Customer,9,1
+BLK-00322,PROJ-0238,Training,Training attendance / scheduling,Customer,6,1
+BLK-00323,PROJ-0240,Configuration,Vendor capacity,Vendor,26,1
+BLK-00324,PROJ-0240,Data Migration,Integration / API dependency,Third party,7,1
+BLK-00325,PROJ-0241,Data Migration,Integration / API dependency,Third party,15,1
+BLK-00326,PROJ-0242,Configuration,Integration / API dependency,Third party,5,1
+BLK-00327,PROJ-0242,UAT,UAT defects / rework,Shared,6,1
+BLK-00328,PROJ-0243,Discovery,Customer resource availability,Customer,12,1
+BLK-00329,PROJ-0243,Configuration,Vendor capacity,Vendor,50,1
+BLK-00330,PROJ-0243,Data Migration,Customer data quality,Customer,37,1
+BLK-00331,PROJ-0243,Training,Training attendance / scheduling,Customer,6,1
+BLK-00332,PROJ-0244,UAT,UAT defects / rework,Shared,5,1
+BLK-00333,PROJ-0247,UAT,Customer resource availability,Customer,5,1
+BLK-00334,PROJ-0249,Configuration,Integration / API dependency,Third party,6,1
+BLK-00335,PROJ-0249,UAT,UAT defects / rework,Shared,8,1
+BLK-00336,PROJ-0252,Kickoff,Customer resource availability,Customer,9,1
+BLK-00337,PROJ-0252,Discovery,Customer resource availability,Customer,18,1
+BLK-00338,PROJ-0252,Configuration,Vendor capacity,Vendor,45,1
+BLK-00339,PROJ-0252,Data Migration,Customer data quality,Customer,20,1
+BLK-00340,PROJ-0252,UAT,Customer resource availability,Customer,10,1
+BLK-00341,PROJ-0252,Training,Training attendance / scheduling,Customer,9,1
+BLK-00342,PROJ-0252,Go-Live,Security / compliance review,Shared,15,1
+BLK-00343,PROJ-0253,Kickoff,Vendor capacity,Vendor,9,1
+BLK-00344,PROJ-0254,Discovery,Customer resource availability,Customer,6,1
+BLK-00345,PROJ-0254,Data Migration,Customer data quality,Customer,7,1
+BLK-00346,PROJ-0256,Data Migration,Integration / API dependency,Third party,5,1
+BLK-00347,PROJ-0256,UAT,UAT defects / rework,Shared,7,1
+BLK-00348,PROJ-0257,Discovery,Customer resource availability,Customer,14,1
+BLK-00349,PROJ-0258,Kickoff,Customer resource availability,Customer,6,1
+BLK-00350,PROJ-0258,Discovery,Scope change,Shared,7,1
+BLK-00351,PROJ-0258,Data Migration,Customer data quality,Customer,5,1
+BLK-00352,PROJ-0258,UAT,UAT defects / rework,Shared,9,1
+BLK-00353,PROJ-0258,Training,Training attendance / scheduling,Customer,7,1
+BLK-00354,PROJ-0258,Go-Live,Integration / API dependency,Third party,9,1
+BLK-00355,PROJ-0259,Data Migration,Customer data quality,Customer,9,1
+BLK-00356,PROJ-0262,Configuration,Integration / API dependency,Third party,20,1
+BLK-00357,PROJ-0262,Data Migration,Customer data quality,Customer,16,1
+BLK-00358,PROJ-0262,UAT,UAT defects / rework,Shared,16,1
+BLK-00359,PROJ-0262,Training,Training attendance / scheduling,Customer,11,1
+BLK-00360,PROJ-0262,Go-Live,UAT defects / rework,Shared,5,1
+BLK-00361,PROJ-0263,Configuration,Scope change,Shared,16,1
+BLK-00362,PROJ-0264,Configuration,Scope change,Shared,25,1
+BLK-00363,PROJ-0264,Data Migration,Integration / API dependency,Third party,10,1
+BLK-00364,PROJ-0265,Data Migration,Integration / API dependency,Third party,22,1
+BLK-00365,PROJ-0267,Kickoff,Vendor capacity,Vendor,7,1
+BLK-00366,PROJ-0267,Discovery,Security / compliance review,Shared,25,1
+BLK-00367,PROJ-0267,Configuration,Scope change,Shared,14,1
+BLK-00368,PROJ-0267,UAT,UAT defects / rework,Shared,20,1
+BLK-00369,PROJ-0268,Data Migration,Customer data quality,Customer,6,1
+BLK-00370,PROJ-0268,Go-Live,Integration / API dependency,Third party,6,1
+BLK-00371,PROJ-0269,Discovery,Scope change,Shared,20,1
+BLK-00372,PROJ-0269,UAT,Scope change,Shared,12,1
+BLK-00373,PROJ-0273,Data Migration,Customer resource availability,Customer,13,1
+BLK-00374,PROJ-0274,UAT,UAT defects / rework,Shared,9,1
+BLK-00375,PROJ-0274,Training,Customer resource availability,Customer,12,1
+BLK-00376,PROJ-0275,Discovery,Scope change,Shared,10,1
+BLK-00377,PROJ-0275,Data Migration,Customer resource availability,Customer,11,1
+BLK-00378,PROJ-0276,Configuration,Integration / API dependency,Third party,14,1
+BLK-00379,PROJ-0278,Configuration,Vendor capacity,Vendor,5,1
+BLK-00380,PROJ-0279,UAT,UAT defects / rework,Shared,9,1
+BLK-00381,PROJ-0282,Configuration,Integration / API dependency,Third party,13,1
+BLK-00382,PROJ-0283,Discovery,Security / compliance review,Shared,6,1
+BLK-00383,PROJ-0283,Data Migration,Customer data quality,Customer,5,1
+BLK-00384,PROJ-0287,Discovery,Customer resource availability,Customer,8,1
+BLK-00385,PROJ-0287,Data Migration,Customer resource availability,Customer,5,1
+BLK-00386,PROJ-0287,UAT,Customer resource availability,Customer,10,1
+BLK-00387,PROJ-0289,UAT,Scope change,Shared,14,1
+BLK-00388,PROJ-0290,Kickoff,Security / compliance review,Shared,5,1
+BLK-00389,PROJ-0290,Configuration,Vendor capacity,Vendor,11,1
+BLK-00390,PROJ-0290,Data Migration,Customer resource availability,Customer,15,1
+BLK-00391,PROJ-0291,Configuration,Integration / API dependency,Third party,19,1
+BLK-00392,PROJ-0291,Data Migration,Integration / API dependency,Third party,24,1
+BLK-00393,PROJ-0292,Configuration,Scope change,Shared,9,1
+BLK-00394,PROJ-0292,Data Migration,Customer data quality,Customer,7,1
+BLK-00395,PROJ-0296,Discovery,Scope change,Shared,9,1
+BLK-00396,PROJ-0296,Data Migration,Integration / API dependency,Third party,9,1
+BLK-00397,PROJ-0296,UAT,Scope change,Shared,11,1
+BLK-00398,PROJ-0296,Training,Training attendance / scheduling,Customer,9,1
+BLK-00399,PROJ-0297,Discovery,Scope change,Shared,7,1
+BLK-00400,PROJ-0297,UAT,Customer resource availability,Customer,6,1
+BLK-00401,PROJ-0299,Kickoff,Vendor capacity,Vendor,12,1
+BLK-00402,PROJ-0299,Discovery,Security / compliance review,Shared,18,1
+BLK-00403,PROJ-0299,Configuration,Scope change,Shared,24,1
+BLK-00404,PROJ-0299,Data Migration,Customer resource availability,Customer,19,1
+BLK-00405,PROJ-0299,Training,Training attendance / scheduling,Customer,7,1
+BLK-00406,PROJ-0300,Discovery,Scope change,Shared,8,1
+BLK-00407,PROJ-0301,Configuration,Vendor capacity,Vendor,13,1
+BLK-00408,PROJ-0303,Configuration,Integration / API dependency,Third party,8,1
+BLK-00409,PROJ-0303,Data Migration,Customer resource availability,Customer,8,1
+BLK-00410,PROJ-0304,Data Migration,Customer data quality,Customer,12,1
+BLK-00411,PROJ-0308,Kickoff,Customer resource availability,Customer,13,1
+BLK-00412,PROJ-0308,Discovery,Scope change,Shared,14,1
+BLK-00413,PROJ-0308,Configuration,Integration / API dependency,Third party,36,1
+BLK-00414,PROJ-0308,Data Migration,Customer resource availability,Customer,11,1
+BLK-00415,PROJ-0308,Go-Live,Security / compliance review,Shared,12,1
+BLK-00416,PROJ-0312,Discovery,Scope change,Shared,10,1
+BLK-00417,PROJ-0312,Configuration,Integration / API dependency,Third party,12,1
+BLK-00418,PROJ-0314,Discovery,Security / compliance review,Shared,8,1
+BLK-00419,PROJ-0314,Configuration,Scope change,Shared,19,1
+BLK-00420,PROJ-0314,Data Migration,Customer data quality,Customer,24,1
+BLK-00421,PROJ-0314,UAT,UAT defects / rework,Shared,23,1
+BLK-00422,PROJ-0314,Training,Customer resource availability,Customer,9,1
+BLK-00423,PROJ-0316,Discovery,Scope change,Shared,13,1
+BLK-00424,PROJ-0316,Data Migration,Customer data quality,Customer,8,1
+BLK-00425,PROJ-0319,Kickoff,Vendor capacity,Vendor,9,1
+BLK-00426,PROJ-0319,Discovery,Scope change,Shared,9,1
+BLK-00427,PROJ-0319,Data Migration,Customer data quality,Customer,22,1
+BLK-00428,PROJ-0319,Training,Training attendance / scheduling,Customer,23,1
+BLK-00429,PROJ-0319,Go-Live,Integration / API dependency,Third party,5,1
+BLK-00430,PROJ-0320,Configuration,Integration / API dependency,Third party,9,1
+BLK-00431,PROJ-0321,Configuration,Scope change,Shared,8,1
+BLK-00432,PROJ-0321,Data Migration,Customer data quality,Customer,9,1
+BLK-00433,PROJ-0321,UAT,UAT defects / rework,Shared,6,1
+BLK-00434,PROJ-0321,Go-Live,Integration / API dependency,Third party,6,1
+BLK-00435,PROJ-0325,Data Migration,Integration / API dependency,Third party,6,1
+BLK-00436,PROJ-0327,Data Migration,Customer data quality,Customer,10,1
+BLK-00437,PROJ-0327,UAT,Customer resource availability,Customer,26,1
+BLK-00438,PROJ-0328,Data Migration,Integration / API dependency,Third party,7,1
+BLK-00439,PROJ-0329,UAT,UAT defects / rework,Shared,8,1
+BLK-00440,PROJ-0329,Go-Live,Integration / API dependency,Third party,8,1
+BLK-00441,PROJ-0331,UAT,UAT defects / rework,Shared,7,1
+BLK-00442,PROJ-0332,Data Migration,Integration / API dependency,Third party,7,1
+BLK-00443,PROJ-0333,Data Migration,Customer resource availability,Customer,34,1
+BLK-00444,PROJ-0334,Training,Training attendance / scheduling,Customer,6,1
+BLK-00445,PROJ-0336,Configuration,Vendor capacity,Vendor,7,1
+BLK-00446,PROJ-0338,Discovery,Security / compliance review,Shared,14,1
+BLK-00447,PROJ-0338,Configuration,Vendor capacity,Vendor,8,1
+BLK-00448,PROJ-0338,Data Migration,Integration / API dependency,Third party,10,1
+BLK-00449,PROJ-0339,Discovery,Security / compliance review,Shared,11,1
+BLK-00450,PROJ-0339,Configuration,Scope change,Shared,58,1
+BLK-00451,PROJ-0339,Data Migration,Customer resource availability,Customer,14,1
+BLK-00452,PROJ-0339,UAT,UAT defects / rework,Shared,12,1
+BLK-00453,PROJ-0339,Training,Training attendance / scheduling,Customer,17,1
+BLK-00454,PROJ-0340,Data Migration,Customer data quality,Customer,8,1
+BLK-00455,PROJ-0343,Kickoff,Customer resource availability,Customer,5,1
+BLK-00456,PROJ-0343,Discovery,Security / compliance review,Shared,13,1
+BLK-00457,PROJ-0343,Configuration,Integration / API dependency,Third party,19,1
+BLK-00458,PROJ-0343,Data Migration,Customer resource availability,Customer,16,1
+BLK-00459,PROJ-0343,UAT,Customer resource availability,Customer,9,1
+BLK-00460,PROJ-0343,Go-Live,Security / compliance review,Shared,5,1
+BLK-00461,PROJ-0348,Data Migration,Customer resource availability,Customer,5,1
+BLK-00462,PROJ-0349,Configuration,Vendor capacity,Vendor,10,1
+BLK-00463,PROJ-0352,Discovery,Scope change,Shared,7,1
+BLK-00464,PROJ-0352,Configuration,Integration / API dependency,Third party,8,1
+BLK-00465,PROJ-0352,Data Migration,Customer data quality,Customer,5,1
+BLK-00466,PROJ-0352,UAT,Scope change,Shared,11,1
+BLK-00467,PROJ-0353,Configuration,Integration / API dependency,Third party,19,1
+BLK-00468,PROJ-0353,Data Migration,Customer data quality,Customer,8,1
+BLK-00469,PROJ-0353,UAT,Scope change,Shared,16,1
+BLK-00470,PROJ-0356,Training,Customer resource availability,Customer,11,1
+BLK-00471,PROJ-0359,Discovery,Customer resource availability,Customer,6,1
+BLK-00472,PROJ-0359,Configuration,Scope change,Shared,6,1
+BLK-00473,PROJ-0359,Data Migration,Customer resource availability,Customer,7,1
+BLK-00474,PROJ-0359,UAT,Scope change,Shared,8,1
+BLK-00475,PROJ-0359,Training,Customer resource availability,Customer,6,1
+BLK-00476,PROJ-0360,Configuration,Scope change,Shared,11,1
+BLK-00477,PROJ-0360,Data Migration,Integration / API dependency,Third party,7,1
+BLK-00478,PROJ-0360,UAT,Customer resource availability,Customer,9,1
+BLK-00479,PROJ-0360,Training,Training attendance / scheduling,Customer,8,1
+BLK-00480,PROJ-0362,Discovery,Customer resource availability,Customer,8,1
+BLK-00481,PROJ-0362,Configuration,Scope change,Shared,5,1
+BLK-00482,PROJ-0362,Training,Training attendance / scheduling,Customer,10,1
+BLK-00483,PROJ-0363,Discovery,Scope change,Shared,8,1
+BLK-00484,PROJ-0364,UAT,UAT defects / rework,Shared,5,1
+BLK-00485,PROJ-0365,Data Migration,Customer data quality,Customer,36,1
+BLK-00486,PROJ-0365,UAT,UAT defects / rework,Shared,15,1
+BLK-00487,PROJ-0366,Discovery,Scope change,Shared,23,1
+BLK-00488,PROJ-0366,Configuration,Integration / API dependency,Third party,56,1
+BLK-00489,PROJ-0366,Training,Training attendance / scheduling,Customer,6,1
+BLK-00490,PROJ-0368,Configuration,Integration / API dependency,Third party,8,1
+BLK-00491,PROJ-0369,Discovery,Scope change,Shared,5,1
+BLK-00492,PROJ-0370,Discovery,Customer resource availability,Customer,6,1
+BLK-00493,PROJ-0371,Training,Customer resource availability,Customer,5,1
+BLK-00494,PROJ-0373,UAT,UAT defects / rework,Shared,6,1
+BLK-00495,PROJ-0376,Discovery,Security / compliance review,Shared,7,1
+BLK-00496,PROJ-0377,Configuration,Integration / API dependency,Third party,5,1
+BLK-00497,PROJ-0380,Configuration,Integration / API dependency,Third party,13,1
+BLK-00498,PROJ-0380,Data Migration,Customer data quality,Customer,6,1
+BLK-00499,PROJ-0381,Configuration,Integration / API dependency,Third party,16,1
+BLK-00500,PROJ-0383,Discovery,Scope change,Shared,12,1
+BLK-00501,PROJ-0383,Data Migration,Integration / API dependency,Third party,35,1
+BLK-00502,PROJ-0383,UAT,Customer resource availability,Customer,17,1
+BLK-00503,PROJ-0383,Training,Training attendance / scheduling,Customer,11,1
+BLK-00504,PROJ-0385,UAT,Scope change,Shared,17,1
+BLK-00505,PROJ-0391,UAT,UAT defects / rework,Shared,6,1
+BLK-00506,PROJ-0392,Discovery,Customer resource availability,Customer,14,1
+BLK-00507,PROJ-0392,UAT,Customer resource availability,Customer,9,1
+BLK-00508,PROJ-0398,Discovery,Security / compliance review,Shared,5,1
+BLK-00509,PROJ-0398,Configuration,Integration / API dependency,Third party,14,1
+BLK-00510,PROJ-0398,Data Migration,Customer data quality,Customer,10,1
+BLK-00511,PROJ-0398,UAT,UAT defects / rework,Shared,10,1
+BLK-00512,PROJ-0398,Training,Customer resource availability,Customer,7,1
+BLK-00513,PROJ-0400,Configuration,Integration / API dependency,Third party,9,1
+BLK-00514,PROJ-0401,Training,Training attendance / scheduling,Customer,6,1
+BLK-00515,PROJ-0403,Configuration,Vendor capacity,Vendor,20,1
+BLK-00516,PROJ-0403,Training,Customer resource availability,Customer,6,1
+BLK-00517,PROJ-0403,Go-Live,Integration / API dependency,Third party,5,1
+BLK-00518,PROJ-0404,Configuration,Integration / API dependency,Third party,11,1
+BLK-00519,PROJ-0404,Data Migration,Integration / API dependency,Third party,15,1
+BLK-00520,PROJ-0406,Data Migration,Integration / API dependency,Third party,21,1
+BLK-00521,PROJ-0409,Configuration,Vendor capacity,Vendor,6,1
+BLK-00522,PROJ-0412,Data Migration,Customer resource availability,Customer,23,1
+BLK-00523,PROJ-0412,Go-Live,Security / compliance review,Shared,7,1
+BLK-00524,PROJ-0414,UAT,UAT defects / rework,Shared,15,1
+BLK-00525,PROJ-0415,Data Migration,Customer data quality,Customer,5,1
+BLK-00526,PROJ-0416,Kickoff,Security / compliance review,Shared,6,1
+BLK-00527,PROJ-0416,Discovery,Customer resource availability,Customer,8,1
+BLK-00528,PROJ-0416,Configuration,Integration / API dependency,Third party,7,1
+BLK-00529,PROJ-0416,Data Migration,Integration / API dependency,Third party,15,1
+BLK-00530,PROJ-0416,UAT,Customer resource availability,Customer,8,1
+BLK-00531,PROJ-0417,Discovery,Customer resource availability,Customer,9,1
+BLK-00532,PROJ-0417,Configuration,Scope change,Shared,9,1
+BLK-00533,PROJ-0417,Data Migration,Customer data quality,Customer,8,1
+BLK-00534,PROJ-0417,Go-Live,UAT defects / rework,Shared,5,1
+BLK-00535,PROJ-0418,Discovery,Scope change,Shared,6,1
+BLK-00536,PROJ-0418,Configuration,Vendor capacity,Vendor,12,1
+BLK-00537,PROJ-0418,Data Migration,Integration / API dependency,Third party,8,1
+BLK-00538,PROJ-0418,UAT,Customer resource availability,Customer,18,1
+BLK-00539,PROJ-0419,Discovery,Security / compliance review,Shared,12,1
+BLK-00540,PROJ-0419,Configuration,Scope change,Shared,19,1
+BLK-00541,PROJ-0419,Data Migration,Customer resource availability,Customer,13,1
+BLK-00542,PROJ-0419,UAT,UAT defects / rework,Shared,8,1
+BLK-00543,PROJ-0419,Training,Customer resource availability,Customer,6,1
+BLK-00544,PROJ-0421,Data Migration,Customer resource availability,Customer,11,1
+BLK-00545,PROJ-0423,Discovery,Security / compliance review,Shared,10,1
+BLK-00546,PROJ-0423,Configuration,Integration / API dependency,Third party,44,1
+BLK-00547,PROJ-0426,Configuration,Integration / API dependency,Third party,14,1
+BLK-00548,PROJ-0426,UAT,UAT defects / rework,Shared,12,1
+BLK-00549,PROJ-0427,Data Migration,Integration / API dependency,Third party,13,1
+BLK-00550,PROJ-0430,Data Migration,Customer data quality,Customer,12,1
+BLK-00551,PROJ-0431,Discovery,Scope change,Shared,8,1
+BLK-00552,PROJ-0431,Configuration,Vendor capacity,Vendor,9,1
+BLK-00553,PROJ-0432,UAT,UAT defects / rework,Shared,5,1
+BLK-00554,PROJ-0434,Kickoff,Security / compliance review,Shared,5,1
+BLK-00555,PROJ-0434,Discovery,Customer resource availability,Customer,9,1
+BLK-00556,PROJ-0434,Configuration,Integration / API dependency,Third party,20,1
+BLK-00557,PROJ-0434,UAT,UAT defects / rework,Shared,8,1
+BLK-00558,PROJ-0434,Training,Customer resource availability,Customer,7,1
+BLK-00559,PROJ-0435,Data Migration,Customer data quality,Customer,5,1
+BLK-00560,PROJ-0435,UAT,Customer resource availability,Customer,8,1
+BLK-00561,PROJ-0436,Configuration,Integration / API dependency,Third party,5,1
+BLK-00562,PROJ-0436,Training,Training attendance / scheduling,Customer,5,1
+BLK-00563,PROJ-0436,Go-Live,Integration / API dependency,Third party,8,1
+BLK-00564,PROJ-0437,Configuration,Vendor capacity,Vendor,22,1
+BLK-00565,PROJ-0437,UAT,UAT defects / rework,Shared,8,1
+BLK-00566,PROJ-0437,Training,Training attendance / scheduling,Customer,7,1
+BLK-00567,PROJ-0437,Go-Live,UAT defects / rework,Shared,9,1
+BLK-00568,PROJ-0438,Kickoff,Customer resource availability,Customer,5,1
+BLK-00569,PROJ-0439,Data Migration,Integration / API dependency,Third party,8,1
+BLK-00570,PROJ-0439,UAT,UAT defects / rework,Shared,5,1
+BLK-00571,PROJ-0442,Discovery,Scope change,Shared,8,1
+BLK-00572,PROJ-0442,Configuration,Scope change,Shared,13,1
+BLK-00573,PROJ-0443,Configuration,Vendor capacity,Vendor,12,1
+BLK-00574,PROJ-0446,Kickoff,Security / compliance review,Shared,5,1
+BLK-00575,PROJ-0446,Discovery,Scope change,Shared,27,1
+BLK-00576,PROJ-0446,Configuration,Scope change,Shared,28,1
+BLK-00577,PROJ-0446,Data Migration,Customer data quality,Customer,24,1
+BLK-00578,PROJ-0447,Discovery,Scope change,Shared,6,1
+BLK-00579,PROJ-0447,Data Migration,Integration / API dependency,Third party,9,1
+BLK-00580,PROJ-0447,Training,Training attendance / scheduling,Customer,18,1
+BLK-00581,PROJ-0447,Go-Live,Integration / API dependency,Third party,5,1
+BLK-00582,PROJ-0448,UAT,UAT defects / rework,Shared,6,1
+BLK-00583,PROJ-0449,Configuration,Scope change,Shared,15,1
+BLK-00584,PROJ-0451,Configuration,Integration / API dependency,Third party,8,1
+BLK-00585,PROJ-0452,Kickoff,Customer resource availability,Customer,6,1
+BLK-00586,PROJ-0452,Data Migration,Customer data quality,Customer,12,1
+BLK-00587,PROJ-0452,UAT,Scope change,Shared,13,1
+BLK-00588,PROJ-0452,Training,Training attendance / scheduling,Customer,10,1
+BLK-00589,PROJ-0453,UAT,UAT defects / rework,Shared,7,1
+BLK-00590,PROJ-0454,Kickoff,Vendor capacity,Vendor,5,1
+BLK-00591,PROJ-0454,Discovery,Scope change,Shared,8,1
+BLK-00592,PROJ-0454,Configuration,Scope change,Shared,18,1
+BLK-00593,PROJ-0454,UAT,Customer resource availability,Customer,8,1
+BLK-00594,PROJ-0456,Kickoff,Vendor capacity,Vendor,5,1
+BLK-00595,PROJ-0456,Discovery,Customer resource availability,Customer,13,1
+BLK-00596,PROJ-0456,Configuration,Vendor capacity,Vendor,10,1
+BLK-00597,PROJ-0456,Data Migration,Integration / API dependency,Third party,15,1
+BLK-00598,PROJ-0456,UAT,UAT defects / rework,Shared,11,1
+BLK-00599,PROJ-0456,Training,Customer resource availability,Customer,10,1
+BLK-00600,PROJ-0461,Configuration,Scope change,Shared,19,1
+BLK-00601,PROJ-0461,Data Migration,Customer data quality,Customer,7,1
+BLK-00602,PROJ-0462,Kickoff,Customer resource availability,Customer,6,1
+BLK-00603,PROJ-0462,Discovery,Security / compliance review,Shared,6,1
+BLK-00604,PROJ-0462,Configuration,Integration / API dependency,Third party,14,1
+BLK-00605,PROJ-0462,Data Migration,Customer data quality,Customer,12,1
+BLK-00606,PROJ-0463,Discovery,Security / compliance review,Shared,6,1
+BLK-00607,PROJ-0463,Configuration,Integration / API dependency,Third party,12,1
+BLK-00608,PROJ-0463,Data Migration,Customer resource availability,Customer,12,1
+BLK-00609,PROJ-0464,Data Migration,Customer resource availability,Customer,10,1
+BLK-00610,PROJ-0465,Discovery,Scope change,Shared,13,1
+BLK-00611,PROJ-0465,Configuration,Integration / API dependency,Third party,60,1
+BLK-00612,PROJ-0465,Data Migration,Customer resource availability,Customer,30,1
+BLK-00613,PROJ-0465,UAT,UAT defects / rework,Shared,9,1
+BLK-00614,PROJ-0465,Training,Customer resource availability,Customer,23,1
+BLK-00615,PROJ-0466,Data Migration,Integration / API dependency,Third party,12,1
+BLK-00616,PROJ-0468,UAT,UAT defects / rework,Shared,9,1
+BLK-00617,PROJ-0471,Discovery,Customer resource availability,Customer,10,1
+BLK-00618,PROJ-0471,Configuration,Integration / API dependency,Third party,17,1
+BLK-00619,PROJ-0471,Data Migration,Integration / API dependency,Third party,17,1
+BLK-00620,PROJ-0471,Go-Live,Integration / API dependency,Third party,7,1
+BLK-00621,PROJ-0472,UAT,UAT defects / rework,Shared,5,1
+BLK-00622,PROJ-0475,Discovery,Scope change,Shared,8,1
+BLK-00623,PROJ-0475,Configuration,Vendor capacity,Vendor,30,1
+BLK-00624,PROJ-0480,Data Migration,Customer data quality,Customer,12,1
+BLK-00625,PROJ-0481,Configuration,Vendor capacity,Vendor,5,1
+BLK-00626,PROJ-0481,Data Migration,Customer data quality,Customer,7,1
+BLK-00627,PROJ-0484,Discovery,Customer resource availability,Customer,35,1
+BLK-00628,PROJ-0484,Configuration,Scope change,Shared,34,1
+BLK-00629,PROJ-0484,Data Migration,Customer data quality,Customer,46,1
+BLK-00630,PROJ-0484,UAT,Customer resource availability,Customer,30,1
+BLK-00631,PROJ-0484,Training,Training attendance / scheduling,Customer,8,1
+BLK-00632,PROJ-0485,Data Migration,Customer data quality,Customer,5,1
+BLK-00633,PROJ-0486,Discovery,Security / compliance review,Shared,13,1
+BLK-00634,PROJ-0486,Configuration,Vendor capacity,Vendor,8,1
+BLK-00635,PROJ-0487,Discovery,Customer resource availability,Customer,8,1
+BLK-00636,PROJ-0487,Data Migration,Customer data quality,Customer,7,1
+BLK-00637,PROJ-0487,Training,Training attendance / scheduling,Customer,6,1
+BLK-00638,PROJ-0488,Discovery,Security / compliance review,Shared,13,1
+BLK-00639,PROJ-0488,Configuration,Vendor capacity,Vendor,18,1
+BLK-00640,PROJ-0488,Data Migration,Customer data quality,Customer,13,1
+BLK-00641,PROJ-0488,Training,Customer resource availability,Customer,7,1
+BLK-00642,PROJ-0488,Go-Live,UAT defects / rework,Shared,7,1
+BLK-00643,PROJ-0489,Configuration,Integration / API dependency,Third party,7,1
+BLK-00644,PROJ-0491,Kickoff,Vendor capacity,Vendor,11,1
+BLK-00645,PROJ-0491,Discovery,Security / compliance review,Shared,21,1
+BLK-00646,PROJ-0491,Data Migration,Customer resource availability,Customer,24,1
+BLK-00647,PROJ-0491,UAT,UAT defects / rework,Shared,13,1
+BLK-00648,PROJ-0491,Training,Customer resource availability,Customer,18,1
+BLK-00649,PROJ-0494,Discovery,Customer resource availability,Customer,19,1
+BLK-00650,PROJ-0494,Data Migration,Customer data quality,Customer,9,1
+BLK-00651,PROJ-0494,UAT,UAT defects / rework,Shared,8,1
+BLK-00652,PROJ-0496,Kickoff,Vendor capacity,Vendor,13,1
+BLK-00653,PROJ-0496,Discovery,Security / compliance review,Shared,12,1
+BLK-00654,PROJ-0496,Configuration,Vendor capacity,Vendor,16,1
+BLK-00655,PROJ-0496,Data Migration,Customer resource availability,Customer,26,1
+BLK-00656,PROJ-0496,Training,Training attendance / scheduling,Customer,15,1
+BLK-00657,PROJ-0500,Data Migration,Integration / API dependency,Third party,17,1
+BLK-00658,PROJ-0502,Discovery,Scope change,Shared,9,1
+BLK-00659,PROJ-0502,Data Migration,Customer data quality,Customer,15,1
+BLK-00660,PROJ-0502,UAT,UAT defects / rework,Shared,10,1
+BLK-00661,PROJ-0502,Training,Training attendance / scheduling,Customer,8,1
+BLK-00662,PROJ-0505,Data Migration,Customer data quality,Customer,33,1
+BLK-00663,PROJ-0505,UAT,Scope change,Shared,11,1
+BLK-00664,PROJ-0505,Go-Live,UAT defects / rework,Shared,6,1
+BLK-00665,PROJ-0506,UAT,UAT defects / rework,Shared,9,1
+BLK-00666,PROJ-0507,Configuration,Scope change,Shared,9,1
+BLK-00667,PROJ-0507,Data Migration,Customer resource availability,Customer,9,1
+BLK-00668,PROJ-0507,Training,Training attendance / scheduling,Customer,7,1
+BLK-00669,PROJ-0508,Discovery,Scope change,Shared,6,1
+BLK-00670,PROJ-0509,Configuration,Scope change,Shared,10,1
+BLK-00671,PROJ-0509,Data Migration,Customer resource availability,Customer,5,1
+BLK-00672,PROJ-0511,Configuration,Vendor capacity,Vendor,6,1
+BLK-00673,PROJ-0511,Training,Training attendance / scheduling,Customer,6,1
+BLK-00674,PROJ-0512,Configuration,Scope change,Shared,14,1
+BLK-00675,PROJ-0513,UAT,UAT defects / rework,Shared,6,1
+BLK-00676,PROJ-0521,Kickoff,Customer resource availability,Customer,5,1
+BLK-00677,PROJ-0521,Data Migration,Customer data quality,Customer,39,1
+BLK-00678,PROJ-0521,Training,Customer resource availability,Customer,22,1
+BLK-00679,PROJ-0522,Configuration,Vendor capacity,Vendor,15,1
+BLK-00680,PROJ-0522,Data Migration,Customer data quality,Customer,12,1
+BLK-00681,PROJ-0523,Data Migration,Integration / API dependency,Third party,12,1
+BLK-00682,PROJ-0523,UAT,Customer resource availability,Customer,11,1
+BLK-00683,PROJ-0524,Discovery,Scope change,Shared,14,1
+BLK-00684,PROJ-0524,Configuration,Vendor capacity,Vendor,12,1
+BLK-00685,PROJ-0524,Data Migration,Customer data quality,Customer,19,1
+BLK-00686,PROJ-0526,Training,Training attendance / scheduling,Customer,10,1
+BLK-00687,PROJ-0527,Discovery,Scope change,Shared,6,1
+BLK-00688,PROJ-0527,Configuration,Integration / API dependency,Third party,11,1
+BLK-00689,PROJ-0527,UAT,Scope change,Shared,8,1
+BLK-00690,PROJ-0528,Go-Live,UAT defects / rework,Shared,6,1
+BLK-00691,PROJ-0529,Discovery,Customer resource availability,Customer,5,1
+BLK-00692,PROJ-0530,Kickoff,Customer resource availability,Customer,5,1
+BLK-00693,PROJ-0530,Discovery,Customer resource availability,Customer,23,1
+BLK-00694,PROJ-0530,Configuration,Vendor capacity,Vendor,14,1
+BLK-00695,PROJ-0530,Data Migration,Integration / API dependency,Third party,48,1
+BLK-00696,PROJ-0530,UAT,UAT defects / rework,Shared,20,1
+BLK-00697,PROJ-0530,Training,Training attendance / scheduling,Customer,9,1
+BLK-00698,PROJ-0531,Configuration,Scope change,Shared,11,1
+BLK-00699,PROJ-0531,Data Migration,Customer resource availability,Customer,7,1
+BLK-00700,PROJ-0532,Configuration,Scope change,Shared,22,1
+BLK-00701,PROJ-0532,Go-Live,Integration / API dependency,Third party,5,1
+BLK-00702,PROJ-0535,Discovery,Customer resource availability,Customer,8,1
+BLK-00703,PROJ-0535,Data Migration,Customer data quality,Customer,12,1
+BLK-00704,PROJ-0535,Go-Live,Integration / API dependency,Third party,5,1
+BLK-00705,PROJ-0538,Discovery,Customer resource availability,Customer,6,1
+BLK-00706,PROJ-0539,UAT,Scope change,Shared,10,1
+BLK-00707,PROJ-0540,UAT,Customer resource availability,Customer,12,1
+BLK-00708,PROJ-0541,Data Migration,Integration / API dependency,Third party,5,1
+BLK-00709,PROJ-0542,Discovery,Customer resource availability,Customer,9,1
+BLK-00710,PROJ-0542,Configuration,Scope change,Shared,5,1
+BLK-00711,PROJ-0542,UAT,Customer resource availability,Customer,6,1
+BLK-00712,PROJ-0543,Configuration,Integration / API dependency,Third party,11,1
+BLK-00713,PROJ-0544,Kickoff,Customer resource availability,Customer,6,1
+BLK-00714,PROJ-0544,Discovery,Scope change,Shared,20,1
+BLK-00715,PROJ-0544,Configuration,Integration / API dependency,Third party,23,1
+BLK-00716,PROJ-0544,Data Migration,Integration / API dependency,Third party,6,1
+BLK-00717,PROJ-0544,Training,Training attendance / scheduling,Customer,6,1
+BLK-00718,PROJ-0551,Configuration,Scope change,Shared,15,1
+BLK-00719,PROJ-0552,Kickoff,Customer resource availability,Customer,9,1
+BLK-00720,PROJ-0552,Configuration,Scope change,Shared,33,1
+BLK-00721,PROJ-0552,Data Migration,Customer resource availability,Customer,48,1
+BLK-00722,PROJ-0553,Configuration,Integration / API dependency,Third party,5,1
+BLK-00723,PROJ-0553,Data Migration,Customer resource availability,Customer,9,1
+BLK-00724,PROJ-0555,Data Migration,Customer data quality,Customer,7,1
+BLK-00725,PROJ-0557,UAT,Customer resource availability,Customer,27,1
+BLK-00726,PROJ-0560,Discovery,Customer resource availability,Customer,8,1
+BLK-00727,PROJ-0560,Configuration,Scope change,Shared,13,1
+BLK-00728,PROJ-0560,Data Migration,Customer data quality,Customer,9,1
+BLK-00729,PROJ-0560,UAT,UAT defects / rework,Shared,6,1
+BLK-00730,PROJ-0561,Kickoff,Customer resource availability,Customer,7,1
+BLK-00731,PROJ-0561,Discovery,Customer resource availability,Customer,6,1
+BLK-00732,PROJ-0561,Configuration,Scope change,Shared,9,1
+BLK-00733,PROJ-0561,UAT,Customer resource availability,Customer,13,1
+BLK-00734,PROJ-0565,Kickoff,Vendor capacity,Vendor,7,1
+BLK-00735,PROJ-0565,Discovery,Customer resource availability,Customer,9,1
+BLK-00736,PROJ-0565,Data Migration,Integration / API dependency,Third party,23,1
+BLK-00737,PROJ-0565,UAT,UAT defects / rework,Shared,12,1
+BLK-00738,PROJ-0565,Training,Customer resource availability,Customer,17,1
+BLK-00739,PROJ-0566,Discovery,Security / compliance review,Shared,12,1
+BLK-00740,PROJ-0566,Configuration,Vendor capacity,Vendor,10,1
+BLK-00741,PROJ-0567,Data Migration,Customer resource availability,Customer,6,1
+BLK-00742,PROJ-0568,Discovery,Customer resource availability,Customer,6,1
+BLK-00743,PROJ-0568,Configuration,Scope change,Shared,21,1
+BLK-00744,PROJ-0568,Data Migration,Customer data quality,Customer,7,1
+BLK-00745,PROJ-0568,UAT,Customer resource availability,Customer,6,1
+BLK-00746,PROJ-0568,Training,Customer resource availability,Customer,6,1
+BLK-00747,PROJ-0569,Kickoff,Security / compliance review,Shared,8,1
+BLK-00748,PROJ-0569,Discovery,Scope change,Shared,18,1
+BLK-00749,PROJ-0569,Data Migration,Customer resource availability,Customer,7,1
+BLK-00750,PROJ-0569,Training,Training attendance / scheduling,Customer,6,1
+BLK-00751,PROJ-0571,Training,Training attendance / scheduling,Customer,7,1
+BLK-00752,PROJ-0572,Discovery,Scope change,Shared,6,1
+BLK-00753,PROJ-0572,Configuration,Scope change,Shared,15,1
+BLK-00754,PROJ-0572,Data Migration,Customer data quality,Customer,9,1
+BLK-00755,PROJ-0573,Discovery,Security / compliance review,Shared,6,1
+BLK-00756,PROJ-0573,UAT,Customer resource availability,Customer,8,1
+BLK-00757,PROJ-0574,Configuration,Integration / API dependency,Third party,18,1
+BLK-00758,PROJ-0576,UAT,Customer resource availability,Customer,7,1
+BLK-00759,PROJ-0577,Discovery,Security / compliance review,Shared,7,1
+BLK-00760,PROJ-0577,UAT,UAT defects / rework,Shared,5,1
+BLK-00761,PROJ-0579,Data Migration,Customer data quality,Customer,15,1
+BLK-00762,PROJ-0582,Discovery,Customer resource availability,Customer,7,1
+BLK-00763,PROJ-0585,Data Migration,Customer resource availability,Customer,10,1
+BLK-00764,PROJ-0586,Data Migration,Customer resource availability,Customer,12,1
+BLK-00765,PROJ-0586,UAT,UAT defects / rework,Shared,16,1
+BLK-00766,PROJ-0587,Discovery,Scope change,Shared,10,1
+BLK-00767,PROJ-0587,Data Migration,Customer data quality,Customer,7,1
+BLK-00768,PROJ-0587,UAT,Scope change,Shared,8,1
+BLK-00769,PROJ-0590,Discovery,Customer resource availability,Customer,7,1
+BLK-00770,PROJ-0590,UAT,UAT defects / rework,Shared,5,1
+BLK-00771,PROJ-0592,Data Migration,Integration / API dependency,Third party,22,1
+BLK-00772,PROJ-0592,UAT,UAT defects / rework,Shared,10,1
+BLK-00773,PROJ-0595,Configuration,Scope change,Shared,9,1
+BLK-00774,PROJ-0596,Discovery,Customer resource availability,Customer,9,1
+BLK-00775,PROJ-0596,Data Migration,Customer data quality,Customer,5,1
+BLK-00776,PROJ-0596,UAT,UAT defects / rework,Shared,6,1
+BLK-00777,PROJ-0598,UAT,UAT defects / rework,Shared,5,1
+BLK-00778,PROJ-0599,Configuration,Integration / API dependency,Third party,10,1
+BLK-00779,PROJ-0601,Configuration,Scope change,Shared,16,1
+BLK-00780,PROJ-0601,Data Migration,Customer data quality,Customer,8,1
+BLK-00781,PROJ-0602,Configuration,Scope change,Shared,10,1
+BLK-00782,PROJ-0608,Data Migration,Customer resource availability,Customer,6,1
+BLK-00783,PROJ-0611,Kickoff,Customer resource availability,Customer,5,1
+BLK-00784,PROJ-0611,Configuration,Scope change,Shared,15,1
+BLK-00785,PROJ-0611,Data Migration,Integration / API dependency,Third party,28,1
+BLK-00786,PROJ-0611,UAT,UAT defects / rework,Shared,22,1
+BLK-00787,PROJ-0611,Training,Training attendance / scheduling,Customer,9,1
+BLK-00788,PROJ-0611,Go-Live,Integration / API dependency,Third party,9,1
+BLK-00789,PROJ-0612,UAT,Customer resource availability,Customer,6,1
+BLK-00790,PROJ-0613,Discovery,Customer resource availability,Customer,8,1
+BLK-00791,PROJ-0613,Configuration,Scope change,Shared,17,1
+BLK-00792,PROJ-0613,Data Migration,Customer data quality,Customer,8,1
+BLK-00793,PROJ-0613,Training,Training attendance / scheduling,Customer,5,1
+BLK-00794,PROJ-0613,Go-Live,UAT defects / rework,Shared,5,1
+BLK-00795,PROJ-0615,Data Migration,Customer resource availability,Customer,12,1
+BLK-00796,PROJ-0617,Kickoff,Vendor capacity,Vendor,5,1
+BLK-00797,PROJ-0617,Discovery,Scope change,Shared,6,1
+BLK-00798,PROJ-0617,Configuration,Integration / API dependency,Third party,9,1
+BLK-00799,PROJ-0617,UAT,UAT defects / rework,Shared,14,1
+BLK-00800,PROJ-0617,Training,Customer resource availability,Customer,5,1
+BLK-00801,PROJ-0619,Discovery,Scope change,Shared,11,1
+BLK-00802,PROJ-0619,Configuration,Integration / API dependency,Third party,15,1
+BLK-00803,PROJ-0619,Data Migration,Integration / API dependency,Third party,7,1
+BLK-00804,PROJ-0619,UAT,Scope change,Shared,12,1
+BLK-00805,PROJ-0619,Training,Customer resource availability,Customer,8,1
+BLK-00806,PROJ-0619,Go-Live,Integration / API dependency,Third party,5,1
+BLK-00807,PROJ-0623,Discovery,Customer resource availability,Customer,5,1
+BLK-00808,PROJ-0625,Kickoff,Vendor capacity,Vendor,6,1
+BLK-00809,PROJ-0625,Discovery,Customer resource availability,Customer,41,1
+BLK-00810,PROJ-0626,Configuration,Integration / API dependency,Third party,15,1
+BLK-00811,PROJ-0626,Data Migration,Customer resource availability,Customer,22,1
+BLK-00812,PROJ-0626,UAT,Scope change,Shared,8,1
+BLK-00813,PROJ-0627,Configuration,Scope change,Shared,9,1
+BLK-00814,PROJ-0627,Data Migration,Integration / API dependency,Third party,13,1
+BLK-00815,PROJ-0628,Configuration,Scope change,Shared,12,1
+BLK-00816,PROJ-0628,Data Migration,Customer resource availability,Customer,8,1
+BLK-00817,PROJ-0629,Data Migration,Customer data quality,Customer,11,1
+BLK-00818,PROJ-0630,Data Migration,Customer data quality,Customer,19,1
+BLK-00819,PROJ-0632,Configuration,Integration / API dependency,Third party,7,1
+BLK-00820,PROJ-0632,Data Migration,Customer data quality,Customer,7,1
+BLK-00821,PROJ-0632,UAT,Customer resource availability,Customer,7,1
+BLK-00822,PROJ-0633,Kickoff,Security / compliance review,Shared,6,1
+BLK-00823,PROJ-0633,Configuration,Vendor capacity,Vendor,30,1
+BLK-00824,PROJ-0633,Data Migration,Customer data quality,Customer,17,1
+BLK-00825,PROJ-0633,UAT,Customer resource availability,Customer,13,1
+BLK-00826,PROJ-0633,Go-Live,UAT defects / rework,Shared,11,1
+BLK-00827,PROJ-0634,Configuration,Integration / API dependency,Third party,12,1
+BLK-00828,PROJ-0634,UAT,UAT defects / rework,Shared,5,1
+BLK-00829,PROJ-0637,UAT,UAT defects / rework,Shared,5,1
+BLK-00830,PROJ-0638,Configuration,Scope change,Shared,5,1
+BLK-00831,PROJ-0638,UAT,UAT defects / rework,Shared,5,1
+BLK-00832,PROJ-0640,Configuration,Integration / API dependency,Third party,39,1
+BLK-00833,PROJ-0640,Data Migration,Customer data quality,Customer,12,1
+BLK-00834,PROJ-0647,Discovery,Scope change,Shared,15,1
+BLK-00835,PROJ-0650,Discovery,Customer resource availability,Customer,5,1
+BLK-00836,PROJ-0650,Configuration,Integration / API dependency,Third party,10,1
+BLK-00837,PROJ-0652,Configuration,Vendor capacity,Vendor,10,1
+BLK-00838,PROJ-0652,Data Migration,Customer resource availability,Customer,10,1
+BLK-00839,PROJ-0652,UAT,UAT defects / rework,Shared,19,1
+BLK-00840,PROJ-0654,Configuration,Vendor capacity,Vendor,22,1
+BLK-00841,PROJ-0654,Data Migration,Customer data quality,Customer,12,1
+BLK-00842,PROJ-0655,Configuration,Scope change,Shared,11,1
+BLK-00843,PROJ-0658,Training,Training attendance / scheduling,Customer,10,1
+BLK-00844,PROJ-0659,Configuration,Vendor capacity,Vendor,10,1
+BLK-00845,PROJ-0659,Data Migration,Customer data quality,Customer,5,1
+BLK-00846,PROJ-0659,UAT,UAT defects / rework,Shared,6,1
+BLK-00847,PROJ-0660,Configuration,Scope change,Shared,33,1
+BLK-00848,PROJ-0660,Data Migration,Customer data quality,Customer,12,1
+BLK-00849,PROJ-0660,Go-Live,Security / compliance review,Shared,8,1
+BLK-00850,PROJ-0662,Discovery,Security / compliance review,Shared,8,1
+BLK-00851,PROJ-0665,Data Migration,Customer data quality,Customer,22,1
+BLK-00852,PROJ-0665,UAT,UAT defects / rework,Shared,17,1
+BLK-00853,PROJ-0665,Training,Training attendance / scheduling,Customer,17,1
+BLK-00854,PROJ-0666,Discovery,Customer resource availability,Customer,5,1
+BLK-00855,PROJ-0666,UAT,Customer resource availability,Customer,7,1
+BLK-00856,PROJ-0667,UAT,Scope change,Shared,15,1
+BLK-00857,PROJ-0668,Kickoff,Security / compliance review,Shared,8,1
+BLK-00858,PROJ-0668,Data Migration,Customer data quality,Customer,15,1
+BLK-00859,PROJ-0668,UAT,Scope change,Shared,25,1
+BLK-00860,PROJ-0670,Discovery,Scope change,Shared,6,1
+BLK-00861,PROJ-0672,Configuration,Vendor capacity,Vendor,7,1
+BLK-00862,PROJ-0672,Data Migration,Integration / API dependency,Third party,5,1
+BLK-00863,PROJ-0672,UAT,Scope change,Shared,8,1
+BLK-00864,PROJ-0673,Discovery,Customer resource availability,Customer,7,1
+BLK-00865,PROJ-0673,Data Migration,Customer data quality,Customer,8,1
+BLK-00866,PROJ-0673,Go-Live,Security / compliance review,Shared,6,1
+BLK-00867,PROJ-0674,Data Migration,Customer data quality,Customer,8,1
+BLK-00868,PROJ-0674,Training,Customer resource availability,Customer,5,1
+BLK-00869,PROJ-0675,UAT,Customer resource availability,Customer,5,1
+BLK-00870,PROJ-0676,UAT,Customer resource availability,Customer,8,1
+BLK-00871,PROJ-0677,Kickoff,Customer resource availability,Customer,11,1
+BLK-00872,PROJ-0677,Discovery,Customer resource availability,Customer,16,1
+BLK-00873,PROJ-0678,Configuration,Vendor capacity,Vendor,23,1
+BLK-00874,PROJ-0680,UAT,UAT defects / rework,Shared,5,1
+BLK-00875,PROJ-0681,Configuration,Integration / API dependency,Third party,17,1
+BLK-00876,PROJ-0681,Data Migration,Customer data quality,Customer,14,1
+BLK-00877,PROJ-0684,Configuration,Scope change,Shared,7,1
+BLK-00878,PROJ-0684,Data Migration,Customer resource availability,Customer,20,1
+BLK-00879,PROJ-0685,Discovery,Customer resource availability,Customer,6,1
+BLK-00880,PROJ-0685,Configuration,Vendor capacity,Vendor,11,1
+BLK-00881,PROJ-0685,UAT,UAT defects / rework,Shared,11,1
+BLK-00882,PROJ-0686,Data Migration,Customer data quality,Customer,18,1
+BLK-00883,PROJ-0686,Go-Live,Integration / API dependency,Third party,5,1
+BLK-00884,PROJ-0687,Configuration,Integration / API dependency,Third party,39,1
+BLK-00885,PROJ-0689,Configuration,Integration / API dependency,Third party,16,1
+BLK-00886,PROJ-0689,Go-Live,Security / compliance review,Shared,7,1
+BLK-00887,PROJ-0690,Configuration,Scope change,Shared,27,1
+BLK-00888,PROJ-0690,Data Migration,Integration / API dependency,Third party,12,1
+BLK-00889,PROJ-0691,Configuration,Scope change,Shared,9,1
+BLK-00890,PROJ-0691,UAT,Scope change,Shared,6,1
+BLK-00891,PROJ-0692,Kickoff,Customer resource availability,Customer,5,1
+BLK-00892,PROJ-0692,Data Migration,Customer data quality,Customer,11,1
+BLK-00893,PROJ-0695,UAT,UAT defects / rework,Shared,8,1
+BLK-00894,PROJ-0696,Discovery,Security / compliance review,Shared,15,1
+BLK-00895,PROJ-0696,Data Migration,Customer data quality,Customer,9,1
+BLK-00896,PROJ-0696,UAT,UAT defects / rework,Shared,9,1
+BLK-00897,PROJ-0697,Data Migration,Integration / API dependency,Third party,5,1
+BLK-00898,PROJ-0698,Discovery,Customer resource availability,Customer,6,1
+BLK-00899,PROJ-0700,Configuration,Vendor capacity,Vendor,11,1
+BLK-00900,PROJ-0700,Data Migration,Integration / API dependency,Third party,8,1
+BLK-00901,PROJ-0701,Configuration,Scope change,Shared,14,1
+BLK-00902,PROJ-0701,Data Migration,Customer data quality,Customer,35,1
+BLK-00903,PROJ-0701,Training,Training attendance / scheduling,Customer,7,1
+BLK-00904,PROJ-0702,Data Migration,Integration / API dependency,Third party,7,1
+BLK-00905,PROJ-0702,UAT,Customer resource availability,Customer,10,1
+BLK-00906,PROJ-0708,Discovery,Scope change,Shared,6,1
+BLK-00907,PROJ-0708,UAT,UAT defects / rework,Shared,5,1
+BLK-00908,PROJ-0708,Training,Customer resource availability,Customer,12,1
+BLK-00909,PROJ-0710,Kickoff,Customer resource availability,Customer,5,1
+BLK-00910,PROJ-0710,Configuration,Scope change,Shared,15,1
+BLK-00911,PROJ-0710,Training,Customer resource availability,Customer,15,1
+BLK-00912,PROJ-0712,UAT,Customer resource availability,Customer,6,1
+BLK-00913,PROJ-0713,Configuration,Scope change,Shared,5,1
+BLK-00914,PROJ-0714,Discovery,Security / compliance review,Shared,15,1
+BLK-00915,PROJ-0714,Configuration,Integration / API dependency,Third party,34,1
+BLK-00916,PROJ-0714,Data Migration,Customer data quality,Customer,33,1
+BLK-00917,PROJ-0714,UAT,Scope change,Shared,38,1
+BLK-00918,PROJ-0714,Training,Customer resource availability,Customer,5,1
+BLK-00919,PROJ-0714,Go-Live,Security / compliance review,Shared,11,1
+BLK-00920,PROJ-0715,Data Migration,Integration / API dependency,Third party,8,1
+BLK-00921,PROJ-0717,Configuration,Vendor capacity,Vendor,17,1
+BLK-00922,PROJ-0717,Data Migration,Customer data quality,Customer,15,1
+BLK-00923,PROJ-0717,Training,Training attendance / scheduling,Customer,5,1
+BLK-00924,PROJ-0717,Go-Live,UAT defects / rework,Shared,6,1
+BLK-00925,PROJ-0719,Kickoff,Security / compliance review,Shared,7,1
+BLK-00926,PROJ-0720,Configuration,Integration / API dependency,Third party,11,1
+BLK-00927,PROJ-0720,Data Migration,Integration / API dependency,Third party,6,1
+BLK-00928,PROJ-0722,Go-Live,Security / compliance review,Shared,7,1
+BLK-00929,PROJ-0724,Configuration,Vendor capacity,Vendor,23,1
+BLK-00930,PROJ-0725,Configuration,Integration / API dependency,Third party,13,1
+BLK-00931,PROJ-0726,Configuration,Scope change,Shared,12,1
+BLK-00932,PROJ-0727,Configuration,Scope change,Shared,5,1
+BLK-00933,PROJ-0730,Configuration,Integration / API dependency,Third party,9,1
+BLK-00934,PROJ-0730,Data Migration,Customer data quality,Customer,11,1
+BLK-00935,PROJ-0731,Kickoff,Security / compliance review,Shared,6,1
+BLK-00936,PROJ-0731,Discovery,Security / compliance review,Shared,26,1
+BLK-00937,PROJ-0731,Configuration,Vendor capacity,Vendor,41,1
+BLK-00938,PROJ-0731,Data Migration,Customer resource availability,Customer,51,1
+BLK-00939,PROJ-0732,Kickoff,Customer resource availability,Customer,7,1
+BLK-00940,PROJ-0732,Configuration,Scope change,Shared,7,1
+BLK-00941,PROJ-0732,UAT,Customer resource availability,Customer,7,1
+BLK-00942,PROJ-0734,Configuration,Vendor capacity,Vendor,11,1
+BLK-00943,PROJ-0737,Configuration,Scope change,Shared,11,1
+BLK-00944,PROJ-0737,Data Migration,Customer data quality,Customer,10,1
+BLK-00945,PROJ-0737,UAT,UAT defects / rework,Shared,31,1
+BLK-00946,PROJ-0738,Discovery,Security / compliance review,Shared,11,1
+BLK-00947,PROJ-0738,Configuration,Scope change,Shared,15,1
+BLK-00948,PROJ-0739,Data Migration,Customer data quality,Customer,14,1
+BLK-00949,PROJ-0742,Configuration,Integration / API dependency,Third party,13,1
+BLK-00950,PROJ-0742,Data Migration,Customer data quality,Customer,13,1
+BLK-00951,PROJ-0742,UAT,UAT defects / rework,Shared,23,1
+BLK-00952,PROJ-0744,Kickoff,Security / compliance review,Shared,7,1
+BLK-00953,PROJ-0744,UAT,Scope change,Shared,19,1
+BLK-00954,PROJ-0744,Training,Training attendance / scheduling,Customer,6,1
+BLK-00955,PROJ-0744,Go-Live,Integration / API dependency,Third party,8,1
+BLK-00956,PROJ-0746,Kickoff,Security / compliance review,Shared,6,1
+BLK-00957,PROJ-0746,Discovery,Scope change,Shared,17,1
+BLK-00958,PROJ-0746,Configuration,Integration / API dependency,Third party,12,1
+BLK-00959,PROJ-0746,Data Migration,Customer resource availability,Customer,33,1
+BLK-00960,PROJ-0746,Training,Training attendance / scheduling,Customer,13,1
+BLK-00961,PROJ-0746,Go-Live,Security / compliance review,Shared,9,1
+BLK-00962,PROJ-0748,Configuration,Scope change,Shared,26,1
+BLK-00963,PROJ-0749,Configuration,Scope change,Shared,7,1
+BLK-00964,PROJ-0752,Configuration,Integration / API dependency,Third party,11,1
+BLK-00965,PROJ-0754,Configuration,Integration / API dependency,Third party,12,1
+BLK-00966,PROJ-0756,Training,Training attendance / scheduling,Customer,5,1
+BLK-00967,PROJ-0757,Kickoff,Vendor capacity,Vendor,12,1
+BLK-00968,PROJ-0757,UAT,Customer resource availability,Customer,7,1
+BLK-00969,PROJ-0758,Kickoff,Customer resource availability,Customer,7,1
+BLK-00970,PROJ-0758,Discovery,Scope change,Shared,19,1
+BLK-00971,PROJ-0758,Configuration,Integration / API dependency,Third party,17,1
+BLK-00972,PROJ-0758,Training,Training attendance / scheduling,Customer,13,1
+BLK-00973,PROJ-0758,Go-Live,Integration / API dependency,Third party,11,1
+BLK-00974,PROJ-0759,Discovery,Security / compliance review,Shared,8,1
+BLK-00975,PROJ-0759,Data Migration,Customer resource availability,Customer,5,1
+BLK-00976,PROJ-0759,UAT,UAT defects / rework,Shared,22,1
+BLK-00977,PROJ-0761,Data Migration,Integration / API dependency,Third party,6,1
+BLK-00978,PROJ-0761,UAT,UAT defects / rework,Shared,10,1
+BLK-00979,PROJ-0762,Discovery,Security / compliance review,Shared,11,1
+BLK-00980,PROJ-0762,Configuration,Scope change,Shared,37,1
+BLK-00981,PROJ-0762,Data Migration,Integration / API dependency,Third party,34,1
+BLK-00982,PROJ-0762,UAT,UAT defects / rework,Shared,13,1
+BLK-00983,PROJ-0763,Data Migration,Customer resource availability,Customer,5,1
+BLK-00984,PROJ-0763,UAT,UAT defects / rework,Shared,5,1
+BLK-00985,PROJ-0766,Kickoff,Customer resource availability,Customer,11,1
+BLK-00986,PROJ-0766,Discovery,Customer resource availability,Customer,32,1
+BLK-00987,PROJ-0766,Configuration,Integration / API dependency,Third party,41,1
+BLK-00988,PROJ-0766,Data Migration,Customer data quality,Customer,44,1
+BLK-00989,PROJ-0766,UAT,Customer resource availability,Customer,21,1
+BLK-00990,PROJ-0766,Training,Training attendance / scheduling,Customer,15,1
+BLK-00991,PROJ-0766,Go-Live,Security / compliance review,Shared,6,1
+BLK-00992,PROJ-0769,Data Migration,Customer data quality,Customer,13,1
+BLK-00993,PROJ-0769,UAT,Scope change,Shared,8,1
+BLK-00994,PROJ-0770,Configuration,Vendor capacity,Vendor,7,1
+BLK-00995,PROJ-0771,Configuration,Integration / API dependency,Third party,19,1
+BLK-00996,PROJ-0771,Data Migration,Customer resource availability,Customer,16,1
+BLK-00997,PROJ-0771,Training,Training attendance / scheduling,Customer,5,1
+BLK-00998,PROJ-0771,Go-Live,Integration / API dependency,Third party,7,1
+BLK-00999,PROJ-0772,Configuration,Integration / API dependency,Third party,18,1
+BLK-01000,PROJ-0773,Discovery,Scope change,Shared,10,1
+BLK-01001,PROJ-0775,Kickoff,Customer resource availability,Customer,9,1
+BLK-01002,PROJ-0775,Discovery,Scope change,Shared,6,1
+BLK-01003,PROJ-0775,Data Migration,Customer data quality,Customer,11,1
+BLK-01004,PROJ-0776,Discovery,Security / compliance review,Shared,13,1
+BLK-01005,PROJ-0776,Configuration,Integration / API dependency,Third party,8,1
+BLK-01006,PROJ-0776,UAT,UAT defects / rework,Shared,7,1
+BLK-01007,PROJ-0776,Training,Customer resource availability,Customer,5,1
+BLK-01008,PROJ-0776,Go-Live,Integration / API dependency,Third party,5,1
+BLK-01009,PROJ-0777,Discovery,Scope change,Shared,8,1
+BLK-01010,PROJ-0777,Configuration,Scope change,Shared,15,1
+BLK-01011,PROJ-0777,Data Migration,Customer data quality,Customer,12,1
+BLK-01012,PROJ-0777,UAT,UAT defects / rework,Shared,14,1
+BLK-01013,PROJ-0777,Go-Live,Security / compliance review,Shared,7,1
+BLK-01014,PROJ-0778,Data Migration,Integration / API dependency,Third party,6,1
+BLK-01015,PROJ-0778,UAT,Scope change,Shared,5,1
+BLK-01016,PROJ-0779,UAT,UAT defects / rework,Shared,7,1
+BLK-01017,PROJ-0780,Configuration,Integration / API dependency,Third party,22,1
+BLK-01018,PROJ-0781,Data Migration,Customer resource availability,Customer,6,1
+BLK-01019,PROJ-0782,UAT,UAT defects / rework,Shared,7,1
+BLK-01020,PROJ-0783,Data Migration,Customer data quality,Customer,7,1
+BLK-01021,PROJ-0784,Data Migration,Customer data quality,Customer,37,1
+BLK-01022,PROJ-0784,UAT,UAT defects / rework,Shared,6,1
+BLK-01023,PROJ-0785,Configuration,Integration / API dependency,Third party,11,1
+BLK-01024,PROJ-0787,Configuration,Vendor capacity,Vendor,13,1
+BLK-01025,PROJ-0788,Kickoff,Security / compliance review,Shared,7,1
+BLK-01026,PROJ-0788,Data Migration,Customer resource availability,Customer,30,1
+BLK-01027,PROJ-0788,UAT,Scope change,Shared,20,1
+BLK-01028,PROJ-0788,Training,Training attendance / scheduling,Customer,12,1
+BLK-01029,PROJ-0788,Go-Live,Integration / API dependency,Third party,8,1
+BLK-01030,PROJ-0790,Discovery,Customer resource availability,Customer,15,1
+BLK-01031,PROJ-0790,Configuration,Integration / API dependency,Third party,23,1
+BLK-01032,PROJ-0790,Data Migration,Customer resource availability,Customer,15,1
+BLK-01033,PROJ-0790,UAT,UAT defects / rework,Shared,5,1
+BLK-01034,PROJ-0791,Discovery,Customer resource availability,Customer,6,1
+BLK-01035,PROJ-0791,Configuration,Vendor capacity,Vendor,6,1
+BLK-01036,PROJ-0795,Configuration,Scope change,Shared,11,1
+BLK-01037,PROJ-0795,Data Migration,Customer data quality,Customer,12,1
+BLK-01038,PROJ-0795,UAT,UAT defects / rework,Shared,24,1
+BLK-01039,PROJ-0797,UAT,UAT defects / rework,Shared,8,1
+BLK-01040,PROJ-0799,Kickoff,Vendor capacity,Vendor,8,1
+BLK-01041,PROJ-0799,Configuration,Integration / API dependency,Third party,11,1
+BLK-01042,PROJ-0799,UAT,Scope change,Shared,6,1
+BLK-01043,PROJ-0799,Training,Training attendance / scheduling,Customer,5,1
+BLK-01044,PROJ-0800,Kickoff,Security / compliance review,Shared,6,1
+BLK-01045,PROJ-0800,Discovery,Scope change,Shared,34,1
+BLK-01046,PROJ-0800,Data Migration,Customer data quality,Customer,57,1
+BLK-01047,PROJ-0800,UAT,UAT defects / rework,Shared,18,1
+BLK-01048,PROJ-0800,Go-Live,Integration / API dependency,Third party,8,1
+BLK-01049,PROJ-0801,Configuration,Integration / API dependency,Third party,12,1
+BLK-01050,PROJ-0803,Configuration,Integration / API dependency,Third party,8,1
+BLK-01051,PROJ-0807,Training,Customer resource availability,Customer,6,1
+BLK-01052,PROJ-0807,Go-Live,UAT defects / rework,Shared,9,1
+BLK-01053,PROJ-0808,UAT,Scope change,Shared,8,1
+BLK-01054,PROJ-0809,Discovery,Customer resource availability,Customer,7,1
+BLK-01055,PROJ-0809,Data Migration,Customer data quality,Customer,9,1
+BLK-01056,PROJ-0809,UAT,Customer resource availability,Customer,17,1
+BLK-01057,PROJ-0809,Training,Training attendance / scheduling,Customer,11,1
+BLK-01058,PROJ-0811,Discovery,Customer resource availability,Customer,9,1
+BLK-01059,PROJ-0813,Discovery,Security / compliance review,Shared,9,1
+BLK-01060,PROJ-0813,Data Migration,Integration / API dependency,Third party,12,1
+BLK-01061,PROJ-0813,UAT,UAT defects / rework,Shared,6,1
+BLK-01062,PROJ-0814,Configuration,Vendor capacity,Vendor,7,1
+BLK-01063,PROJ-0816,Kickoff,Customer resource availability,Customer,6,1
+BLK-01064,PROJ-0816,Configuration,Scope change,Shared,33,1
+BLK-01065,PROJ-0816,Data Migration,Customer data quality,Customer,36,1
+BLK-01066,PROJ-0817,UAT,UAT defects / rework,Shared,5,1
+BLK-01067,PROJ-0818,Discovery,Security / compliance review,Shared,12,1
+BLK-01068,PROJ-0818,Data Migration,Customer data quality,Customer,8,1
+BLK-01069,PROJ-0818,UAT,UAT defects / rework,Shared,5,1
+BLK-01070,PROJ-0819,Go-Live,Integration / API dependency,Third party,5,1
+BLK-01071,PROJ-0822,Discovery,Customer resource availability,Customer,7,1
+BLK-01072,PROJ-0822,Configuration,Integration / API dependency,Third party,5,1
+BLK-01073,PROJ-0823,Go-Live,UAT defects / rework,Shared,5,1
+BLK-01074,PROJ-0826,Configuration,Vendor capacity,Vendor,18,1
+BLK-01075,PROJ-0826,Go-Live,UAT defects / rework,Shared,8,1
+BLK-01076,PROJ-0827,Data Migration,Integration / API dependency,Third party,6,1
+BLK-01077,PROJ-0827,UAT,Customer resource availability,Customer,6,1
+BLK-01078,PROJ-0829,UAT,Scope change,Shared,5,1
+BLK-01079,PROJ-0830,Discovery,Scope change,Shared,6,1
+BLK-01080,PROJ-0830,UAT,Scope change,Shared,6,1
+BLK-01081,PROJ-0833,Discovery,Customer resource availability,Customer,6,1
+BLK-01082,PROJ-0833,Data Migration,Customer data quality,Customer,16,1
+BLK-01083,PROJ-0833,Go-Live,UAT defects / rework,Shared,6,1
+BLK-01084,PROJ-0837,Training,Training attendance / scheduling,Customer,6,1
+BLK-01085,PROJ-0838,Discovery,Customer resource availability,Customer,5,1
+BLK-01086,PROJ-0839,Discovery,Scope change,Shared,14,1
+BLK-01087,PROJ-0839,Configuration,Vendor capacity,Vendor,50,1
+BLK-01088,PROJ-0839,Data Migration,Customer data quality,Customer,46,1
+BLK-01089,PROJ-0839,UAT,UAT defects / rework,Shared,16,1
+BLK-01090,PROJ-0843,UAT,UAT defects / rework,Shared,7,1
+BLK-01091,PROJ-0843,Training,Customer resource availability,Customer,5,1
+BLK-01092,PROJ-0844,Kickoff,Customer resource availability,Customer,5,1
+BLK-01093,PROJ-0844,Configuration,Vendor capacity,Vendor,13,1
+BLK-01094,PROJ-0844,Data Migration,Customer resource availability,Customer,24,1
+BLK-01095,PROJ-0844,Training,Customer resource availability,Customer,5,1
+BLK-01096,PROJ-0846,Data Migration,Customer data quality,Customer,11,1
+BLK-01097,PROJ-0847,Discovery,Security / compliance review,Shared,8,1
+BLK-01098,PROJ-0847,Configuration,Integration / API dependency,Third party,10,1
+BLK-01099,PROJ-0847,UAT,UAT defects / rework,Shared,5,1
+BLK-01100,PROJ-0848,Configuration,Scope change,Shared,22,1
+BLK-01101,PROJ-0850,Configuration,Vendor capacity,Vendor,33,1
+BLK-01102,PROJ-0850,UAT,Customer resource availability,Customer,18,1
+BLK-01103,PROJ-0850,Training,Training attendance / scheduling,Customer,8,1
+BLK-01104,PROJ-0852,Discovery,Scope change,Shared,21,1
+BLK-01105,PROJ-0852,Configuration,Scope change,Shared,37,1
+BLK-01106,PROJ-0852,Training,Training attendance / scheduling,Customer,6,1
+BLK-01107,PROJ-0853,Configuration,Integration / API dependency,Third party,7,1
+BLK-01108,PROJ-0853,UAT,UAT defects / rework,Shared,7,1
+BLK-01109,PROJ-0854,Discovery,Scope change,Shared,13,1
+BLK-01110,PROJ-0856,Configuration,Vendor capacity,Vendor,9,1
+BLK-01111,PROJ-0860,Discovery,Customer resource availability,Customer,16,1
+BLK-01112,PROJ-0860,Configuration,Integration / API dependency,Third party,16,1
+BLK-01113,PROJ-0860,Go-Live,Security / compliance review,Shared,7,1
+BLK-01114,PROJ-0862,Configuration,Vendor capacity,Vendor,30,1
+BLK-01115,PROJ-0862,Data Migration,Integration / API dependency,Third party,40,1
+BLK-01116,PROJ-0862,UAT,Scope change,Shared,15,1
+BLK-01117,PROJ-0862,Training,Training attendance / scheduling,Customer,27,1
+BLK-01118,PROJ-0863,Data Migration,Customer data quality,Customer,5,1
+BLK-01119,PROJ-0863,UAT,Customer resource availability,Customer,6,1
+BLK-01120,PROJ-0864,Discovery,Security / compliance review,Shared,11,1
+BLK-01121,PROJ-0865,Configuration,Scope change,Shared,12,1
+BLK-01122,PROJ-0867,Kickoff,Customer resource availability,Customer,7,1
+BLK-01123,PROJ-0867,Discovery,Scope change,Shared,20,1
+BLK-01124,PROJ-0867,Data Migration,Customer data quality,Customer,31,1
+BLK-01125,PROJ-0867,UAT,UAT defects / rework,Shared,20,1
+BLK-01126,PROJ-0867,Training,Training attendance / scheduling,Customer,9,1
+BLK-01127,PROJ-0867,Go-Live,Security / compliance review,Shared,5,1
+BLK-01128,PROJ-0868,Configuration,Scope change,Shared,17,1
+BLK-01129,PROJ-0869,Data Migration,Customer data quality,Customer,12,1
+BLK-01130,PROJ-0869,UAT,Scope change,Shared,9,1
+BLK-01131,PROJ-0869,Training,Customer resource availability,Customer,10,1
+BLK-01132,PROJ-0870,Data Migration,Integration / API dependency,Third party,30,1
+BLK-01133,PROJ-0871,Discovery,Scope change,Shared,13,1
+BLK-01134,PROJ-0871,Configuration,Vendor capacity,Vendor,10,1
+BLK-01135,PROJ-0871,Data Migration,Customer data quality,Customer,8,1
+BLK-01136,PROJ-0873,Configuration,Vendor capacity,Vendor,7,1
+BLK-01137,PROJ-0874,Discovery,Scope change,Shared,10,1
+BLK-01138,PROJ-0874,Data Migration,Customer data quality,Customer,6,1
+BLK-01139,PROJ-0874,UAT,Scope change,Shared,7,1
+BLK-01140,PROJ-0875,Discovery,Customer resource availability,Customer,7,1
+BLK-01141,PROJ-0875,Configuration,Scope change,Shared,11,1
+BLK-01142,PROJ-0875,Data Migration,Customer resource availability,Customer,13,1
+BLK-01143,PROJ-0875,UAT,Customer resource availability,Customer,8,1
+BLK-01144,PROJ-0875,Training,Training attendance / scheduling,Customer,6,1
+BLK-01145,PROJ-0878,Kickoff,Customer resource availability,Customer,5,1
+BLK-01146,PROJ-0878,Configuration,Integration / API dependency,Third party,13,1
+BLK-01147,PROJ-0878,Data Migration,Customer data quality,Customer,19,1
+BLK-01148,PROJ-0878,Training,Training attendance / scheduling,Customer,6,1
+BLK-01149,PROJ-0879,Configuration,Integration / API dependency,Third party,9,1
+BLK-01150,PROJ-0880,Configuration,Integration / API dependency,Third party,5,1
+BLK-01151,PROJ-0881,Data Migration,Integration / API dependency,Third party,6,1
+BLK-01152,PROJ-0882,UAT,UAT defects / rework,Shared,12,1
+BLK-01153,PROJ-0885,Data Migration,Customer resource availability,Customer,7,1
+BLK-01154,PROJ-0889,Configuration,Scope change,Shared,19,1
+BLK-01155,PROJ-0889,Data Migration,Customer data quality,Customer,13,1
+BLK-01156,PROJ-0890,Discovery,Scope change,Shared,32,1
+BLK-01157,PROJ-0890,Configuration,Scope change,Shared,10,1
+BLK-01158,PROJ-0890,Data Migration,Integration / API dependency,Third party,9,1
+BLK-01159,PROJ-0891,Discovery,Scope change,Shared,25,1
+BLK-01160,PROJ-0891,Configuration,Vendor capacity,Vendor,14,1
+BLK-01161,PROJ-0891,UAT,Scope change,Shared,18,1
+BLK-01162,PROJ-0891,Training,Training attendance / scheduling,Customer,7,1
+BLK-01163,PROJ-0894,Kickoff,Customer resource availability,Customer,8,1
+BLK-01164,PROJ-0894,Discovery,Customer resource availability,Customer,7,1
+BLK-01165,PROJ-0895,Data Migration,Customer data quality,Customer,14,1
+BLK-01166,PROJ-0898,Discovery,Customer resource availability,Customer,10,1
+BLK-01167,PROJ-0898,Configuration,Vendor capacity,Vendor,5,1
+BLK-01168,PROJ-0898,Data Migration,Customer resource availability,Customer,6,1
+BLK-01169,PROJ-0898,Training,Training attendance / scheduling,Customer,6,1
+BLK-01170,PROJ-0901,Configuration,Integration / API dependency,Third party,14,1
+BLK-01171,PROJ-0901,Data Migration,Integration / API dependency,Third party,5,1
+BLK-01172,PROJ-0901,Training,Customer resource availability,Customer,11,1
+BLK-01173,PROJ-0901,Go-Live,UAT defects / rework,Shared,8,1
+BLK-01174,PROJ-0902,UAT,Scope change,Shared,12,1
+BLK-01175,PROJ-0903,UAT,UAT defects / rework,Shared,6,1
+BLK-01176,PROJ-0908,Configuration,Scope change,Shared,8,1
+BLK-01177,PROJ-0909,Data Migration,Customer data quality,Customer,6,1
+BLK-01178,PROJ-0910,Data Migration,Integration / API dependency,Third party,22,1
+BLK-01179,PROJ-0910,UAT,UAT defects / rework,Shared,8,1
+BLK-01180,PROJ-0911,Configuration,Vendor capacity,Vendor,23,1
+BLK-01181,PROJ-0911,Data Migration,Customer resource availability,Customer,23,1
+BLK-01182,PROJ-0912,Kickoff,Security / compliance review,Shared,5,1
+BLK-01183,PROJ-0912,Discovery,Scope change,Shared,16,1
+BLK-01184,PROJ-0912,Configuration,Integration / API dependency,Third party,17,1
+BLK-01185,PROJ-0912,Data Migration,Customer data quality,Customer,18,1
+BLK-01186,PROJ-0912,UAT,UAT defects / rework,Shared,13,1
+BLK-01187,PROJ-0912,Training,Customer resource availability,Customer,15,1
+BLK-01188,PROJ-0912,Go-Live,Security / compliance review,Shared,9,1
+BLK-01189,PROJ-0913,Discovery,Scope change,Shared,9,1
+BLK-01190,PROJ-0914,Configuration,Scope change,Shared,24,1
+BLK-01191,PROJ-0918,Training,Training attendance / scheduling,Customer,7,1
+BLK-01192,PROJ-0920,Discovery,Security / compliance review,Shared,5,1
+BLK-01193,PROJ-0920,Configuration,Integration / API dependency,Third party,8,1
+BLK-01194,PROJ-0921,Kickoff,Vendor capacity,Vendor,14,1
+BLK-01195,PROJ-0921,Discovery,Security / compliance review,Shared,10,1
+BLK-01196,PROJ-0921,Configuration,Scope change,Shared,29,1
+BLK-01197,PROJ-0921,Data Migration,Integration / API dependency,Third party,23,1
+BLK-01198,PROJ-0921,UAT,Scope change,Shared,31,1
+BLK-01199,PROJ-0921,Training,Training attendance / scheduling,Customer,9,1
+BLK-01200,PROJ-0921,Go-Live,Integration / API dependency,Third party,9,1
+BLK-01201,PROJ-0924,Discovery,Scope change,Shared,7,1
+BLK-01202,PROJ-0924,UAT,UAT defects / rework,Shared,11,1
+BLK-01203,PROJ-0925,Kickoff,Security / compliance review,Shared,7,1
+BLK-01204,PROJ-0925,Discovery,Scope change,Shared,13,1
+BLK-01205,PROJ-0925,Configuration,Integration / API dependency,Third party,15,1
+BLK-01206,PROJ-0925,Data Migration,Customer data quality,Customer,7,1
+BLK-01207,PROJ-0925,UAT,Customer resource availability,Customer,8,1
+BLK-01208,PROJ-0925,Training,Training attendance / scheduling,Customer,10,1
+BLK-01209,PROJ-0925,Go-Live,UAT defects / rework,Shared,5,1
+BLK-01210,PROJ-0926,Configuration,Integration / API dependency,Third party,78,1
+BLK-01211,PROJ-0926,Data Migration,Customer resource availability,Customer,12,1
+BLK-01212,PROJ-0926,Training,Training attendance / scheduling,Customer,29,1
+BLK-01213,PROJ-0926,Go-Live,Security / compliance review,Shared,7,1
+BLK-01214,PROJ-0929,Kickoff,Customer resource availability,Customer,5,1
+BLK-01215,PROJ-0929,Discovery,Scope change,Shared,20,1
+BLK-01216,PROJ-0929,Configuration,Vendor capacity,Vendor,41,1
+BLK-01217,PROJ-0930,Kickoff,Security / compliance review,Shared,5,1
+BLK-01218,PROJ-0930,Training,Training attendance / scheduling,Customer,9,1
+BLK-01219,PROJ-0933,Discovery,Scope change,Shared,8,1
+BLK-01220,PROJ-0933,Configuration,Integration / API dependency,Third party,9,1
+BLK-01221,PROJ-0933,Data Migration,Integration / API dependency,Third party,26,1
+BLK-01222,PROJ-0933,UAT,Customer resource availability,Customer,12,1
+BLK-01223,PROJ-0936,Configuration,Vendor capacity,Vendor,7,1
+BLK-01224,PROJ-0936,UAT,Customer resource availability,Customer,6,1
+BLK-01225,PROJ-0937,Data Migration,Integration / API dependency,Third party,8,1
+BLK-01226,PROJ-0938,Discovery,Customer resource availability,Customer,6,1
+BLK-01227,PROJ-0939,Configuration,Scope change,Shared,5,1
+BLK-01228,PROJ-0940,Kickoff,Customer resource availability,Customer,7,1
+BLK-01229,PROJ-0941,UAT,Customer resource availability,Customer,7,1
+BLK-01230,PROJ-0942,Discovery,Scope change,Shared,9,1
+BLK-01231,PROJ-0942,Data Migration,Customer data quality,Customer,9,1
+BLK-01232,PROJ-0944,Configuration,Scope change,Shared,15,1
+BLK-01233,PROJ-0944,Data Migration,Customer data quality,Customer,15,1
+BLK-01234,PROJ-0944,Go-Live,Integration / API dependency,Third party,5,1
+BLK-01235,PROJ-0947,Configuration,Vendor capacity,Vendor,11,1
+BLK-01236,PROJ-0950,Discovery,Scope change,Shared,8,1
+BLK-01237,PROJ-0950,Configuration,Integration / API dependency,Third party,11,1
+BLK-01238,PROJ-0950,Data Migration,Customer data quality,Customer,31,1
+BLK-01239,PROJ-0951,Discovery,Customer resource availability,Customer,6,1
+BLK-01240,PROJ-0952,Data Migration,Customer resource availability,Customer,7,1
+BLK-01241,PROJ-0953,Discovery,Customer resource availability,Customer,14,1
+BLK-01242,PROJ-0953,Configuration,Vendor capacity,Vendor,45,1
+BLK-01243,PROJ-0953,UAT,Customer resource availability,Customer,14,1
+BLK-01244,PROJ-0953,Go-Live,UAT defects / rework,Shared,5,1
+BLK-01245,PROJ-0954,Data Migration,Customer resource availability,Customer,5,1
+BLK-01246,PROJ-0954,Training,Training attendance / scheduling,Customer,5,1
+BLK-01247,PROJ-0956,Data Migration,Customer resource availability,Customer,12,1
+BLK-01248,PROJ-0956,Training,Customer resource availability,Customer,8,1
+BLK-01249,PROJ-0956,Go-Live,Security / compliance review,Shared,17,1
+BLK-01250,PROJ-0959,Data Migration,Customer data quality,Customer,7,1
+BLK-01251,PROJ-0959,UAT,UAT defects / rework,Shared,8,1
+BLK-01252,PROJ-0960,Configuration,Vendor capacity,Vendor,13,1
